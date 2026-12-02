@@ -1,0 +1,133 @@
+** Part I Q3: block-level functional check of the three adder modules of Fig. 1(ii) (Akshay Gupta Burela, 2025112021)
+.include ../TSMC_180nm.txt
+.include ../lib/cells.inc
+.include ../lib/cla4.inc
+.param T=1n
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Vx0 ix0 gnd pulse(0 1.8 {1*T}   50p 50p {1*T-50p}   {2*T})
+Vx1 ix1 gnd pulse(0 1.8 {2*T}   50p 50p {2*T-50p}   {4*T})
+Vx2 ix2 gnd pulse(0 1.8 {4*T}   50p 50p {4*T-50p}   {8*T})
+Vx3 ix3 gnd pulse(0 1.8 {8*T}   50p 50p {8*T-50p}   {16*T})
+Vx4 ix4 gnd pulse(0 1.8 {16*T}  50p 50p {16*T-50p}  {32*T})
+Vx5 ix5 gnd pulse(0 1.8 {32*T}  50p 50p {32*T-50p}  {64*T})
+Vx6 ix6 gnd pulse(0 1.8 {64*T}  50p 50p {64*T-50p}  {128*T})
+Vx7 ix7 gnd pulse(0 1.8 {128*T} 50p 50p {128*T-50p} {256*T})
+Vx8 ix8 gnd pulse(0 1.8 {256*T} 50p 50p {256*T-50p} {512*T})
+Xb0 ix0 x0 BUF
+Xb1 ix1 x1 BUF
+Xb2 ix2 x2 BUF
+Xb3 ix3 x3 BUF
+Xb4 ix4 x4 BUF
+Xb5 ix5 x5 BUF
+Xb6 ix6 x6 BUF
+Xb7 ix7 x7 BUF
+Xb8 ix8 x8 BUF
+Vx0n ix0n gnd pulse(1.8 0 {1*T} 50p 50p {1*T-50p} {2*T})
+Xb0n ix0n x0n BUF
+Vx1n ix1n gnd pulse(1.8 0 {2*T} 50p 50p {2*T-50p} {4*T})
+Xb1n ix1n x1n BUF
+Vx2n ix2n gnd pulse(1.8 0 {4*T} 50p 50p {4*T-50p} {8*T})
+Xb2n ix2n x2n BUF
+Vx3n ix3n gnd pulse(1.8 0 {8*T} 50p 50p {8*T-50p} {16*T})
+Xb3n ix3n x3n BUF
+Vx4n ix4n gnd pulse(1.8 0 {16*T} 50p 50p {16*T-50p} {32*T})
+Xb4n ix4n x4n BUF
+Vx5n ix5n gnd pulse(1.8 0 {32*T} 50p 50p {32*T-50p} {64*T})
+Xb5n ix5n x5n BUF
+Vx6n ix6n gnd pulse(1.8 0 {64*T} 50p 50p {64*T-50p} {128*T})
+Xb6n ix6n x6n BUF
+Vx7n ix7n gnd pulse(1.8 0 {128*T} 50p 50p {128*T-50p} {256*T})
+Xb7n ix7n x7n BUF
+Xpg  x0 x1 x2 x3 x0n x1n x2n x3n x4 x5 x6 x7 x4n x5n x6n x7n p0 p1 p2 p3 pb0 pb1 pb2 pb3 gb0 gb1 gb2 gb3 PGBLK
+Xcy  x0 x1 x2 x3 x4 x5 x6 x7 x8 c1 c2b c3b c4 CARRYBLK
+Xsm  x0n x1n x2n x3n x0 x1 x2 x3 x4 x5 x6 x7 s0 s1 s2 s3 SUMBLK
+XLg0 gb0 lg0 INV
+XLg1 gb1 lg1 INV
+XLg2 gb2 lg2 INV
+XLg3 gb3 lg3 INV
+XLp0 pb0 lp0 INV
+XLp1 pb1 lp1 INV
+XLp2 pb2 lp2 INV
+XLp3 pb3 lp3 INV
+XLq0 p0 lq0 INV
+XLq1 p1 lq1 INV
+XLq2 p2 lq2 INV
+XLq3 p3 lq3 INV
+XLc1 c1 lc1 INV
+XLc2 c2b lc2 INV
+XLc3 c3b lc3 INV
+XLc4 c4 lc4 INV
+XLs0 s0 ls0 INV
+XLs1 s1 ls1 INV
+XLs2 s2 ls2 INV
+XLs3 s3 ls3 INV
+.tran 10p 512n
+.control
+set noinit
+run
+linearize v(x0) v(x1) v(x2) v(x3) v(x4) v(x5) v(x6) v(x7) v(x8) v(gb0) v(gb1) v(gb2) v(gb3) v(pb0) v(pb1) v(pb2) v(pb3) v(p0) v(p1) v(p2) v(p3) v(c1) v(c2b) v(c3b) v(c4) v(s0) v(s1) v(s2) v(s3)
+let dt = 10p
+let n = 0
+let epg = 0
+let ecy = 0
+let esm = 0
+while n lt 512
+  let idx = floor((n+0.95)*1n/dt)
+  let k0 = v(x0)[idx] gt 0.9
+  let k1 = v(x1)[idx] gt 0.9
+  let k2 = v(x2)[idx] gt 0.9
+  let k3 = v(x3)[idx] gt 0.9
+  let k4 = v(x4)[idx] gt 0.9
+  let k5 = v(x5)[idx] gt 0.9
+  let k6 = v(x6)[idx] gt 0.9
+  let k7 = v(x7)[idx] gt 0.9
+  let k8 = v(x8)[idx] gt 0.9
+  let bad = ((v(gb0)[idx] gt 0.9) ne (1 - k0*k4)) + ((v(gb1)[idx] gt 0.9) ne (1 - k1*k5))
+  let bad = bad + ((v(gb2)[idx] gt 0.9) ne (1 - k2*k6)) + ((v(gb3)[idx] gt 0.9) ne (1 - k3*k7))
+  let bad = bad + ((v(pb0)[idx] gt 0.9) ne (k0 eq k4)) + ((v(pb1)[idx] gt 0.9) ne (k1 eq k5))
+  let bad = bad + ((v(pb2)[idx] gt 0.9) ne (k2 eq k6)) + ((v(pb3)[idx] gt 0.9) ne (k3 eq k7))
+  let bad = bad + ((v(p0)[idx] gt 0.9) ne (k0 ne k4)) + ((v(p1)[idx] gt 0.9) ne (k1 ne k5))
+  let bad = bad + ((v(p2)[idx] gt 0.9) ne (k2 ne k6)) + ((v(p3)[idx] gt 0.9) ne (k3 ne k7))
+  if bad gt 0
+    let epg = epg + 1
+  end
+  let g0 = 1 - k0
+  let g1 = 1 - k1
+  let g2 = 1 - k2
+  let g3 = 1 - k3
+  let pp0 = 1 - k4
+  let pp1 = 1 - k5
+  let pp2 = 1 - k6
+  let pp3 = 1 - k7
+  let c1e = (g0 + pp0*k8) gt 0
+  let c2e = (g1 + pp1*c1e) gt 0
+  let c3e = (g2 + pp2*c2e) gt 0
+  let c4e = (g3 + pp3*c3e) gt 0
+  let bad = ((v(c1)[idx] gt 0.9) ne c1e) + ((v(c2b)[idx] gt 0.9) ne (1 - c2e))
+  let bad = bad + ((v(c3b)[idx] gt 0.9) ne (1 - c3e)) + ((v(c4)[idx] gt 0.9) ne c4e)
+  if bad gt 0
+    let ecy = ecy + 1
+  end
+  let bad = ((v(s0)[idx] gt 0.9) ne ((1 - k0) ne k4)) + ((v(s1)[idx] gt 0.9) ne ((1 - k1) ne k5))
+  let bad = bad + ((v(s2)[idx] gt 0.9) ne ((1 - k2) ne (1 - k6))) + ((v(s3)[idx] gt 0.9) ne ((1 - k3) ne (1 - k7)))
+  if bad gt 0
+    let esm = esm + 1
+  end
+  let n = n + 1
+end
+echo "PG block: 512 input vectors checked, $&epg wrong"
+echo "carry block: 512 input vectors checked, $&ecy wrong"
+echo "sum block: 512 input vectors checked, $&esm wrong"
+setplot tran1
+set curplottitle="Akshay-2025112021-P1-Q3-PG-block-a0-b0-to-gb0-pb0-p0"
+plot v(x0)+8 v(x4)+6 v(gb0)+4 v(pb0)+2 v(p0) xlimit 0 40n
+set curplottitle="Akshay-2025112021-P1-Q3-carry-block-outputs"
+plot v(x8)+8 v(c1)+6 v(c2b)+4 v(c3b)+2 v(c4) xlimit 240n 290n
+set curplottitle="Akshay-2025112021-P1-Q3-sum-block-outputs"
+plot v(x0)+10 v(x4)+8 v(s0)+6 v(s1)+4 v(s2)+2 v(s3) xlimit 0 64n
+.endc
+.end

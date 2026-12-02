@@ -1,0 +1,59 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/vivado_sim/simd8/cla4.v" into library work
+INFO: [VRFC 10-311] analyzing module cla4
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/vivado_sim/simd8/simd_adder8.v" into library work
+INFO: [VRFC 10-311] analyzing module simd_adder8
+INFO: [VRFC 10-311] analyzing module cla8_baseline
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/vivado_sim/simd8/tb_simd8.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_simd8
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /home/akshay/tools/Xilinx/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab -debug typical tb_simd8 -s simd8_sim 
+Multi-threading is on. Using 6 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.cla4
+Compiling module work.simd_adder8
+Compiling module work.cla8_baseline
+Compiling module work.tb_simd8
+Built simulation snapshot simd8_sim
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Sun Nov  1 11:26:37 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/simd8_sim/xsim_script.tcl
+# xsim {simd8_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+---- 1) directed vectors ----
+    10 ns  8-bit  a=ff b=00 cin=1 | cout=1 sum=00 (=256)              | 8-bit worst case: carry from bit 0 to cout
+    20 ns  8-bit  a=ff b=00 cin=0 | cout=0 sum=ff (=255)              | 8-bit worst case, opposite direction
+    30 ns  SIMD   a=ff b=00 cin=1 | hi: cout=0 sum=f (=15)  lo: cout_lo=1 sum=0 (=16) | SIMD: same inputs, carry must stop at bit 3
+    40 ns  SIMD   a=ff b=00 cin=0 | hi: cout=0 sum=f (=15)  lo: cout_lo=0 sum=f (=15) | SIMD: 15+0 | 15+0
+    50 ns  8-bit  a=0f b=01 cin=0 | cout=0 sum=10 (= 16)              | 8-bit: 15 + 1 = 16 (carry into high nibble)
+    60 ns  SIMD   a=0f b=01 cin=0 | hi: cout=0 sum=0 (= 0)  lo: cout_lo=1 sum=0 (=16) | SIMD: low 15+1 = 16 -> cout_lo, high 0+0
+    70 ns  8-bit  a=7a b=3c cin=1 | cout=0 sum=b7 (=183)              | 8-bit: 122 + 60 + 1 = 183
+    80 ns  SIMD   a=7a b=3c cin=1 | hi: cout=0 sum=a (=10)  lo: cout_lo=1 sum=7 (=23) | SIMD: high 7+3 = 10, low 10+12+1 = 23
+    90 ns  8-bit  a=ff b=ff cin=1 | cout=1 sum=ff (=511)              | 8-bit: 255 + 255 + 1 = 511
+   100 ns  SIMD   a=ff b=ff cin=1 | hi: cout=1 sum=e (=30)  lo: cout_lo=1 sum=f (=31) | SIMD: high 15+15 = 30, low 15+15+1 = 31
+   110 ns  8-bit  a=88 b=88 cin=0 | cout=1 sum=10 (=272)              | 8-bit: 136 + 136 = 272
+   120 ns  SIMD   a=88 b=88 cin=0 | hi: cout=1 sum=0 (=16)  lo: cout_lo=1 sum=0 (=16) | SIMD: 8+8 = 16 in both halves
+directed vectors: 0 errors
+---- 2) exhaustive: 2 modes x 131072 combinations ----
+exhaustive: 262144 vectors checked (baseline compared in 8-bit mode too), 0 errors in total
+TOTAL ERRORS = 0
+$finish called at time : 2621560 ns : File "/home/akshay/vivado_sim/simd8/tb_simd8.v" Line 85
+exit
+INFO: xsimkernel Simulation Memory Usage: 288004 KB (Peak: 345536 KB), Simulation CPU Usage: 3560 ms
+INFO: [Common 17-206] Exiting xsim at Sun Nov  1 11:26:44 2026...

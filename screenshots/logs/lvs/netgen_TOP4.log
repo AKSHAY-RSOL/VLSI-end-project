@@ -1,0 +1,34 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file lay_TOP4.spice
+Reading netlist file schem_TOP4.spice
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file lvs_TOP4.out
+Logging to file "lvs_TOP4.out" enabled
+Contents of circuit 1:  Circuit: 'TOP4'
+Circuit TOP4 contains 409 device instances.
+  Class: pfet                  instances: 198
+  Class: nfet                  instances: 211
+Circuit contains 228 nets.
+Contents of circuit 2:  Circuit: 'TOP4'
+Circuit TOP4 contains 409 device instances.
+  Class: pfet                  instances: 198
+  Class: nfet                  instances: 211
+Circuit contains 228 nets.
+
+Circuit 1 contains 409 devices, Circuit 2 contains 409 devices.
+Circuit 1 contains 228 nets,    Circuit 2 contains 228 nets.
+
+Circuits match with 28 symmetries.
+Netlists match with 28 symmetries.
+Circuits match correctly.
+Result: Circuits match uniquely.
+Logging to file "lvs_TOP4.out" disabled
+LVS Done.

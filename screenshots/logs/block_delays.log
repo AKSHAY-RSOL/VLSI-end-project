@@ -1,0 +1,8 @@
+
+worst single-input transition of each block (input 50 % -> last output 50 %), every output loaded by a unit inverter
+PGBLK     schematic : slots 40/40, wrong outputs 0, worst  117.1 ps   00010000 (a0 a1 a2 a3 b0 b1 b2 b3) -> 00010001   last output p3 fall
+PGBLK     postlayout: slots 40/40, wrong outputs 0, worst  134.1 ps   10000000 (a0 a1 a2 a3 b0 b1 b2 b3) -> 10001000   last output p0 fall
+CARRYBLK  schematic : slots 1530/1530, wrong outputs 0, worst  353.4 ps   000111110 (gb0 gb1 gb2 gb3 pb0 pb1 pb2 pb3 c0) -> 000011110   last output c4 rise
+CARRYBLK  postlayout: slots 1530/1530, wrong outputs 0, worst  328.6 ps   110111110 (gb0 gb1 gb2 gb3 pb0 pb1 pb2 pb3 c0) -> 110011110   last output c4 rise
+SUMBLK    schematic : slots 40/40, wrong outputs 0, worst   89.6 ps   00000000 (pb0 pb1 pb2 pb3 c0 c1 c2b c3b) -> 00010000   last output s3 rise
+SUMBLK    postlayout: slots 40/40, wrong outputs 0, worst   89.7 ps   00000000 (pb0 pb1 pb2 pb3 c0 c1 c2b c3b) -> 00010000   last output s3 rise

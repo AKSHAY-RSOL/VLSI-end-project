@@ -1,0 +1,34 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file lay_CGATE.spice
+Reading netlist file schem_CGATE.spice
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file lvs_CGATE.out
+Logging to file "lvs_CGATE.out" enabled
+Contents of circuit 1:  Circuit: 'CGATE'
+Circuit CGATE contains 10 device instances.
+  Class: pfet                  instances:   4
+  Class: nfet                  instances:   6
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'CGATE'
+Circuit CGATE contains 10 device instances.
+  Class: pfet                  instances:   4
+  Class: nfet                  instances:   6
+Circuit contains 9 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+Circuits match with 3 symmetries.
+Netlists match with 3 symmetries.
+Circuits match correctly.
+Result: Circuits match uniquely.
+Logging to file "lvs_CGATE.out" disabled
+LVS Done.

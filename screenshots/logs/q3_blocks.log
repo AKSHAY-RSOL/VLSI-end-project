@@ -1,0 +1,26 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part i q3: block-level functional check of the three adder modules of fig. 1(ii) (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 54274
+PG block: 512 input vectors checked, 0 wrong
+carry block: 512 input vectors checked, 0 wrong
+sum block: 512 input vectors checked, 0 wrong
+
+ngspice-45.2 done

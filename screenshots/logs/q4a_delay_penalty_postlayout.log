@@ -1,0 +1,40 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part ii q4a (postlayout): delay penalty of the carry-gating cell, a = ff, b = 00, cin0 toggling (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 3020
+simd_s7_r           =  6.328317e-10 targ=  2.777031e-09 trig=  2.144199e-09
+simd_s7_f           =  5.866944e-10 targ=  4.731071e-09 trig=  4.144376e-09
+simd_co_r           =  4.795831e-10 targ=  2.623783e-09 trig=  2.144199e-09
+Reset re-loads circuit ** part ii q4a (postlayout): delay penalty of the carry-gating cell, a = ff, b = 00, cin0 toggling (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q4a (postlayout): delay penalty of the carry-gating cell, a = ff, b = 00, cin0 toggling (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 3020
+base_s7_r           =  6.114341e-10 targ=  2.755628e-09 trig=  2.144194e-09
+base_s7_f           =  5.514789e-10 targ=  4.695852e-09 trig=  4.144373e-09
+base_co_r           =  4.581279e-10 targ=  2.602322e-09 trig=  2.144194e-09
+Cin0 -> S7 rise / fall: baseline 6.11434E-10 / 5.51479E-10 s, SIMD 6.32832E-10 / 5.86694E-10 s
+t_pd,baseline = 6.11434E-10 s, t_pd,SIMD = 6.32832E-10 s, delay penalty = 2.13979E-11 s = 3.49962 %
+
+ngspice-45.2 done

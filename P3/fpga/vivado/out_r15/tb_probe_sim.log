@@ -1,0 +1,40 @@
+VCD info: dumpfile tb_probe.vcd opened for output.
+probe off: la = 0 for 200 cycles
+cla4 sweep (first 20 vectors as the analyzer sees them):
+  (capture: vector 0 at t = 45146000 ps)
+  n=  0  a= 0 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 0  ch6 C4=0  ch7 err=0
+  n=  1  a= 1 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 1  ch6 C4=0  ch7 err=0
+  n=  2  a= 2 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 2  ch6 C4=0  ch7 err=0
+  n=  3  a= 3 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 3  ch6 C4=0  ch7 err=0
+  n=  4  a= 4 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 4  ch6 C4=0  ch7 err=0
+  n=  5  a= 5 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 5  ch6 C4=0  ch7 err=0
+  n=  6  a= 6 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 6  ch6 C4=0  ch7 err=0
+  n=  7  a= 7 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 7  ch6 C4=0  ch7 err=0
+  n=  8  a= 8 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 8  ch6 C4=0  ch7 err=0
+  n=  9  a= 9 b= 0 c0=0 | ch1 c0=0  ch2-5 S= 9  ch6 C4=0  ch7 err=0
+  n= 10  a=10 b= 0 c0=0 | ch1 c0=0  ch2-5 S=10  ch6 C4=0  ch7 err=0
+  n= 11  a=11 b= 0 c0=0 | ch1 c0=0  ch2-5 S=11  ch6 C4=0  ch7 err=0
+  n= 12  a=12 b= 0 c0=0 | ch1 c0=0  ch2-5 S=12  ch6 C4=0  ch7 err=0
+  n= 13  a=13 b= 0 c0=0 | ch1 c0=0  ch2-5 S=13  ch6 C4=0  ch7 err=0
+  n= 14  a=14 b= 0 c0=0 | ch1 c0=0  ch2-5 S=14  ch6 C4=0  ch7 err=0
+  n= 15  a=15 b= 0 c0=0 | ch1 c0=0  ch2-5 S=15  ch6 C4=0  ch7 err=0
+  n= 16  a= 0 b= 1 c0=0 | ch1 c0=0  ch2-5 S= 1  ch6 C4=0  ch7 err=0
+  n= 17  a= 1 b= 1 c0=0 | ch1 c0=0  ch2-5 S= 2  ch6 C4=0  ch7 err=0
+  n= 18  a= 2 b= 1 c0=0 | ch1 c0=0  ch2-5 S= 3  ch6 C4=0  ch7 err=0
+  n= 19  a= 3 b= 1 c0=0 | ch1 c0=0  ch2-5 S= 4  ch6 C4=0  ch7 err=0
+cla4 sweep: 512 vectors checked, 512 distinct (a, b, c0), 0 channel mismatches, error flag high on 0
+  (capture: vector 0 at t = 127066000 ps)
+cla4 + fault: error flag high on 32 of 512 vectors (expected 32: a = 1111), 0 mismatches
+  (capture: vector 0 at t = 208986000 ps)
+SIMD low nibble (ch1 c0, ch2-5 S0..S3, ch6 cout_lo): 1024 vectors, 0 mismatches, error flag high on 0
+  (capture: vector 0 at t = 331866000 ps)
+SIMD high nibble (ch1 mode, ch2-5 S4..S7, ch6 cout): 1024 vectors, 1024 distinct, 0 mismatches, error flag high on 0
+  (capture: vector 0 at t = 495706000 ps)
+SIMD high nibble + fault: error flag high on 64 of 1024 vectors (expected 64), 0 mismatches
+slow option: ch0 period = 400 ns = 40 board clocks (expected 40)
+  (capture: vector 0 at t = 782746000 ps)
+slow option, cla4 sweep: 0 mismatches, error flag high on 0
+fast option: ch0 period = 8 board clocks (expected 8; on the board 100 -> 1 MHz)
+self-test (100 MHz, unchanged path) passed while the probe ran: led11 = 1
+probe-mode simulation: 0 errors
+tb_probe.v:131: $finish called at 2626836000 (1ps)

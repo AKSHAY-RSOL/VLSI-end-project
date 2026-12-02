@@ -1,0 +1,22 @@
+input a0: 767 of 767 slots simulated, wrong outputs 0, slowest flip  464.7 ps  A=0011 B=1100 c0=1 -> A=0010 B=1100 c0=1  C4 fall
+input a1: 767 of 767 slots simulated, wrong outputs 0, slowest flip  480.4 ps  A=1001 B=0001 c0=0 -> A=1011 B=0001 c0=0  S2 rise
+input a2: 767 of 767 slots simulated, wrong outputs 0, slowest flip  473.2 ps  A=0011 B=0010 c0=0 -> A=0111 B=0010 c0=0  S3 rise
+input a3: 767 of 767 slots simulated, wrong outputs 0, slowest flip  451.1 ps  A=0110 B=0111 c0=0 -> A=1110 B=0111 c0=0  C4 rise
+input b0: 767 of 767 slots simulated, wrong outputs 0, slowest flip  472.1 ps  A=1101 B=1010 c0=0 -> A=1101 B=1011 c0=0  S3 rise
+input b1: 767 of 767 slots simulated, wrong outputs 0, slowest flip  505.4 ps  A=1001 B=0001 c0=0 -> A=1001 B=0011 c0=0  S2 rise
+input b2: 767 of 767 slots simulated, wrong outputs 0, slowest flip  498.2 ps  A=0011 B=0010 c0=0 -> A=0011 B=0110 c0=0  S3 rise
+input b3: 767 of 767 slots simulated, wrong outputs 0, slowest flip  476.1 ps  A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0  C4 rise
+input c0: 767 of 767 slots simulated, wrong outputs 0, slowest flip  339.6 ps  A=0001 B=0110 c0=0 -> A=0001 B=0110 c0=1  S3 rise
+
+slots simulated: 6903 of 6903 (4608 of them are single-bit flips),  wrong final outputs: 0
+10 slowest single-bit transitions (switching input 50 % -> last output 50 %):
+    505.4 ps   A=1001 B=0001 c0=0 -> A=1001 B=0011 c0=0   (flip b1)   slowest output S2 rise
+    505.4 ps   A=0101 B=0101 c0=0 -> A=0101 B=0111 c0=0   (flip b1)   slowest output S2 rise
+    504.9 ps   A=0001 B=0001 c0=0 -> A=0001 B=0011 c0=0   (flip b1)   slowest output S2 rise
+    504.9 ps   A=0001 B=1001 c0=0 -> A=0001 B=1011 c0=0   (flip b1)   slowest output S2 rise
+    503.2 ps   A=1001 B=1001 c0=0 -> A=1001 B=1011 c0=0   (flip b1)   slowest output S2 rise
+    503.1 ps   A=0101 B=1101 c0=0 -> A=0101 B=1111 c0=0   (flip b1)   slowest output S2 rise
+    503.1 ps   A=1101 B=0101 c0=0 -> A=1101 B=0111 c0=0   (flip b1)   slowest output S2 rise
+    503.0 ps   A=1101 B=1101 c0=0 -> A=1101 B=1111 c0=0   (flip b1)   slowest output S2 rise
+    501.5 ps   A=0101 B=0101 c0=1 -> A=0101 B=0111 c0=1   (flip b1)   slowest output S2 rise
+    501.5 ps   A=1001 B=0001 c0=1 -> A=1001 B=0011 c0=1   (flip b1)   slowest output S2 rise

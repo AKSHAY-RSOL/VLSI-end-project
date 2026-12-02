@@ -1,0 +1,142 @@
+magic
+tech scmos
+timestamp 1794548795
+<< checkpaint >>
+rect -75 129 233 132
+rect -83 -36 233 129
+rect -83 -67 231 -36
+<< nwell >>
+rect -8 31 166 65
+<< metal1 >>
+rect -2 58 164 62
+rect -11 0 164 4
+<< m2contact >>
+rect -7 57 -2 62
+rect -16 0 -11 5
+<< metal2 >>
+rect -16 5 -11 62
+rect -7 0 -2 57
+rect 82 44 87 54
+rect 114 50 119 56
+rect 10 28 15 36
+rect 19 28 24 36
+rect 28 28 33 36
+rect 37 28 42 33
+rect 46 28 51 36
+rect 55 28 60 36
+rect 64 28 69 36
+rect 73 28 78 36
+rect 94 32 99 38
+rect 103 28 108 36
+rect 126 32 131 38
+rect 135 28 140 36
+rect 146 28 151 36
+rect 155 28 160 36
+rect 94 22 99 28
+rect 126 22 131 28
+<< m3contact >>
+rect 82 54 87 59
+rect 114 56 119 61
+rect 10 36 15 41
+rect 19 36 24 41
+rect 28 36 33 41
+rect 37 33 42 38
+rect 55 36 60 41
+rect 64 36 69 41
+rect 73 36 78 41
+rect 94 38 99 43
+rect 103 36 108 41
+rect 126 38 131 43
+rect 146 36 151 41
+rect 155 36 160 41
+rect 94 17 99 22
+<< metal3 >>
+rect 87 55 103 58
+rect 147 58 150 59
+rect 119 56 150 58
+rect 115 55 150 56
+rect 115 54 118 55
+rect 51 46 94 49
+rect 94 43 99 45
+rect 24 37 28 40
+rect 38 40 41 41
+rect 38 38 46 40
+rect 42 37 46 38
+rect 147 41 150 55
+rect 56 22 59 36
+rect 74 31 77 36
+rect 104 31 107 36
+rect 74 28 107 31
+rect 74 27 77 28
+rect 104 27 107 28
+rect 127 31 130 38
+rect 119 28 130 31
+rect 127 27 130 28
+rect 95 22 98 23
+rect 56 19 94 22
+rect 56 18 59 19
+rect 99 19 114 22
+<< m234contact >>
+rect 46 36 51 41
+rect 135 36 140 41
+rect 126 17 131 22
+<< m4contact >>
+rect 103 54 108 59
+rect 46 45 51 50
+rect 94 45 99 50
+rect 114 27 119 32
+rect 114 18 119 23
+<< metal4 >>
+rect 104 50 107 54
+rect 47 41 50 45
+rect 95 32 98 45
+rect 136 41 139 45
+rect 115 23 118 27
+rect 127 22 130 27
+<< m5contact >>
+rect 103 45 108 50
+rect 135 45 140 50
+rect 94 27 99 32
+rect 126 27 131 32
+<< metal5 >>
+rect 108 46 135 49
+rect 99 28 126 31
+use IW_6_9  f_di
+timestamp 1794548795
+transform 1 0 62 0 1 0
+box 0 0 18 63
+use IW_3_6  f_k1
+timestamp 1794548795
+transform 1 0 8 0 1 0
+box 0 0 18 63
+use IW_4_14  f_k2
+timestamp 1794548795
+transform 1 0 26 0 1 0
+box 0 0 18 63
+use IW_3_8  f_kb
+timestamp 1794548795
+transform 1 0 44 0 1 0
+box 0 0 18 63
+use CINVW_6_18  f_ms
+timestamp 1794548795
+transform 1 0 80 0 1 0
+box 0 0 32 63
+use IW_4_4  f_oq
+timestamp 1794548795
+transform 1 0 144 0 1 0
+box 0 0 18 63
+use CINVW_6_7  f_sl
+timestamp 1794548795
+transform 1 0 112 0 1 0
+box 0 0 32 63
+use TAP  tap0_0
+timestamp 1794548795
+transform 1 0 0 0 1 0
+box 0 0 8 65
+<< labels >>
+rlabel metal2 -16 0 -11 6 0 gnd
+rlabel metal2 -7 0 -2 6 0 vdd
+rlabel metal3 65 37 68 40 0 d
+rlabel metal3 11 37 14 40 0 clk
+rlabel metal3 156 37 159 40 0 q
+<< end >>

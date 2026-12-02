@@ -1,0 +1,50 @@
+** Logic-family comparison 2: dynamic (domino) Manchester carry chain vs the static carry block (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include families.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Vclk iclk gnd pulse(0 1.8 1n 50p 50p 0.95n 2n)
+Xbc1 iclk clkb INV S=2
+Xbc2 clkb clk INV S=8
+Vp ip gnd pwl(0 1.8 2.0n 1.8 2.05n 0 3.2n 0 3.25n 1.8)
+Vg ig gnd dc 0
+Vc ic gnd pwl(0 1.8 2.0n 1.8 2.05n 0)
+Xbp ip pp BUF
+Xbg ig gg BUF
+Xbcc ic cc BUF
+Xd1 clk cc pp pp pp pp gg gg gg gg c1 c2 c3 c4 MCC4
+Xd2 clk cc pp pp pp pp gg gg gg gg n1 n2 n3 n4 MCC4NSP
+XL1 c4 l1 INV
+XL2 n4 l2 INV
+Vgb gbs gnd 1.8
+Vpb pbs gnd 0
+Vc0 ic0 gnd pulse(0 1.8 1n 50p 50p 1.95n 4n)
+Xbc0 ic0 sc0 BUF
+Xst gbs gbs gbs gbs pbs pbs pbs pbs sc0 sc1 sc2b sc3b sc4 CARRYBLK
+XL3 sc4 l3 INV
+.include ../../lib/cla4.inc
+.tran 1p 4.5n
+.control
+set noinit
+run
+meas tran domino_clk_to_c1 trig v(clk) val=0.9 rise=1 targ v(c1) val=0.9 rise=1
+meas tran domino_clk_to_c2 trig v(clk) val=0.9 rise=1 targ v(c2) val=0.9 rise=1
+meas tran domino_clk_to_c3 trig v(clk) val=0.9 rise=1 targ v(c3) val=0.9 rise=1
+meas tran domino_clk_to_c4 trig v(clk) val=0.9 rise=1 targ v(c4) val=0.9 rise=1
+meas tran static_c0_to_c4 trig v(sc0) val=0.9 rise=1 targ v(sc4) val=0.9 rise=1
+meas tran x4min_with MIN v(xd1.X4) FROM=3n TO=4n
+meas tran x4min_without MIN v(xd2.X4) FROM=3n TO=4n
+meas tran c4max_with MAX v(c4) FROM=3n TO=4n
+meas tran c4max_without MAX v(n4) FROM=3n TO=4n
+print domino_clk_to_c1 domino_clk_to_c2 domino_clk_to_c3 domino_clk_to_c4 static_c0_to_c4
+print x4min_with x4min_without c4max_with c4max_without
+set curplottitle="Akshay-2025112021-P1-compare2-domino-carry-chain-clk-X4-c4"
+plot v(clk)+4 v(xd1.X4)+2 v(c4)
+set curplottitle="Akshay-2025112021-P1-compare2-charge-sharing-X4-with-and-without-secondary-precharge"
+plot v(clk)+4 v(xd1.X4)+2 v(xd2.X4)+2 v(c4) v(n4) xlimit 2n 4.5n
+.endc
+.end

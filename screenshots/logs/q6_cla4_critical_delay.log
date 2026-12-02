@@ -1,0 +1,68 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part i q6 / q9 (schematic): worst-case propagation delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 5020
+tphl_s0             =  7.851169e-11 targ=  1.246173e-09 trig=  1.167661e-09
+tphl_s1             =  2.515756e-10 targ=  1.419236e-09 trig=  1.167661e-09
+tphl_s2             =  1.283589e-10 targ=  1.296020e-09 trig=  1.167661e-09
+tphl_s3             =  3.009819e-10 targ=  1.468643e-09 trig=  1.167661e-09
+tplh_c4             =  1.399582e-10 targ=  1.307619e-09 trig=  1.167661e-09
+tplh_s0             =  9.048454e-11 targ=  3.256662e-09 trig=  3.166178e-09
+tplh_s1             =  2.490528e-10 targ=  3.415230e-09 trig=  3.166178e-09
+tplh_s2             =  1.309474e-10 targ=  3.297125e-09 trig=  3.166178e-09
+tplh_s3             =  2.890201e-10 targ=  3.455198e-09 trig=  3.166178e-09
+tphl_c4             =  1.345566e-10 targ=  3.300734e-09 trig=  3.166178e-09
+tpd_c0rise = 3.009819e-10
+tpd_c0fall = 2.890201e-10
+tpd_max = 3.009819e-10
+Reset re-loads circuit ** part i q6 / q9 (schematic): worst-case propagation delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Circuit: ** part i q6 / q9 (schematic): worst-case propagation delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 5020
+w_s1_rise           =  3.174831e-10 targ=  1.455275e-09 trig=  1.137792e-09
+w_s3_rise           =  5.016226e-10 targ=  1.639415e-09 trig=  1.137792e-09
+w_c4_rise           =  4.577002e-10 targ=  1.595493e-09 trig=  1.137792e-09
+w_s1_fall           =  2.406803e-10 targ=  3.375207e-09 trig=  3.134527e-09
+w_s3_fall           =  3.703935e-10 targ=  3.504921e-09 trig=  3.134527e-09
+w_c4_fall           =  3.325544e-10 targ=  3.467081e-09 trig=  3.134527e-09
+tpd_multi = 5.016226e-10
+Reset re-loads circuit ** part i q6 / q9 (schematic): worst-case propagation delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Circuit: ** part i q6 / q9 (schematic): worst-case propagation delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 5020
+z_s1_fall           =  1.590102e-10 targ=  1.281406e-09 trig=  1.122396e-09
+z_s2_rise           =  5.093255e-10 targ=  1.631721e-09 trig=  1.122396e-09
+z_s1_rise           =  1.814327e-10 targ=  3.307944e-09 trig=  3.126511e-09
+z_s2_fall           =  4.021014e-10 targ=  3.528612e-09 trig=  3.126511e-09
+tpd_b1flip = 5.093255e-10
+problem vector 3.00982E-10 s, multi-bit 5.01623E-10 s, b1 flip 5.09326E-10 s
+tpd_max_overall = 5.093260e-10
+
+ngspice-45.2 done

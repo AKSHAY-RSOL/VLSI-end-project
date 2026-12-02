@@ -1,0 +1,33 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** logic-family comparison 4: single nmos pass transistor (ptl) passing a 1, with and without a level restorer (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 4020
+vhigh_nmos_only     =  1.143907e+00
+vhigh_restored      =  1.800000e+00
+vhigh_tg            =  1.799895e+00
+istat_nmos_only     =  1.985828e-05
+istat_restored      =  1.788755e-11
+vhigh_nmos_only = 1.143907e+00
+vhigh_restored = 1.800000e+00
+vhigh_tg = 1.799895e+00
+istat_nmos_only = 1.985828e-05
+istat_restored = 1.788755e-11
+
+ngspice-45.2 done

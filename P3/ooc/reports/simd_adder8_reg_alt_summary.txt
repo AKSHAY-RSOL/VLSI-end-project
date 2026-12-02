@@ -1,0 +1,1 @@
+simd_adder8_reg (alt): LUT 10, FF 28, CARRY4 3, WNS at 1 ns = -1.559 ns, T_min = 2.559 ns, Fmax = 390.8 MHz

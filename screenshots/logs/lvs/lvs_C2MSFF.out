@@ -1,0 +1,22 @@
+
+Subcircuit summary:
+Circuit 1: C2MSFF                          |Circuit 2: C2MSFF                          
+-------------------------------------------|-------------------------------------------
+pfet (9)                                   |pfet (9)                                   
+nfet (9)                                   |nfet (9)                                   
+Number of devices: 18                      |Number of devices: 18                      
+Number of nets: 15                         |Number of nets: 15                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: C2MSFF                          |Circuit 2: C2MSFF                          
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+d                                          |d                                          
+q                                          |q                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes C2MSFF and C2MSFF are equivalent.
+Circuits match uniquely.

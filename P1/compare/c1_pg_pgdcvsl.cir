@@ -1,0 +1,54 @@
+** Logic-family comparison 1: propagate/generate cell in DCVSL (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include families.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Va ia gnd pwl(0 0 1n 0 1.05n 1.8 3n 1.8 3.05n 0 6n 0 6.05n 1.8 8n 1.8 8.05n 0)
+Van ian gnd pwl(0 1.8 1n 1.8 1.05n 0 3n 0 3.05n 1.8 6n 1.8 6.05n 0 8n 0 8.05n 1.8)
+Vb ib gnd pwl(0 0 2n 0 2.05n 1.8 4n 1.8 4.05n 0 5n 0 5.05n 1.8 7n 1.8 7.05n 0)
+Vbn ibn gnd pwl(0 1.8 2n 1.8 2.05n 0 4n 0 4.05n 1.8 5n 1.8 5.05n 0 7n 0 7.05n 1.8)
+Xba ia a BUF
+Xban ian an BUF
+Xbb ib b BUF
+Xbbn ibn bn BUF
+Xpg a an b bn p pn gn PGDCVSL
+XL1 pn l1 INV S=6
+XL2 gn l2 INV S=3
+XL3 p l3 INV S=2
+.tran 1p 9n
+.control
+set noinit
+run
+meas tran d1_p trig v(a) val=0.9 td=0.8n rise=1 targ v(p) val=0.9 td=0.8n cross=1
+meas tran d1_pn trig v(a) val=0.9 td=0.8n rise=1 targ v(pn) val=0.9 td=0.8n cross=1
+meas tran d2_p trig v(b) val=0.9 td=1.8n rise=1 targ v(p) val=0.9 td=1.8n cross=1
+meas tran d2_pn trig v(b) val=0.9 td=1.8n rise=1 targ v(pn) val=0.9 td=1.8n cross=1
+meas tran d2_gn trig v(b) val=0.9 td=1.8n rise=1 targ v(gn) val=0.9 td=1.8n cross=1
+meas tran d3_p trig v(a) val=0.9 td=2.8n fall=1 targ v(p) val=0.9 td=2.8n cross=1
+meas tran d3_pn trig v(a) val=0.9 td=2.8n fall=1 targ v(pn) val=0.9 td=2.8n cross=1
+meas tran d3_gn trig v(a) val=0.9 td=2.8n fall=1 targ v(gn) val=0.9 td=2.8n cross=1
+meas tran d4_p trig v(b) val=0.9 td=3.8n fall=1 targ v(p) val=0.9 td=3.8n cross=1
+meas tran d4_pn trig v(b) val=0.9 td=3.8n fall=1 targ v(pn) val=0.9 td=3.8n cross=1
+meas tran d5_p trig v(b) val=0.9 td=4.8n rise=1 targ v(p) val=0.9 td=4.8n cross=1
+meas tran d5_pn trig v(b) val=0.9 td=4.8n rise=1 targ v(pn) val=0.9 td=4.8n cross=1
+meas tran d6_p trig v(a) val=0.9 td=5.8n rise=1 targ v(p) val=0.9 td=5.8n cross=1
+meas tran d6_pn trig v(a) val=0.9 td=5.8n rise=1 targ v(pn) val=0.9 td=5.8n cross=1
+meas tran d6_gn trig v(a) val=0.9 td=5.8n rise=1 targ v(gn) val=0.9 td=5.8n cross=1
+meas tran d7_p trig v(b) val=0.9 td=6.8n fall=1 targ v(p) val=0.9 td=6.8n cross=1
+meas tran d7_pn trig v(b) val=0.9 td=6.8n fall=1 targ v(pn) val=0.9 td=6.8n cross=1
+meas tran d7_gn trig v(b) val=0.9 td=6.8n fall=1 targ v(gn) val=0.9 td=6.8n cross=1
+meas tran d8_p trig v(a) val=0.9 td=7.8n fall=1 targ v(p) val=0.9 td=7.8n cross=1
+meas tran d8_pn trig v(a) val=0.9 td=7.8n fall=1 targ v(pn) val=0.9 td=7.8n cross=1
+let tp_xor = max(d1_p, max(d1_pn, max(d2_p, max(d2_pn, max(d3_p, max(d3_pn, max(d4_p, max(d4_pn, max(d5_p, max(d5_pn, max(d6_p, max(d6_pn, max(d7_p, max(d7_pn, max(d8_p, d8_pn)))))))))))))))
+let tp_and = max(d2_gn, max(d3_gn, max(d6_gn, d7_gn)))
+meas tran qsup INTEG i(Vdd) FROM=0.5n TO=9n
+let e_per_transition = -1.8*qsup/8
+print tp_xor tp_and e_per_transition
+set curplottitle="Akshay-2025112021-P1-compare1-PGDCVSL-outputs"
+plot v(a)+6 v(b)+4 v(p)+2 v(pn) v(gn)-2
+.endc
+.end

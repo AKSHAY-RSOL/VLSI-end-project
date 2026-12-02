@@ -1,0 +1,1551 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: score cand_fppl use512_0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_reg                                    1.8
+vdd_rail                                   1.8
+vdd_pg                                     1.8
+vdd_carry                                  1.8
+vdd_sum                                    1.8
+vdd_load                                   1.8
+vdd_oreg                                   1.8
+vdd_misc                                   1.8
+clk                                          0
+da0                                          0
+da1                                          0
+da2                                          0
+da3                                          0
+db0                                          0
+db1                                          0
+db2                                          0
+db3                                          0
+dc0                                          0
+xtop.xpl.fs3_ms/x                  5.02346e-09
+s3                                         1.8
+xtop.c0                                    1.8
+s0                                         1.8
+xtop.xpl.ip0/y                     5.66055e-09
+xtop.xpl.p10/b                             1.8
+xtop.xpl.fs0_ms/x                  6.96707e-09
+xtop.xpl.fs0_kb/a                  9.55506e-09
+xtop.xpl.fs0_sl/x                          1.8
+xtop.xpl.fs0_kb/y                          1.8
+xtop.xpl.x1b1/o                    6.40006e-08
+xtop.xpl.p21/b                             1.8
+xtop.xpl.fs3_kb/a                  9.55506e-09
+xtop.xpl.fs3_sl/x                          1.8
+xtop.xpl.fs3_kb/y                          1.8
+xtop.xpl.st1/i                             1.8
+s1                                         1.8
+xtop.xpl.ip1/y                     5.66055e-09
+xtop.xpl.x1b2/o                    6.40058e-08
+xtop.xpl.p32/b                             1.8
+xtop.xpl.fc0_iq/a                    0.0241222
+xtop.xpl.fc0_s2/o                          1.8
+xtop.xpl.fa2_f2/a                    0.0241223
+xtop.xpl.fa2_s2/o                          1.8
+xtop.xpl.fb1_f2/a                    0.0241223
+xtop.xpl.fb1_s2/o                          1.8
+xtop.xpl.x1b3/o                    7.99844e-08
+xtop.xpl.p32/a                             1.8
+xtop.xpl.st2/i                     3.11468e-08
+s2                                         1.8
+xtop.xpl.ip2/y                     5.66055e-09
+xtop.xpl.ip0/a                             1.8
+xtop.xpl.st3/i                     3.11571e-08
+xtop.xpl.ip3/y                     5.66056e-09
+xtop.xpl.ip1/a                             1.8
+xtop.bn0                           5.66307e-09
+xtop.xpl.y10/o                             1.8
+xtop.a0                                    1.8
+xtop.b0                                    1.8
+xtop.xpl.p30/b                     1.42469e-09
+xtop.xpl.g30/a                             1.8
+xtop.xpl.ip2/a                             1.8
+xtop.an0                              4.34e-08
+xtop.bn1                           8.88971e-09
+xtop.xpl.y11/o                             1.8
+xtop.a1                                    1.8
+xtop.b1                                    1.8
+qc4                                        1.8
+xtop.xpl.fc4_sl/y                    0.0267374
+xtop.xpl.ip3/a                             1.8
+xtop.bn2                           5.66308e-09
+xtop.xpl.y12/o                             1.8
+xtop.a2                                    1.8
+xtop.b2                                    1.8
+xtop.an1                           4.34557e-08
+xtop.an2                           4.34609e-08
+xtop.bn3                           5.66307e-09
+xtop.xpl.y13/o                             1.8
+xtop.a3                                    1.8
+xtop.b3                                    1.8
+xtop.xpl.fa2_s2/h                          1.8
+xtop.xpl.fb0_s2/h                          1.8
+qs1                                        1.8
+xtop.xpl.fs1_sl/y                     0.106926
+xtop.xpl.fs0_k2/a                          1.8
+xtop.an3                           5.94395e-08
+xtop.xpl.fa1_f2/a                    0.0241223
+xtop.xpl.fb3_s2/h                          1.8
+xtop.xpl.fc4_ms/x                  5.02345e-09
+c4                                         1.8
+xtop.xpl.fs3_k2/a                          1.8
+xtop.xpl.fb0_s2/o                          1.8
+xtop.xpl.fb2_f2/a                    0.0484234
+xtop.xpl.fs2_kb/y                          1.8
+xtop.xpl.fs2_kb/a                  1.10635e-08
+xtop.xpl.fc4_kb/a                  9.55506e-09
+xtop.xpl.fc4_sl/x                          1.8
+xtop.xpl.fc4_kb/y                          1.8
+xtop.xpl.fb3_s2/o                          1.8
+xtop.xpl.p32/y                     1.42641e-09
+xtop.xpl.c4/c                      1.09914e-08
+xtop.xpl.g32/y                             1.8
+xtop.xpl.fs1_ms/x                  5.02346e-09
+xtop.xpl.fs2_sl/x                          1.8
+xtop.xpl.fs2_sl/y                    0.0183297
+xtop.xpl.c4/a                      5.66395e-09
+xtop.xpl.lc4/y                     5.66049e-09
+xtop.xpl.g32/a                     6.42084e-09
+xtop.xpl.g32/c                     7.88494e-09
+xtop.xpl.g21/a                     7.88262e-09
+xtop.xpl.g21/y                             1.8
+xtop.xpl.fs1_kb/a                  9.55506e-09
+xtop.xpl.fs1_sl/x                          1.8
+xtop.xpl.fs1_kb/y                          1.8
+xtop.xpl.fb0_f2/a                    0.0241223
+xtop.xpl.fa1_s2/o                          1.8
+xtop.xpl.c4/b                              1.8
+xtop.xpl.fb3_f2/a                    0.0241223
+xtop.xpl.p21/y                     1.42641e-09
+xtop.xpl.ign0/y                    7.88263e-09
+xtop.xpl.fc4_k2/a                          1.8
+xtop.xpl.fa0_s2/h                          1.8
+xtop.xpl.fa3_s2/h                          1.8
+xtop.xpl.fa0_s2/o                          1.8
+xtop.xpl.fb1_s2/h                          1.8
+xtop.xpl.fs1_k2/a                          1.8
+qs2                                        1.8
+xtop.xpl.fa3_s2/o                          1.8
+xtop.xpl.fs0_sl/y                    0.0183929
+xtop.xpl.fa0_f2/a                    0.0241223
+xtop.xpl.fs2_ms/x                  5.02346e-09
+xtop.xpl.fs3_sl/y                    0.0183932
+xtop.xpl.x1b0/o                    6.25196e-08
+xtop.xpl.fb2_s2/o                          1.8
+xtop.xpl.fa3_f2/a                    0.0484235
+xtop.xpl.ls0/y                     7.87998e-09
+xtop.xpl.ls1/y                     7.87998e-09
+xtop.xpl.ls2/y                     7.87999e-09
+xtop.xpl.ls3/y                     7.87999e-09
+xtop.xpl.fa1_s2/h                          1.8
+qs0                                        1.8
+xtop.xpl.fb2_s2/h                          1.8
+xtop.xpl.fs2_k2/a                          1.8
+qs3                                        1.8
+xtop.xpl.fc0_s2/h                          1.8
+vdc0#branch                                  0
+vdb3#branch                                  0
+vdb2#branch                                  0
+vdb1#branch                                  0
+vdb0#branch                                  0
+vda3#branch                                  0
+vda2#branch                                  0
+vda1#branch                                  0
+vda0#branch                                  0
+vclk#branch                                  0
+v_misc#branch                                0
+v_oreg#branch                                0
+v_load#branch                                0
+v_sum#branch                                 0
+v_carry#branch                               0
+v_pg#branch                                  0
+v_rail#branch                                0
+v_reg#branch                                 0
+vdd#branch                        -4.89218e-09
+
+ Reference value :  7.45600e-11 Reference value :  2.74560e-10 Reference value :  4.74560e-10 Reference value :  6.78560e-10 Reference value :  8.49619e-10 Reference value :  1.01562e-09 Reference value :  1.16562e-09 Reference value :  1.33043e-09 Reference value :  1.52843e-09 Reference value :  1.69324e-09 Reference value :  1.85724e-09 Reference value :  2.03005e-09 Reference value :  2.20605e-09 Reference value :  2.40086e-09 Reference value :  2.56486e-09 Reference value :  2.73086e-09 Reference value :  2.89767e-09 Reference value :  3.08967e-09 Reference value :  3.26648e-09 Reference value :  3.43448e-09 Reference value :  3.59648e-09 Reference value :  3.76729e-09 Reference value :  3.96329e-09 Reference value :  4.13210e-09 Reference value :  4.29410e-09 Reference value :  4.45731e-09 Reference value :  4.64291e-09 Reference value :  4.83171e-09 Reference value :  4.98771e-09 Reference value :  5.14771e-09 Reference value :  5.31652e-09 Reference value :  5.51252e-09 Reference value :  5.68733e-09 Reference value :  5.84733e-09 Reference value :  6.01333e-09 Reference value :  6.18414e-09 Reference value :  6.38614e-09 Reference value :  6.54895e-09 Reference value :  6.70095e-09 Reference value :  6.86576e-09 Reference value :  7.03976e-09 Reference value :  7.22617e-09 Reference value :  7.38057e-09 Reference value :  7.53457e-09 Reference value :  7.68738e-09 Reference value :  7.86538e-09 Reference value :  8.05019e-09 Reference value :  8.21219e-09 Reference value :  8.37219e-09 Reference value :  8.53500e-09 Reference value :  8.72500e-09 Reference value :  8.88821e-09 Reference value :  9.05181e-09 Reference value :  9.21181e-09 Reference value :  9.37262e-09 Reference value :  9.56062e-09 Reference value :  9.72543e-09 Reference value :  9.88343e-09 Reference value :  1.00374e-08 Reference value :  1.02002e-08 Reference value :  1.03902e-08 Reference value :  1.05510e-08 Reference value :  1.07070e-08 Reference value :  1.08523e-08 Reference value :  1.10179e-08 Reference value :  1.11979e-08 Reference value :  1.13547e-08 Reference value :  1.14987e-08 Reference value :  1.16579e-08 Reference value :  1.18315e-08 Reference value :  1.20215e-08 Reference value :  1.21783e-08 Reference value :  1.23243e-08 Reference value :  1.24831e-08 Reference value :  1.26511e-08 Reference value :  1.28451e-08 Reference value :  1.29999e-08 Reference value :  1.31459e-08 Reference value :  1.33087e-08 Reference value :  1.34767e-08 Reference value :  1.36687e-08 Reference value :  1.38255e-08 Reference value :  1.39815e-08 Reference value :  1.41443e-08 Reference value :  1.43223e-08 Reference value :  1.45051e-08 Reference value :  1.46631e-08 Reference value :  1.48191e-08 Reference value :  1.49820e-08 Reference value :  1.51720e-08 Reference value :  1.53348e-08 Reference value :  1.54968e-08 Reference value :  1.56528e-08 Reference value :  1.58096e-08 Reference value :  1.59956e-08 Reference value :  1.61604e-08 Reference value :  1.63164e-08 Reference value :  1.64764e-08 Reference value :  1.66372e-08 Reference value :  1.68232e-08 Reference value :  1.69860e-08 Reference value :  1.71460e-08 Reference value :  1.73048e-08 Reference value :  1.74828e-08 Reference value :  1.76768e-08 Reference value :  1.78296e-08 Reference value :  1.79796e-08 Reference value :  1.81344e-08 Reference value :  1.83084e-08 Reference value :  1.85044e-08 Reference value :  1.86552e-08 Reference value :  1.87992e-08 Reference value :  1.89571e-08 Reference value :  1.91281e-08 Reference value :  1.93105e-08 Reference value :  1.94649e-08 Reference value :  1.96029e-08 Reference value :  1.97627e-08 Reference value :  1.99317e-08 Reference value :  2.01185e-08 Reference value :  2.02745e-08 Reference value :  2.04265e-08 Reference value :  2.05813e-08 Reference value :  2.07613e-08 Reference value :  2.09441e-08 Reference value :  2.11021e-08 Reference value :  2.12561e-08 Reference value :  2.14109e-08 Reference value :  2.15929e-08 Reference value :  2.17677e-08 Reference value :  2.19237e-08 Reference value :  2.20857e-08 Reference value :  2.22385e-08 Reference value :  2.24325e-08 Reference value :  2.26033e-08 Reference value :  2.27653e-08 Reference value :  2.29293e-08 Reference value :  2.30821e-08 Reference value :  2.32721e-08 Reference value :  2.34330e-08 Reference value :  2.35910e-08 Reference value :  2.37438e-08 Reference value :  2.39138e-08 Reference value :  2.41078e-08 Reference value :  2.42626e-08 Reference value :  2.44126e-08 Reference value :  2.45794e-08 Reference value :  2.47474e-08 Reference value :  2.49374e-08 Reference value :  2.50842e-08 Reference value :  2.52282e-08 Reference value :  2.53890e-08 Reference value :  2.55590e-08 Reference value :  2.57450e-08 Reference value :  2.58878e-08 Reference value :  2.60298e-08 Reference value :  2.61866e-08 Reference value :  2.63506e-08 Reference value :  2.65366e-08 Reference value :  2.66874e-08 Reference value :  2.68354e-08 Reference value :  2.69802e-08 Reference value :  2.71462e-08 Reference value :  2.73322e-08 Reference value :  2.74791e-08 Reference value :  2.76331e-08 Reference value :  2.77859e-08 Reference value :  2.79499e-08 Reference value :  2.81379e-08 Reference value :  2.82927e-08 Reference value :  2.84487e-08 Reference value :  2.86035e-08 Reference value :  2.87715e-08 Reference value :  2.89715e-08 Reference value :  2.91203e-08 Reference value :  2.92743e-08 Reference value :  2.94315e-08 Reference value :  2.96071e-08 Reference value :  2.97939e-08 Reference value :  2.99459e-08 Reference value :  3.00979e-08 Reference value :  3.02527e-08 Reference value :  3.04287e-08 Reference value :  3.06075e-08 Reference value :  3.07555e-08 Reference value :  3.08975e-08 Reference value :  3.10583e-08 Reference value :  3.12423e-08 Reference value :  3.14231e-08 Reference value :  3.15711e-08 Reference value :  3.17231e-08 Reference value :  3.18820e-08 Reference value :  3.20660e-08 Reference value :  3.22500e-08 Reference value :  3.24428e-08 Reference value :  3.26076e-08 Reference value :  3.27796e-08 Reference value :  3.30204e-08 Reference value :  3.32164e-08 Reference value :  3.34084e-08 Reference value :  3.35752e-08 Reference value :  3.37752e-08 Reference value :  3.39500e-08 Reference value :  3.41240e-08 Reference value :  3.43088e-08 Reference value :  3.45188e-08 Reference value :  3.47136e-08 Reference value :  3.48956e-08 Reference value :  3.50708e-08 Reference value :  3.52584e-08 Reference value :  3.54612e-08 Reference value :  3.56412e-08 Reference value :  3.58152e-08 Reference value :  3.59861e-08 Reference value :  3.61841e-08 Reference value :  3.63509e-08 Reference value :  3.65169e-08 Reference value :  3.66897e-08 Reference value :  3.69217e-08 Reference value :  3.71605e-08 Reference value :  3.73125e-08 Reference value :  3.74863e-08 Reference value :  3.76713e-08 Reference value :  3.78601e-08 Reference value :  3.80161e-08 Reference value :  3.81701e-08 Reference value :  3.83329e-08 Reference value :  3.85289e-08 Reference value :  3.87037e-08 Reference value :  3.88597e-08 Reference value :  3.90177e-08 Reference value :  3.91905e-08 Reference value :  3.93845e-08 Reference value :  3.95533e-08 Reference value :  3.97173e-08 Reference value :  3.98781e-08 Reference value :  4.00481e-08 Reference value :  4.02401e-08 Reference value :  4.03990e-08 Reference value :  4.05550e-08 Reference value :  4.07178e-08 Reference value :  4.09058e-08 Reference value :  4.10906e-08 Reference value :  4.12446e-08 Reference value :  4.14026e-08 Reference value :  4.15674e-08 Reference value :  4.17634e-08 Reference value :  4.19382e-08 Reference value :  4.21002e-08 Reference value :  4.22662e-08 Reference value :  4.24330e-08 Reference value :  4.26310e-08 Reference value :  4.27898e-08 Reference value :  4.29498e-08 Reference value :  4.31166e-08 Reference value :  4.32926e-08 Reference value :  4.34798e-08 Reference value :  4.36394e-08 Reference value :  4.37874e-08 Reference value :  4.39502e-08 Reference value :  4.41402e-08 Reference value :  4.43231e-08 Reference value :  4.44771e-08 Reference value :  4.46311e-08 Reference value :  4.47979e-08 Reference value :  4.49919e-08 Reference value :  4.51627e-08 Reference value :  4.53187e-08 Reference value :  4.54827e-08 Reference value :  4.56475e-08 Reference value :  4.58475e-08 Reference value :  4.60103e-08 Reference value :  4.61723e-08 Reference value :  4.63311e-08 Reference value :  4.65071e-08 Reference value :  4.67009e-08 Reference value :  4.68559e-08 Reference value :  4.70119e-08 Reference value :  4.71767e-08 Reference value :  4.73687e-08 Reference value :  4.75515e-08 Reference value :  4.77095e-08 Reference value :  4.78675e-08 Reference value :  4.80303e-08 Reference value :  4.82263e-08 Reference value :  4.83931e-08 Reference value :  4.85591e-08 Reference value :  4.87200e-08 Reference value :  4.88880e-08 Reference value :  4.90880e-08 Reference value :  4.92468e-08 Reference value :  4.94048e-08 Reference value :  4.95706e-08 Reference value :  4.97496e-08 Reference value :  4.99404e-08 Reference value :  5.00924e-08 Reference value :  5.02504e-08 Reference value :  5.04172e-08 Reference value :  5.06092e-08 Reference value :  5.07840e-08 Reference value :  5.09400e-08 Reference value :  5.11000e-08 Reference value :  5.12708e-08 Reference value :  5.14668e-08 Reference value :  5.16276e-08 Reference value :  5.17816e-08 Reference value :  5.19444e-08 Reference value :  5.21204e-08 Reference value :  5.23184e-08 Reference value :  5.24852e-08 Reference value :  5.26352e-08 Reference value :  5.27821e-08 Reference value :  5.29581e-08 Reference value :  5.31509e-08 Reference value :  5.33169e-08 Reference value :  5.34789e-08 Reference value :  5.36437e-08 Reference value :  5.38337e-08 Reference value :  5.40105e-08 Reference value :  5.41745e-08 Reference value :  5.43325e-08 Reference value :  5.44993e-08 Reference value :  5.46933e-08 Reference value :  5.48561e-08 Reference value :  5.50121e-08 Reference value :  5.51669e-08 Reference value :  5.53409e-08 Reference value :  5.55349e-08 Reference value :  5.56977e-08 Reference value :  5.58537e-08 Reference value :  5.60125e-08 Reference value :  5.61805e-08 Reference value :  5.63685e-08 Reference value :  5.65153e-08 Reference value :  5.66613e-08 Reference value :  5.68214e-08 Reference value :  5.69982e-08 Reference value :  5.71850e-08 Reference value :  5.73430e-08 Reference value :  5.74950e-08 Reference value :  5.76538e-08 Reference value :  5.78378e-08 Reference value :  5.80206e-08 Reference value :  5.81746e-08 Reference value :  5.83266e-08 Reference value :  5.84834e-08 Reference value :  5.86714e-08 Reference value :  5.88462e-08 Reference value :  5.90102e-08 Reference value :  5.91702e-08 Reference value :  5.93290e-08 Reference value :  5.95150e-08 Reference value :  5.96818e-08 Reference value :  5.98438e-08 Reference value :  6.00046e-08 Reference value :  6.01786e-08 Reference value :  6.03686e-08 Reference value :  6.05254e-08 Reference value :  6.06814e-08 Reference value :  6.08422e-08 Reference value :  6.10122e-08 Reference value :  6.12027e-08 Reference value :  6.13611e-08 Reference value :  6.15171e-08 Reference value :  6.16779e-08 Reference value :  6.18619e-08 Reference value :  6.20407e-08 Reference value :  6.22007e-08 Reference value :  6.23547e-08 Reference value :  6.25075e-08 Reference value :  6.26895e-08 Reference value :  6.28633e-08 Reference value :  6.30143e-08 Reference value :  6.31683e-08 Reference value :  6.33291e-08 Reference value :  6.35231e-08 Reference value :  6.36919e-08 Reference value :  6.38479e-08 Reference value :  6.40079e-08 Reference value :  6.41707e-08 Reference value :  6.43587e-08 Reference value :  6.45175e-08 Reference value :  6.46655e-08 Reference value :  6.48255e-08 Reference value :  6.49923e-08 Reference value :  6.51863e-08 Reference value :  6.53532e-08 Reference value :  6.55112e-08 Reference value :  6.56760e-08 Reference value :  6.58460e-08 Reference value :  6.60364e-08 Reference value :  6.61988e-08 Reference value :  6.63548e-08 Reference value :  6.65196e-08 Reference value :  6.67136e-08 Reference value :  6.69084e-08 Reference value :  6.70924e-08 Reference value :  6.72752e-08 Reference value :  6.74712e-08 Reference value :  6.76780e-08 Reference value :  6.78560e-08 Reference value :  6.80400e-08 Reference value :  6.82268e-08 Reference value :  6.84428e-08 Reference value :  6.86176e-08 Reference value :  6.87916e-08 Reference value :  6.89644e-08 Reference value :  6.91664e-08 Reference value :  6.93552e-08 Reference value :  6.95252e-08 Reference value :  6.97101e-08 Reference value :  6.99021e-08 Reference value :  7.01089e-08 Reference value :  7.02789e-08 Reference value :  7.04569e-08 Reference value :  7.06617e-08 Reference value :  7.08709e-08 Reference value :  7.10505e-08 Reference value :  7.12225e-08 Reference value :  7.14053e-08 Reference value :  7.16293e-08 Reference value :  7.18081e-08 Reference value :  7.19821e-08 Reference value :  7.21589e-08 Reference value :  7.23609e-08 Reference value :  7.25517e-08 Reference value :  7.27277e-08 Reference value :  7.29085e-08 Reference value :  7.31025e-08 Reference value :  7.33113e-08 Reference value :  7.34913e-08 Reference value :  7.36693e-08 Reference value :  7.38522e-08 Reference value :  7.40722e-08 Reference value :  7.42450e-08 Reference value :  7.44190e-08 Reference value :  7.45998e-08 Reference value :  7.48178e-08 Reference value :  7.50006e-08 Reference value :  7.51766e-08 Reference value :  7.53534e-08 Reference value :  7.55574e-08 Reference value :  7.57562e-08 Reference value :  7.59282e-08 Reference value :  7.61066e-08 Reference value :  7.62910e-08 Reference value :  7.65070e-08 Reference value :  7.66718e-08 Reference value :  7.68358e-08 Reference value :  7.70126e-08 Reference value :  7.72186e-08 Reference value :  7.74054e-08 Reference value :  7.75694e-08 Reference value :  7.77502e-08 Reference value :  7.79442e-08 Reference value :  7.81531e-08 Reference value :  7.83271e-08 Reference value :  7.85031e-08 Reference value :  7.86859e-08 Reference value :  7.89039e-08 Reference value :  7.90787e-08 Reference value :  7.92487e-08 Reference value :  7.94275e-08 Reference value :  7.96395e-08 Reference value :  7.98243e-08 Reference value :  8.00063e-08 Reference value :  8.01843e-08 Reference value :  8.03831e-08 Reference value :  8.05839e-08 Reference value :  8.07599e-08 Reference value :  8.09397e-08 Reference value :  8.11307e-08 Reference value :  8.13439e-08 Reference value :  8.14995e-08 Reference value :  8.16535e-08 Reference value :  8.18083e-08 Reference value :  8.19883e-08 Reference value :  8.21692e-08 Reference value :  8.23212e-08 Reference value :  8.24652e-08 Reference value :  8.26240e-08 Reference value :  8.28060e-08 Reference value :  8.29868e-08 Reference value :  8.31408e-08 Reference value :  8.32928e-08 Reference value :  8.34476e-08 Reference value :  8.36316e-08 Reference value :  8.38064e-08 Reference value :  8.39564e-08 Reference value :  8.41044e-08 Reference value :  8.42652e-08 Reference value :  8.44552e-08 Reference value :  8.46420e-08 Reference value :  8.48060e-08 Reference value :  8.49640e-08 Reference value :  8.51248e-08 Reference value :  8.53168e-08 Reference value :  8.54796e-08 Reference value :  8.56396e-08 Reference value :  8.58024e-08 Reference value :  8.59764e-08 Reference value :  8.61744e-08 Reference value :  8.63292e-08 Reference value :  8.64872e-08 Reference value :  8.66461e-08 Reference value :  8.68301e-08 Reference value :  8.70129e-08 Reference value :  8.71689e-08 Reference value :  8.73209e-08 Reference value :  8.74837e-08 Reference value :  8.76757e-08 Reference value :  8.78485e-08 Reference value :  8.80125e-08 Reference value :  8.81685e-08 Reference value :  8.83293e-08 Reference value :  8.85133e-08 Reference value :  8.86761e-08 Reference value :  8.88281e-08 Reference value :  8.89881e-08 Reference value :  8.91529e-08 Reference value :  8.93449e-08 Reference value :  8.95077e-08 Reference value :  8.96597e-08 Reference value :  8.98165e-08 Reference value :  8.99885e-08 Reference value :  9.01885e-08 Reference value :  9.03433e-08 Reference value :  9.04873e-08 Reference value :  9.06542e-08 Reference value :  9.08322e-08 Reference value :  9.10190e-08 Reference value :  9.11790e-08 Reference value :  9.13290e-08 Reference value :  9.14858e-08 Reference value :  9.16678e-08 Reference value :  9.18526e-08 Reference value :  9.20126e-08 Reference value :  9.21726e-08 Reference value :  9.23374e-08 Reference value :  9.25334e-08 Reference value :  9.26982e-08 Reference value :  9.28582e-08 Reference value :  9.30240e-08 Reference value :  9.31870e-08 Reference value :  9.33830e-08 Reference value :  9.35438e-08 Reference value :  9.37018e-08 Reference value :  9.38646e-08 Reference value :  9.40386e-08 Reference value :  9.42326e-08 Reference value :  9.43894e-08 Reference value :  9.45414e-08 Reference value :  9.47063e-08 Reference value :  9.48863e-08 Reference value :  9.50691e-08 Reference value :  9.52231e-08 Reference value :  9.53711e-08 Reference value :  9.55379e-08 Reference value :  9.57299e-08 Reference value :  9.59007e-08 Reference value :  9.60527e-08 Reference value :  9.62047e-08 Reference value :  9.63935e-08 Reference value :  9.65855e-08 Reference value :  9.67463e-08 Reference value :  9.68923e-08 Reference value :  9.70523e-08 Reference value :  9.72051e-08 Reference value :  9.73911e-08 Reference value :  9.75419e-08 Reference value :  9.76939e-08 Reference value :  9.78399e-08 Reference value :  9.79787e-08 Reference value :  9.81587e-08 Reference value :  9.83275e-08 Reference value :  9.84875e-08 Reference value :  9.86535e-08 Reference value :  9.88163e-08 Reference value :  9.90163e-08 Reference value :  9.91772e-08 Reference value :  9.93372e-08 Reference value :  9.95040e-08 Reference value :  9.96780e-08 Reference value :  9.98680e-08 Reference value :  1.00009e-07 Reference value :  1.00155e-07 Reference value :  1.00310e-07 Reference value :  1.00468e-07 Reference value :  1.00662e-07 Reference value :  1.00812e-07 Reference value :  1.00958e-07 Reference value :  1.01113e-07 Reference value :  1.01265e-07 Reference value :  1.01435e-07 Reference value :  1.01586e-07 Reference value :  1.01722e-07 Reference value :  1.01874e-07 Reference value :  1.02019e-07 Reference value :  1.02195e-07 Reference value :  1.02346e-07 Reference value :  1.02486e-07 Reference value :  1.02624e-07 Reference value :  1.02774e-07 Reference value :  1.02944e-07 Reference value :  1.03119e-07 Reference value :  1.03267e-07 Reference value :  1.03399e-07 Reference value :  1.03547e-07 Reference value :  1.03710e-07 Reference value :  1.03886e-07 Reference value :  1.04035e-07 Reference value :  1.04181e-07 Reference value :  1.04314e-07 Reference value :  1.04468e-07 Reference value :  1.04640e-07 Reference value :  1.04784e-07 Reference value :  1.04936e-07 Reference value :  1.05084e-07 Reference value :  1.05233e-07 Reference value :  1.05409e-07 Reference value :  1.05564e-07 Reference value :  1.05714e-07 Reference value :  1.05862e-07 Reference value :  1.06009e-07 Reference value :  1.06181e-07 Reference value :  1.06350e-07 Reference value :  1.06500e-07 Reference value :  1.06648e-07 Reference value :  1.06815e-07 Reference value :  1.06991e-07 Reference value :  1.07161e-07 Reference value :  1.07311e-07 Reference value :  1.07457e-07 Reference value :  1.07608e-07 Reference value :  1.07778e-07 Reference value :  1.07953e-07 Reference value :  1.08099e-07 Reference value :  1.08237e-07 Reference value :  1.08388e-07 Reference value :  1.08566e-07 Reference value :  1.08741e-07 Reference value :  1.08889e-07 Reference value :  1.09029e-07 Reference value :  1.09185e-07 Reference value :  1.09347e-07 Reference value :  1.09531e-07 Reference value :  1.09676e-07 Reference value :  1.09820e-07 Reference value :  1.09977e-07 Reference value :  1.10143e-07 Reference value :  1.10327e-07 Reference value :  1.10478e-07 Reference value :  1.10630e-07 Reference value :  1.10779e-07 Reference value :  1.10941e-07 Reference value :  1.11129e-07 Reference value :  1.11277e-07 Reference value :  1.11425e-07 Reference value :  1.11578e-07 Reference value :  1.11746e-07 Reference value :  1.11934e-07 Reference value :  1.12081e-07 Reference value :  1.12231e-07 Reference value :  1.12384e-07 Reference value :  1.12544e-07 Reference value :  1.12732e-07 Reference value :  1.12883e-07 Reference value :  1.13035e-07 Reference value :  1.13187e-07 Reference value :  1.13351e-07 Reference value :  1.13537e-07 Reference value :  1.13688e-07 Reference value :  1.13832e-07 Reference value :  1.13979e-07 Reference value :  1.14137e-07 Reference value :  1.14321e-07 Reference value :  1.14474e-07 Reference value :  1.14624e-07 Reference value :  1.14776e-07 Reference value :  1.14939e-07 Reference value :  1.15125e-07 Reference value :  1.15282e-07 Reference value :  1.15426e-07 Reference value :  1.15581e-07 Reference value :  1.15740e-07 Reference value :  1.15924e-07 Reference value :  1.16081e-07 Reference value :  1.16225e-07 Reference value :  1.16379e-07 Reference value :  1.16542e-07 Reference value :  1.16726e-07 Reference value :  1.16887e-07 Reference value :  1.17039e-07 Reference value :  1.17193e-07 Reference value :  1.17350e-07 Reference value :  1.17532e-07 Reference value :  1.17684e-07 Reference value :  1.17838e-07 Reference value :  1.17992e-07 Reference value :  1.18147e-07 Reference value :  1.18333e-07 Reference value :  1.18486e-07 Reference value :  1.18638e-07 Reference value :  1.18790e-07 Reference value :  1.18953e-07 Reference value :  1.19149e-07 Reference value :  1.19312e-07 Reference value :  1.19476e-07 Reference value :  1.19638e-07 Reference value :  1.19812e-07 Reference value :  1.20010e-07 Reference value :  1.20163e-07 Reference value :  1.20319e-07 Reference value :  1.20482e-07 Reference value :  1.20664e-07 Reference value :  1.20849e-07 Reference value :  1.21041e-07 Reference value :  1.21217e-07 Reference value :  1.21440e-07 Reference value :  1.21670e-07 Reference value :  1.21822e-07 Reference value :  1.22014e-07 Reference value :  1.22187e-07 Reference value :  1.22375e-07 Reference value :  1.22534e-07 Reference value :  1.22682e-07 Reference value :  1.22839e-07 Reference value :  1.23005e-07 Reference value :  1.23191e-07 Reference value :  1.23338e-07 Reference value :  1.23488e-07 Reference value :  1.23632e-07 Reference value :  1.23791e-07 Reference value :  1.24009e-07 Reference value :  1.24193e-07 Reference value :  1.24355e-07 Reference value :  1.24522e-07 Reference value :  1.24718e-07 Reference value :  1.24895e-07 Reference value :  1.25053e-07 Reference value :  1.25213e-07 Reference value :  1.25378e-07 Reference value :  1.25582e-07 Reference value :  1.25755e-07 Reference value :  1.25923e-07 Reference value :  1.26095e-07 Reference value :  1.26285e-07 Reference value :  1.26488e-07 Reference value :  1.26652e-07 Reference value :  1.26828e-07 Reference value :  1.27003e-07 Reference value :  1.27207e-07 Reference value :  1.27374e-07 Reference value :  1.27536e-07 Reference value :  1.27713e-07 Reference value :  1.27901e-07 Reference value :  1.28099e-07 Reference value :  1.28263e-07 Reference value :  1.28427e-07 Reference value :  1.28604e-07 Reference value :  1.28810e-07 Reference value :  1.28989e-07 Reference value :  1.29151e-07 Reference value :  1.29326e-07 Reference value :  1.29514e-07 Reference value :  1.29723e-07 Reference value :  1.29903e-07 Reference value :  1.30077e-07 Reference value :  1.30261e-07 Reference value :  1.30467e-07 Reference value :  1.30626e-07 Reference value :  1.30788e-07 Reference value :  1.30953e-07 Reference value :  1.31151e-07 Reference value :  1.31338e-07 Reference value :  1.31502e-07 Reference value :  1.31672e-07 Reference value :  1.31845e-07 Reference value :  1.32049e-07 Reference value :  1.32216e-07 Reference value :  1.32380e-07 Reference value :  1.32548e-07 Reference value :  1.32724e-07 Reference value :  1.32911e-07 Reference value :  1.33061e-07 Reference value :  1.33209e-07 Reference value :  1.33358e-07 Reference value :  1.33538e-07 Reference value :  1.33721e-07 Reference value :  1.33871e-07 Reference value :  1.34015e-07 Reference value :  1.34174e-07 Reference value :  1.34356e-07 Reference value :  1.34538e-07 Reference value :  1.34692e-07 Reference value :  1.34840e-07 Reference value :  1.34997e-07 Reference value :  1.35179e-07 Reference value :  1.35354e-07 Reference value :  1.35500e-07 Reference value :  1.35644e-07 Reference value :  1.35803e-07 Reference value :  1.35989e-07 Reference value :  1.36162e-07 Reference value :  1.36312e-07 Reference value :  1.36462e-07 Reference value :  1.36614e-07 Reference value :  1.36792e-07 Reference value :  1.36973e-07 Reference value :  1.37127e-07 Reference value :  1.37281e-07 Reference value :  1.37436e-07 Reference value :  1.37620e-07 Reference value :  1.37787e-07 Reference value :  1.37945e-07 Reference value :  1.38091e-07 Reference value :  1.38238e-07 Reference value :  1.38424e-07 Reference value :  1.38592e-07 Reference value :  1.38742e-07 Reference value :  1.38896e-07 Reference value :  1.39049e-07 Reference value :  1.39231e-07 Reference value :  1.39414e-07 Reference value :  1.39574e-07 Reference value :  1.39730e-07 Reference value :  1.39893e-07 Reference value :  1.40085e-07 Reference value :  1.40248e-07 Reference value :  1.40398e-07 Reference value :  1.40556e-07 Reference value :  1.40727e-07 Reference value :  1.40919e-07 Reference value :  1.41075e-07 Reference value :  1.41223e-07 Reference value :  1.41378e-07 Reference value :  1.41548e-07 Reference value :  1.41744e-07 Reference value :  1.41895e-07 Reference value :  1.42043e-07 Reference value :  1.42208e-07 Reference value :  1.42384e-07 Reference value :  1.42571e-07 Reference value :  1.42753e-07 Reference value :  1.42909e-07 Reference value :  1.43063e-07 Reference value :  1.43239e-07 Reference value :  1.43420e-07 Reference value :  1.43574e-07 Reference value :  1.43732e-07 Reference value :  1.43895e-07 Reference value :  1.44091e-07 Reference value :  1.44254e-07 Reference value :  1.44410e-07 Reference value :  1.44570e-07 Reference value :  1.44737e-07 Reference value :  1.44927e-07 Reference value :  1.45085e-07 Reference value :  1.45247e-07 Reference value :  1.45406e-07 Reference value :  1.45574e-07 Reference value :  1.45768e-07 Reference value :  1.45923e-07 Reference value :  1.46077e-07 Reference value :  1.46238e-07 Reference value :  1.46410e-07 Reference value :  1.46598e-07 Reference value :  1.46757e-07 Reference value :  1.46907e-07 Reference value :  1.47069e-07 Reference value :  1.47263e-07 Reference value :  1.47446e-07 Reference value :  1.47592e-07 Reference value :  1.47740e-07 Reference value :  1.47903e-07 Reference value :  1.48089e-07 Reference value :  1.48262e-07 Reference value :  1.48414e-07 Reference value :  1.48568e-07 Reference value :  1.48731e-07 Reference value :  1.48925e-07 Reference value :  1.49090e-07 Reference value :  1.49254e-07 Reference value :  1.49430e-07 Reference value :  1.49598e-07 Reference value :  1.49782e-07 Reference value :  1.49939e-07 Reference value :  1.50097e-07 Reference value :  1.50258e-07 Reference value :  1.50428e-07 Reference value :  1.50626e-07 Reference value :  1.50773e-07 Reference value :  1.50925e-07 Reference value :  1.51086e-07 Reference value :  1.51268e-07 Reference value :  1.51452e-07 Reference value :  1.51606e-07 Reference value :  1.51756e-07 Reference value :  1.51911e-07 Reference value :  1.52095e-07 Reference value :  1.52272e-07 Reference value :  1.52426e-07 Reference value :  1.52580e-07 Reference value :  1.52739e-07 Reference value :  1.52923e-07 Reference value :  1.53096e-07 Reference value :  1.53248e-07 Reference value :  1.53400e-07 Reference value :  1.53558e-07 Reference value :  1.53750e-07 Reference value :  1.53915e-07 Reference value :  1.54065e-07 Reference value :  1.54219e-07 Reference value :  1.54380e-07 Reference value :  1.54572e-07 Reference value :  1.54741e-07 Reference value :  1.54895e-07 Reference value :  1.55055e-07 Reference value :  1.55214e-07 Reference value :  1.55404e-07 Reference value :  1.55558e-07 Reference value :  1.55714e-07 Reference value :  1.55862e-07 Reference value :  1.56023e-07 Reference value :  1.56213e-07 Reference value :  1.56370e-07 Reference value :  1.56526e-07 Reference value :  1.56681e-07 Reference value :  1.56855e-07 Reference value :  1.57047e-07 Reference value :  1.57202e-07 Reference value :  1.57354e-07 Reference value :  1.57517e-07 Reference value :  1.57685e-07 Reference value :  1.57877e-07 Reference value :  1.58031e-07 Reference value :  1.58183e-07 Reference value :  1.58340e-07 Reference value :  1.58524e-07 Reference value :  1.58709e-07 Reference value :  1.58865e-07 Reference value :  1.59015e-07 Reference value :  1.59168e-07 Reference value :  1.59350e-07 Reference value :  1.59525e-07 Reference value :  1.59677e-07 Reference value :  1.59823e-07 Reference value :  1.59985e-07 Reference value :  1.60173e-07 Reference value :  1.60346e-07 Reference value :  1.60500e-07 Reference value :  1.60652e-07 Reference value :  1.60813e-07 Reference value :  1.61003e-07 Reference value :  1.61170e-07 Reference value :  1.61324e-07 Reference value :  1.61478e-07 Reference value :  1.61641e-07 Reference value :  1.61829e-07 Reference value :  1.61993e-07 Reference value :  1.62153e-07 Reference value :  1.62303e-07 Reference value :  1.62464e-07 Reference value :  1.62652e-07 Reference value :  1.62813e-07 Reference value :  1.62969e-07 Reference value :  1.63126e-07 Reference value :  1.63298e-07 Reference value :  1.63492e-07 Reference value :  1.63645e-07 Reference value :  1.63799e-07 Reference value :  1.63959e-07 Reference value :  1.64131e-07 Reference value :  1.64322e-07 Reference value :  1.64472e-07 Reference value :  1.64624e-07 Reference value :  1.64783e-07 Reference value :  1.64965e-07 Reference value :  1.65150e-07 Reference value :  1.65306e-07 Reference value :  1.65456e-07 Reference value :  1.65605e-07 Reference value :  1.65783e-07 Reference value :  1.65964e-07 Reference value :  1.66114e-07 Reference value :  1.66258e-07 Reference value :  1.66418e-07 Reference value :  1.66602e-07 Reference value :  1.66781e-07 Reference value :  1.66931e-07 Reference value :  1.67081e-07 Reference value :  1.67240e-07 Reference value :  1.67426e-07 Reference value :  1.67597e-07 Reference value :  1.67749e-07 Reference value :  1.67899e-07 Reference value :  1.68054e-07 Reference value :  1.68242e-07 Reference value :  1.68412e-07 Reference value :  1.68570e-07 Reference value :  1.68726e-07 Reference value :  1.68885e-07 Reference value :  1.69071e-07 Reference value :  1.69236e-07 Reference value :  1.69394e-07 Reference value :  1.69556e-07 Reference value :  1.69729e-07 Reference value :  1.69935e-07 Reference value :  1.70098e-07 Reference value :  1.70258e-07 Reference value :  1.70422e-07 Reference value :  1.70610e-07 Reference value :  1.70801e-07 Reference value :  1.70965e-07 Reference value :  1.71133e-07 Reference value :  1.71308e-07 Reference value :  1.71512e-07 Reference value :  1.71675e-07 Reference value :  1.71837e-07 Reference value :  1.72006e-07 Reference value :  1.72178e-07 Reference value :  1.72364e-07 Reference value :  1.72512e-07 Reference value :  1.72656e-07 Reference value :  1.72805e-07 Reference value :  1.72967e-07 Reference value :  1.73169e-07 Reference value :  1.73324e-07 Reference value :  1.73472e-07 Reference value :  1.73639e-07 Reference value :  1.73813e-07 Reference value :  1.74000e-07 Reference value :  1.74152e-07 Reference value :  1.74290e-07 Reference value :  1.74443e-07 Reference value :  1.74621e-07 Reference value :  1.74795e-07 Reference value :  1.74939e-07 Reference value :  1.75101e-07 Reference value :  1.75258e-07 Reference value :  1.75426e-07 Reference value :  1.75600e-07 Reference value :  1.75739e-07 Reference value :  1.75881e-07 Reference value :  1.76038e-07 Reference value :  1.76204e-07 Reference value :  1.76386e-07 Reference value :  1.76525e-07 Reference value :  1.76669e-07 Reference value :  1.76811e-07 Reference value :  1.76965e-07 Reference value :  1.77145e-07 Reference value :  1.77296e-07 Reference value :  1.77442e-07 Reference value :  1.77590e-07 Reference value :  1.77733e-07 Reference value :  1.77911e-07 Reference value :  1.78072e-07 Reference value :  1.78220e-07 Reference value :  1.78368e-07 Reference value :  1.78517e-07 Reference value :  1.78689e-07 Reference value :  1.78863e-07 Reference value :  1.79011e-07 Reference value :  1.79153e-07 Reference value :  1.79312e-07 Reference value :  1.79490e-07 Reference value :  1.79663e-07 Reference value :  1.79811e-07 Reference value :  1.79955e-07 Reference value :  1.80112e-07 Reference value :  1.80290e-07 Reference value :  1.80481e-07 Reference value :  1.80643e-07 Reference value :  1.80795e-07 Reference value :  1.80946e-07 Reference value :  1.81134e-07 Reference value :  1.81298e-07 Reference value :  1.81450e-07 Reference value :  1.81606e-07 Reference value :  1.81751e-07 Reference value :  1.81933e-07 Reference value :  1.82098e-07 Reference value :  1.82256e-07 Reference value :  1.82408e-07 Reference value :  1.82559e-07 Reference value :  1.82749e-07 Reference value :  1.82918e-07 Reference value :  1.83076e-07 Reference value :  1.83230e-07 Reference value :  1.83386e-07 Reference value :  1.83578e-07 Reference value :  1.83737e-07 Reference value :  1.83893e-07 Reference value :  1.84047e-07 Reference value :  1.84212e-07 Reference value :  1.84400e-07 Reference value :  1.84561e-07 Reference value :  1.84717e-07 Reference value :  1.84866e-07 Reference value :  1.85030e-07 Reference value :  1.85208e-07 Reference value :  1.85364e-07 Reference value :  1.85510e-07 Reference value :  1.85668e-07 Reference value :  1.85827e-07 Reference value :  1.86015e-07 Reference value :  1.86174e-07 Reference value :  1.86320e-07 Reference value :  1.86476e-07 Reference value :  1.86639e-07 Reference value :  1.86833e-07 Reference value :  1.86988e-07 Reference value :  1.87136e-07 Reference value :  1.87288e-07 Reference value :  1.87458e-07 Reference value :  1.87646e-07 Reference value :  1.87805e-07 Reference value :  1.87959e-07 Reference value :  1.88118e-07 Reference value :  1.88282e-07 Reference value :  1.88470e-07 Reference value :  1.88621e-07 Reference value :  1.88775e-07 Reference value :  1.88940e-07 Reference value :  1.89114e-07 Reference value :  1.89301e-07 Reference value :  1.89455e-07 Reference value :  1.89611e-07 Reference value :  1.89761e-07 Reference value :  1.89943e-07 Reference value :  1.90126e-07 Reference value :  1.90278e-07 Reference value :  1.90428e-07 Reference value :  1.90585e-07 Reference value :  1.90769e-07 Reference value :  1.90948e-07 Reference value :  1.91102e-07 Reference value :  1.91254e-07 Reference value :  1.91415e-07 Reference value :  1.91599e-07 Reference value :  1.91773e-07 Reference value :  1.91927e-07 Reference value :  1.92081e-07 Reference value :  1.92242e-07 Reference value :  1.92434e-07 Reference value :  1.92601e-07 Reference value :  1.92753e-07 Reference value :  1.92911e-07 Reference value :  1.93072e-07 Reference value :  1.93272e-07 Reference value :  1.93433e-07 Reference value :  1.93587e-07 Reference value :  1.93753e-07 Reference value :  1.93929e-07 Reference value :  1.94121e-07 Reference value :  1.94276e-07 Reference value :  1.94430e-07 Reference value :  1.94593e-07 Reference value :  1.94775e-07 Reference value :  1.94960e-07 Reference value :  1.95120e-07 Reference value :  1.95274e-07 Reference value :  1.95439e-07 Reference value :  1.95655e-07 Reference value :  1.95821e-07 Reference value :  1.95997e-07 Reference value :  1.96154e-07 Reference value :  1.96320e-07 Reference value :  1.96500e-07 Reference value :  1.96653e-07 Reference value :  1.96799e-07 Reference value :  1.96960e-07 Reference value :  1.97128e-07 Reference value :  1.97312e-07 Reference value :  1.97467e-07 Reference value :  1.97615e-07 Reference value :  1.97766e-07 Reference value :  1.97920e-07 Reference value :  1.98098e-07 Reference value :  1.98252e-07 Reference value :  1.98394e-07 Reference value :  1.98558e-07 Reference value :  1.98735e-07 Reference value :  1.98968e-07 Reference value :  1.99154e-07 Reference value :  1.99330e-07 Reference value :  1.99527e-07 Reference value :  1.99774e-07 Reference value :  1.99978e-07 Reference value :  2.00166e-07 Reference value :  2.00334e-07 Reference value :  2.00550e-07 Reference value :  2.00733e-07 Reference value :  2.00929e-07 Reference value :  2.01136e-07 Reference value :  2.01340e-07 Reference value :  2.01521e-07 Reference value :  2.01713e-07 Reference value :  2.01890e-07 Reference value :  2.02110e-07 Reference value :  2.02274e-07 Reference value :  2.02462e-07 Reference value :  2.02638e-07 Reference value :  2.02823e-07 Reference value :  2.03044e-07 Reference value :  2.03220e-07 Reference value :  2.03384e-07 Reference value :  2.03549e-07 Reference value :  2.03753e-07 Reference value :  2.03924e-07 Reference value :  2.04084e-07 Reference value :  2.04254e-07 Reference value :  2.04444e-07 Reference value :  2.04635e-07 Reference value :  2.04797e-07 Reference value :  2.04965e-07 Reference value :  2.05134e-07 Reference value :  2.05348e-07 Reference value :  2.05537e-07 Reference value :  2.05685e-07 Reference value :  2.05832e-07 Reference value :  2.06008e-07 Reference value :  2.06202e-07 Reference value :  2.06365e-07 Reference value :  2.06513e-07 Reference value :  2.06667e-07 Reference value :  2.06847e-07 Reference value :  2.07036e-07 Reference value :  2.07200e-07 Reference value :  2.07346e-07 Reference value :  2.07499e-07 Reference value :  2.07689e-07 Reference value :  2.07874e-07 Reference value :  2.08036e-07 Reference value :  2.08180e-07 Reference value :  2.08333e-07 Reference value :  2.08529e-07
+No. of Data Rows : 107228
+q_reg               =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E reg -0
+q_rail              =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E rail -0
+q_pg                =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E pg -0
+q_carry             =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E carry -0
+q_sum               =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E sum -0
+q_load              =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E load -0
+q_oreg              =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E oreg -0
+q_misc              =  0.00000e+00 from=  2.41686e-09 to=  2.08655e-07
+E misc -0
+qclk                =  9.50797e-11 from=  2.41686e-09 to=  2.08655e-07
+E clk_source 6.68529E-13
+qd_da0              =  2.88545e-12 from=  2.41686e-09 to=  2.08655e-07
+qd_da1              =  1.68789e-12 from=  2.41686e-09 to=  2.08655e-07
+qd_da2              =  1.07204e-12 from=  2.41686e-09 to=  2.08655e-07
+qd_da3              =  7.94609e-13 from=  2.41686e-09 to=  2.08655e-07
+qd_db0              =  6.19312e-13 from=  2.41686e-09 to=  2.08655e-07
+qd_db1              =  5.66395e-13 from=  2.41686e-09 to=  2.08655e-07
+qd_db2              =  5.07821e-13 from=  2.41686e-09 to=  2.08655e-07
+qd_db3              =  5.09857e-13 from=  2.41686e-09 to=  2.08655e-07
+qd_dc0              =  5.91507e-13 from=  2.41686e-09 to=  2.08655e-07
+E data_source 6.49328E-14
+o0                  =  -9.095204e-06
+o1                  =  1.192513e-06
+o2                  =  1.185668e-06
+o3                  =  8.570428e-07
+o4                  =  1.694688e-06
+o0                  =  1.800109e+00
+o1                  =  -4.880221e-06
+o2                  =  1.157212e-06
+o3                  =  7.839743e-07
+o4                  =  1.371648e-06
+o0                  =  -9.381885e-06
+o1                  =  1.800007e+00
+o2                  =  1.092596e-06
+o3                  =  6.825112e-07
+o4                  =  1.616662e-06
+o0                  =  1.800107e+00
+o1                  =  1.800111e+00
+o2                  =  -6.014302e-06
+o3                  =  7.718944e-07
+o4                  =  1.368581e-06
+o0                  =  -8.958871e-06
+o1                  =  1.195706e-06
+o2                  =  1.800006e+00
+o3                  =  7.702249e-07
+o4                  =  1.613423e-06
+o0                  =  1.800109e+00
+o1                  =  -5.006287e-06
+o2                  =  1.800006e+00
+o3                  =  7.736905e-07
+o4                  =  1.366509e-06
+o0                  =  -9.383401e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  6.885164e-07
+o4                  =  1.686259e-06
+o0                  =  1.800107e+00
+o1                  =  1.800111e+00
+o2                  =  1.800142e+00
+o3                  =  -3.977360e-06
+o4                  =  1.374513e-06
+o0                  =  -8.956869e-06
+o1                  =  1.195347e-06
+o2                  =  1.162243e-06
+o3                  =  1.800007e+00
+o4                  =  1.618721e-06
+o0                  =  1.800109e+00
+o1                  =  -4.834650e-06
+o2                  =  1.157109e-06
+o3                  =  1.800007e+00
+o4                  =  1.371579e-06
+o0                  =  -9.376889e-06
+o1                  =  1.800007e+00
+o2                  =  1.091305e-06
+o3                  =  1.800007e+00
+o4                  =  1.618607e-06
+o0                  =  1.800107e+00
+o1                  =  1.800111e+00
+o2                  =  -6.021974e-06
+o3                  =  1.800008e+00
+o4                  =  1.372850e-06
+o0                  =  -8.959507e-06
+o1                  =  1.195935e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.618300e-06
+o0                  =  1.800109e+00
+o1                  =  -5.009498e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.371679e-06
+o0                  =  -9.401373e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.584043e-06
+o0                  =  1.800006e+00
+o1                  =  1.800110e+00
+o2                  =  1.800140e+00
+o3                  =  1.800118e+00
+o4                  =  1.534658e-06
+o0                  =  1.800094e+00
+o1                  =  -3.625390e-05
+o2                  =  6.650233e-06
+o3                  =  8.089546e-07
+o4                  =  1.379384e-06
+o0                  =  -4.269234e-06
+o1                  =  1.799848e+00
+o2                  =  2.040960e-06
+o3                  =  7.169027e-07
+o4                  =  1.592070e-06
+o0                  =  1.800090e+00
+o1                  =  1.799871e+00
+o2                  =  -6.151356e-06
+o3                  =  5.807639e-07
+o4                  =  1.388223e-06
+o0                  =  -4.361835e-06
+o1                  =  3.026724e-05
+o2                  =  1.799683e+00
+o3                  =  7.633305e-07
+o4                  =  1.593476e-06
+o0                  =  1.800090e+00
+o1                  =  -4.801279e-05
+o2                  =  1.800036e+00
+o3                  =  7.427570e-07
+o4                  =  1.386195e-06
+o0                  =  -4.266594e-06
+o1                  =  1.799858e+00
+o2                  =  1.800012e+00
+o3                  =  7.094124e-07
+o4                  =  1.591255e-06
+o0                  =  1.800090e+00
+o1                  =  1.799792e+00
+o2                  =  1.799434e+00
+o3                  =  3.588424e-05
+o4                  =  1.465632e-06
+o0                  =  -4.351338e-06
+o1                  =  4.441795e-05
+o2                  =  -8.400464e-06
+o3                  =  1.799835e+00
+o4                  =  1.598313e-06
+o0                  =  1.800090e+00
+o1                  =  -4.803510e-05
+o2                  =  6.450101e-06
+o3                  =  1.800007e+00
+o4                  =  1.393529e-06
+o0                  =  -4.263285e-06
+o1                  =  1.799847e+00
+o2                  =  2.040993e-06
+o3                  =  1.800007e+00
+o4                  =  1.596305e-06
+o0                  =  1.800090e+00
+o1                  =  1.799871e+00
+o2                  =  -7.270849e-06
+o3                  =  1.800006e+00
+o4                  =  1.392614e-06
+o0                  =  -4.352717e-06
+o1                  =  3.123902e-05
+o2                  =  1.799688e+00
+o3                  =  1.800007e+00
+o4                  =  1.597598e-06
+o0                  =  1.800090e+00
+o1                  =  -4.771119e-05
+o2                  =  1.800036e+00
+o3                  =  1.800007e+00
+o4                  =  1.392945e-06
+o0                  =  -4.274243e-06
+o1                  =  1.799857e+00
+o2                  =  1.800012e+00
+o3                  =  1.800014e+00
+o4                  =  1.598284e-06
+o0                  =  1.800089e+00
+o1                  =  1.799806e+00
+o2                  =  1.799371e+00
+o3                  =  1.799430e+00
+o4                  =  1.376227e-04
+o0                  =  8.069030e-07
+o1                  =  -4.318187e-06
+o2                  =  3.956085e-06
+o3                  =  2.057280e-06
+o4                  =  1.800159e+00
+o0                  =  -1.031046e-05
+o1                  =  1.800007e+00
+o2                  =  1.134077e-06
+o3                  =  7.132042e-07
+o4                  =  1.697787e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  2.346016e-04
+o3                  =  6.936435e-07
+o4                  =  1.372180e-06
+o0                  =  -9.019106e-06
+o1                  =  1.193916e-06
+o2                  =  1.800006e+00
+o3                  =  7.725498e-07
+o4                  =  1.616614e-06
+o0                  =  1.800109e+00
+o1                  =  -3.490841e-06
+o2                  =  1.799733e+00
+o3                  =  7.569078e-07
+o4                  =  1.367539e-06
+o0                  =  -9.347269e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  6.870496e-07
+o4                  =  1.613433e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  1.799584e+00
+o3                  =  1.451371e-04
+o4                  =  1.365670e-06
+o0                  =  -9.013748e-06
+o1                  =  1.192100e-06
+o2                  =  1.452665e-06
+o3                  =  1.800007e+00
+o4                  =  1.685488e-06
+o0                  =  1.800109e+00
+o1                  =  -3.548532e-06
+o2                  =  -3.849111e-05
+o3                  =  1.799881e+00
+o4                  =  1.372491e-06
+o0                  =  -9.371655e-06
+o1                  =  1.800007e+00
+o2                  =  1.378401e-06
+o3                  =  1.800007e+00
+o4                  =  1.620884e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  2.286015e-04
+o3                  =  1.800007e+00
+o4                  =  1.370940e-06
+o0                  =  -9.006462e-06
+o1                  =  1.190553e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.618045e-06
+o0                  =  1.800109e+00
+o1                  =  -3.484852e-06
+o2                  =  1.799744e+00
+o3                  =  1.800008e+00
+o4                  =  1.370999e-06
+o0                  =  -9.368132e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.620002e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  1.799502e+00
+o3                  =  1.799810e+00
+o4                  =  3.283341e-05
+o0                  =  -9.002510e-06
+o1                  =  1.188727e-06
+o2                  =  1.485483e-06
+o3                  =  9.904375e-07
+o4                  =  1.800010e+00
+o0                  =  1.800006e+00
+o1                  =  -3.539775e-06
+o2                  =  -5.699927e-05
+o3                  =  7.493102e-05
+o4                  =  1.800317e+00
+o0                  =  1.800094e+00
+o1                  =  1.799868e+00
+o2                  =  -6.805151e-06
+o3                  =  6.922134e-07
+o4                  =  1.501050e-06
+o0                  =  -4.378726e-06
+o1                  =  3.421351e-06
+o2                  =  1.800003e+00
+o3                  =  7.912973e-07
+o4                  =  1.602437e-06
+o0                  =  1.800090e+00
+o1                  =  -3.723369e-05
+o2                  =  1.800038e+00
+o3                  =  7.498025e-07
+o4                  =  1.392360e-06
+o0                  =  -4.271022e-06
+o1                  =  1.800002e+00
+o2                  =  1.800677e+00
+o3                  =  6.655573e-07
+o4                  =  1.591906e-06
+o0                  =  1.800090e+00
+o1                  =  1.799793e+00
+o2                  =  1.799453e+00
+o3                  =  3.621363e-05
+o4                  =  1.394885e-06
+o0                  =  -4.379898e-06
+o1                  =  4.165092e-06
+o2                  =  1.534815e-06
+o3                  =  1.800006e+00
+o4                  =  1.593316e-06
+o0                  =  1.800090e+00
+o1                  =  -4.786026e-05
+o2                  =  6.504126e-06
+o3                  =  1.800007e+00
+o4                  =  1.461685e-06
+o0                  =  -4.276089e-06
+o1                  =  1.799967e+00
+o2                  =  -1.768886e-04
+o3                  =  1.799683e+00
+o4                  =  1.599801e-06
+o0                  =  1.800089e+00
+o1                  =  1.799877e+00
+o2                  =  -3.226386e-06
+o3                  =  1.800006e+00
+o4                  =  1.393153e-06
+o0                  =  -4.373080e-06
+o1                  =  3.427054e-06
+o2                  =  1.800003e+00
+o3                  =  1.800007e+00
+o4                  =  1.597946e-06
+o0                  =  1.800090e+00
+o1                  =  -3.729653e-05
+o2                  =  1.800038e+00
+o3                  =  1.800007e+00
+o4                  =  1.393283e-06
+o0                  =  -4.277833e-06
+o1                  =  1.799997e+00
+o2                  =  1.800606e+00
+o3                  =  1.800000e+00
+o4                  =  1.590392e-06
+o0                  =  1.800090e+00
+o1                  =  1.799806e+00
+o2                  =  1.799393e+00
+o3                  =  1.799431e+00
+o4                  =  1.350179e-04
+o0                  =  -4.386748e-06
+o1                  =  4.067801e-06
+o2                  =  1.591158e-06
+o3                  =  1.135837e-06
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  -4.824390e-05
+o2                  =  6.493229e-06
+o3                  =  7.755728e-07
+o4                  =  1.800009e+00
+o0                  =  8.076739e-07
+o1                  =  1.800088e+00
+o2                  =  -1.209292e-05
+o3                  =  3.490519e-06
+o4                  =  1.800160e+00
+o0                  =  -9.843867e-06
+o1                  =  1.195745e-06
+o2                  =  1.800006e+00
+o3                  =  8.168810e-07
+o4                  =  1.698086e-06
+o0                  =  1.800109e+00
+o1                  =  -5.021127e-06
+o2                  =  1.800006e+00
+o3                  =  7.814926e-07
+o4                  =  1.372406e-06
+o0                  =  -9.392501e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  6.868566e-07
+o4                  =  1.617981e-06
+o0                  =  1.800107e+00
+o1                  =  1.800111e+00
+o2                  =  1.800119e+00
+o3                  =  1.413031e-04
+o4                  =  1.367042e-06
+o0                  =  -8.953339e-06
+o1                  =  1.197791e-06
+o2                  =  1.157907e-06
+o3                  =  1.800007e+00
+o4                  =  1.612749e-06
+o0                  =  1.800109e+00
+o1                  =  -4.859267e-06
+o2                  =  1.158496e-06
+o3                  =  1.800007e+00
+o4                  =  1.366369e-06
+o0                  =  -9.390745e-06
+o1                  =  1.800007e+00
+o2                  =  1.093063e-06
+o3                  =  1.800007e+00
+o4                  =  1.687072e-06
+o0                  =  1.800107e+00
+o1                  =  1.800113e+00
+o2                  =  -6.461066e-06
+o3                  =  1.799866e+00
+o4                  =  1.375108e-06
+o0                  =  -8.946118e-06
+o1                  =  1.196617e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.617607e-06
+o0                  =  1.800108e+00
+o1                  =  -5.008539e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.371111e-06
+o0                  =  -9.387201e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.619615e-06
+o0                  =  1.800107e+00
+o1                  =  1.800112e+00
+o2                  =  1.800115e+00
+o3                  =  1.799728e+00
+o4                  =  -2.924577e-05
+o0                  =  -8.967274e-06
+o1                  =  1.201436e-06
+o2                  =  1.160257e-06
+o3                  =  1.022772e-06
+o4                  =  1.800010e+00
+o0                  =  1.800108e+00
+o1                  =  -4.852316e-06
+o2                  =  1.156151e-06
+o3                  =  7.910950e-07
+o4                  =  1.800009e+00
+o0                  =  -9.377989e-06
+o1                  =  1.800007e+00
+o2                  =  1.091282e-06
+o3                  =  6.923656e-07
+o4                  =  1.800010e+00
+o0                  =  1.800006e+00
+o1                  =  1.800113e+00
+o2                  =  -6.508508e-06
+o3                  =  1.439208e-05
+o4                  =  1.800298e+00
+o0                  =  1.800094e+00
+o1                  =  -3.597836e-05
+o2                  =  1.800038e+00
+o3                  =  9.042727e-07
+o4                  =  1.490222e-06
+o0                  =  -4.272588e-06
+o1                  =  1.799858e+00
+o2                  =  1.800012e+00
+o3                  =  7.284599e-07
+o4                  =  1.601690e-06
+o0                  =  1.800090e+00
+o1                  =  1.799793e+00
+o2                  =  1.799441e+00
+o3                  =  3.569584e-05
+o4                  =  1.397211e-06
+o0                  =  -4.352312e-06
+o1                  =  2.810263e-05
+o2                  =  1.086229e-05
+o3                  =  1.800005e+00
+o4                  =  1.592876e-06
+o0                  =  1.800090e+00
+o1                  =  -5.483460e-05
+o2                  =  6.376839e-06
+o3                  =  1.800007e+00
+o4                  =  1.388187e-06
+o0                  =  -4.270487e-06
+o1                  =  1.799850e+00
+o2                  =  2.048340e-06
+o3                  =  1.800007e+00
+o4                  =  1.593291e-06
+o0                  =  1.800090e+00
+o1                  =  1.799924e+00
+o2                  =  -7.620046e-06
+o3                  =  1.800006e+00
+o4                  =  1.462748e-06
+o0                  =  -4.354545e-06
+o1                  =  4.594008e-05
+o2                  =  1.799964e+00
+o3                  =  1.799682e+00
+o4                  =  1.600726e-06
+o0                  =  1.800090e+00
+o1                  =  -4.894621e-05
+o2                  =  1.800036e+00
+o3                  =  1.800007e+00
+o4                  =  1.393028e-06
+o0                  =  -4.267218e-06
+o1                  =  1.799857e+00
+o2                  =  1.800012e+00
+o3                  =  1.800014e+00
+o4                  =  1.598017e-06
+o0                  =  1.800090e+00
+o1                  =  1.799806e+00
+o2                  =  1.799377e+00
+o3                  =  1.799432e+00
+o4                  =  1.352819e-04
+o0                  =  -4.359423e-06
+o1                  =  2.835673e-05
+o2                  =  1.135573e-05
+o3                  =  1.988615e-06
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  -5.491194e-05
+o2                  =  6.375040e-06
+o3                  =  7.897149e-07
+o4                  =  1.800009e+00
+o0                  =  -4.264159e-06
+o1                  =  1.799850e+00
+o2                  =  2.044920e-06
+o3                  =  7.173568e-07
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  1.799923e+00
+o2                  =  -2.880169e-06
+o3                  =  6.078291e-07
+o4                  =  1.800008e+00
+o0                  =  8.069296e-07
+o1                  =  -4.116291e-06
+o2                  =  1.800004e+00
+o3                  =  1.189006e-05
+o4                  =  1.800307e+00
+o0                  =  -1.031541e-05
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  8.598323e-07
+o4                  =  1.728520e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  1.799529e+00
+o3                  =  1.403223e-04
+o4                  =  1.374417e-06
+o0                  =  -8.999991e-06
+o1                  =  1.192494e-06
+o2                  =  1.479889e-06
+o3                  =  1.800007e+00
+o4                  =  1.615037e-06
+o0                  =  1.800109e+00
+o1                  =  -3.546136e-06
+o2                  =  5.386230e-06
+o3                  =  1.800007e+00
+o4                  =  1.365874e-06
+o0                  =  -9.360542e-06
+o1                  =  1.800007e+00
+o2                  =  1.297241e-06
+o3                  =  1.800007e+00
+o4                  =  1.614234e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  2.198670e-04
+o3                  =  1.800007e+00
+o4                  =  1.366890e-06
+o0                  =  -9.020035e-06
+o1                  =  1.197921e-06
+o2                  =  1.800005e+00
+o3                  =  1.800007e+00
+o4                  =  1.686814e-06
+o0                  =  1.800109e+00
+o1                  =  -3.487987e-06
+o2                  =  1.799935e+00
+o3                  =  1.800077e+00
+o4                  =  1.370674e-06
+o0                  =  -9.352973e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.619337e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  1.799502e+00
+o3                  =  1.799808e+00
+o4                  =  3.272560e-05
+o0                  =  -9.016003e-06
+o1                  =  1.196157e-06
+o2                  =  1.490443e-06
+o3                  =  9.925072e-07
+o4                  =  1.800010e+00
+o0                  =  1.800109e+00
+o1                  =  -3.554192e-06
+o2                  =  6.815703e-06
+o3                  =  8.088997e-07
+o4                  =  1.800009e+00
+o0                  =  -9.345761e-06
+o1                  =  1.800007e+00
+o2                  =  1.293334e-06
+o3                  =  6.858994e-07
+o4                  =  1.800010e+00
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  2.282243e-04
+o3                  =  7.566677e-07
+o4                  =  1.800009e+00
+o0                  =  -9.007525e-06
+o1                  =  1.194702e-06
+o2                  =  1.800006e+00
+o3                  =  7.704464e-07
+o4                  =  1.800010e+00
+o0                  =  1.800006e+00
+o1                  =  -3.493235e-06
+o2                  =  1.799902e+00
+o3                  =  -7.257643e-05
+o4                  =  1.800312e+00
+o0                  =  1.800094e+00
+o1                  =  1.799782e+00
+o2                  =  1.799450e+00
+o3                  =  3.238839e-05
+o4                  =  1.535224e-06
+o0                  =  -4.385842e-06
+o1                  =  4.171663e-06
+o2                  =  1.547740e-06
+o3                  =  1.800006e+00
+o4                  =  1.605303e-06
+o0                  =  1.800090e+00
+o1                  =  -4.799997e-05
+o2                  =  6.498241e-06
+o3                  =  1.800007e+00
+o4                  =  1.390738e-06
+o0                  =  -4.275157e-06
+o1                  =  1.799987e+00
+o2                  =  -1.573564e-04
+o3                  =  1.800007e+00
+o4                  =  1.592871e-06
+o0                  =  1.800090e+00
+o1                  =  1.799925e+00
+o2                  =  -3.736966e-06
+o3                  =  1.800006e+00
+o4                  =  1.388995e-06
+o0                  =  -4.377850e-06
+o1                  =  3.413436e-06
+o2                  =  1.800004e+00
+o3                  =  1.800007e+00
+o4                  =  1.594090e-06
+o0                  =  1.800090e+00
+o1                  =  -5.092128e-05
+o2                  =  1.800036e+00
+o3                  =  1.800007e+00
+o4                  =  1.462995e-06
+o0                  =  -4.267069e-06
+o1                  =  1.799978e+00
+o2                  =  1.800342e+00
+o3                  =  1.800594e+00
+o4                  =  1.573127e-06
+o0                  =  1.800090e+00
+o1                  =  1.799807e+00
+o2                  =  1.799392e+00
+o3                  =  1.799435e+00
+o4                  =  1.333345e-04
+o0                  =  -4.379854e-06
+o1                  =  4.067694e-06
+o2                  =  1.590429e-06
+o3                  =  1.129484e-06
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  -4.779521e-05
+o2                  =  6.511247e-06
+o3                  =  7.835118e-07
+o4                  =  1.800009e+00
+o0                  =  -4.241062e-06
+o1                  =  1.799987e+00
+o2                  =  -1.395048e-04
+o3                  =  8.143927e-07
+o4                  =  1.800010e+00
+o0                  =  1.800091e+00
+o1                  =  1.799918e+00
+o2                  =  1.258665e-06
+o3                  =  6.357687e-07
+o4                  =  1.800009e+00
+o0                  =  -4.372547e-06
+o1                  =  3.431299e-06
+o2                  =  1.800004e+00
+o3                  =  7.742268e-07
+o4                  =  1.800010e+00
+o0                  =  1.800088e+00
+o1                  =  -5.189287e-05
+o2                  =  1.800036e+00
+o3                  =  7.254260e-07
+o4                  =  1.800008e+00
+o0                  =  8.081490e-07
+o1                  =  1.800089e+00
+o2                  =  1.800229e+00
+o3                  =  -1.066841e-05
+o4                  =  1.800143e+00
+o0                  =  -9.785890e-06
+o1                  =  1.179282e-06
+o2                  =  1.168786e-06
+o3                  =  1.800007e+00
+o4                  =  1.689726e-06
+o0                  =  1.800110e+00
+o1                  =  -4.910317e-06
+o2                  =  1.179331e-06
+o3                  =  1.800008e+00
+o4                  =  1.381046e-06
+o0                  =  -9.402259e-06
+o1                  =  1.800007e+00
+o2                  =  1.095344e-06
+o3                  =  1.800007e+00
+o4                  =  1.618660e-06
+o0                  =  1.800106e+00
+o1                  =  1.800110e+00
+o2                  =  -5.963983e-06
+o3                  =  1.800008e+00
+o4                  =  1.361038e-06
+o0                  =  -9.040078e-06
+o1                  =  1.217395e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.621940e-06
+o0                  =  1.800108e+00
+o1                  =  -4.991291e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.364556e-06
+o0                  =  -9.260731e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800016e+00
+o4                  =  1.663323e-06
+o0                  =  1.800107e+00
+o1                  =  1.800111e+00
+o2                  =  1.800129e+00
+o3                  =  1.800098e+00
+o4                  =  3.132874e-05
+o0                  =  -8.897529e-06
+o1                  =  1.179633e-06
+o2                  =  1.152951e-06
+o3                  =  8.207102e-07
+o4                  =  1.800010e+00
+o0                  =  1.800110e+00
+o1                  =  -4.891119e-06
+o2                  =  1.176998e-06
+o3                  =  8.033937e-07
+o4                  =  1.800009e+00
+o0                  =  -9.391750e-06
+o1                  =  1.800007e+00
+o2                  =  1.093272e-06
+o3                  =  6.897153e-07
+o4                  =  1.800010e+00
+o0                  =  1.800106e+00
+o1                  =  1.800110e+00
+o2                  =  -5.941022e-06
+o3                  =  7.543257e-07
+o4                  =  1.800009e+00
+o0                  =  -9.028130e-06
+o1                  =  1.214035e-06
+o2                  =  1.800006e+00
+o3                  =  7.840735e-07
+o4                  =  1.800010e+00
+o0                  =  1.800108e+00
+o1                  =  -4.983760e-06
+o2                  =  1.800006e+00
+o3                  =  7.665582e-07
+o4                  =  1.800009e+00
+o0                  =  -9.242246e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  6.664036e-07
+o4                  =  1.800009e+00
+o0                  =  1.800006e+00
+o1                  =  1.800111e+00
+o2                  =  1.800143e+00
+o3                  =  -4.464930e-06
+o4                  =  1.800310e+00
+o0                  =  1.800093e+00
+o1                  =  -3.703769e-05
+o2                  =  6.611616e-06
+o3                  =  1.800007e+00
+o4                  =  1.487804e-06
+o0                  =  -4.317750e-06
+o1                  =  1.799846e+00
+o2                  =  2.064013e-06
+o3                  =  1.800007e+00
+o4                  =  1.611012e-06
+o0                  =  1.800090e+00
+o1                  =  1.799871e+00
+o2                  =  -6.184818e-06
+o3                  =  1.800005e+00
+o4                  =  1.391160e-06
+o0                  =  -4.299504e-06
+o1                  =  3.075456e-05
+o2                  =  1.799689e+00
+o3                  =  1.800007e+00
+o4                  =  1.582056e-06
+o0                  =  1.800090e+00
+o1                  =  -4.718843e-05
+o2                  =  1.800036e+00
+o3                  =  1.800007e+00
+o4                  =  1.394103e-06
+o0                  =  -4.246324e-06
+o1                  =  1.799858e+00
+o2                  =  1.800012e+00
+o3                  =  1.800014e+00
+o4                  =  1.588040e-06
+o0                  =  1.800091e+00
+o1                  =  1.799802e+00
+o2                  =  1.799371e+00
+o3                  =  1.799407e+00
+o4                  =  1.390467e-04
+o0                  =  -4.359391e-06
+o1                  =  4.812321e-05
+o2                  =  -7.395437e-06
+o3                  =  7.970664e-05
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  -4.900073e-05
+o2                  =  6.420008e-06
+o3                  =  8.236612e-07
+o4                  =  1.800009e+00
+o0                  =  -4.312295e-06
+o1                  =  1.799847e+00
+o2                  =  2.066093e-06
+o3                  =  7.404777e-07
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  1.799871e+00
+o2                  =  -2.829928e-06
+o3                  =  6.474205e-07
+o4                  =  1.800009e+00
+o0                  =  -4.297049e-06
+o1                  =  2.948616e-05
+o2                  =  1.799684e+00
+o3                  =  7.672722e-07
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  -4.748587e-05
+o2                  =  1.800036e+00
+o3                  =  7.551969e-07
+o4                  =  1.800009e+00
+o0                  =  -4.239942e-06
+o1                  =  1.799859e+00
+o2                  =  1.800012e+00
+o3                  =  7.067061e-07
+o4                  =  1.800010e+00
+o0                  =  1.800091e+00
+o1                  =  1.799786e+00
+o2                  =  1.799441e+00
+o3                  =  3.324881e-05
+o4                  =  1.800009e+00
+o0                  =  8.067546e-07
+o1                  =  -4.395036e-06
+o2                  =  3.828242e-06
+o3                  =  1.800004e+00
+o4                  =  1.800314e+00
+o0                  =  -1.020099e-05
+o1                  =  1.800007e+00
+o2                  =  1.120243e-06
+o3                  =  1.800007e+00
+o4                  =  1.722170e-06
+o0                  =  1.800109e+00
+o1                  =  1.800090e+00
+o2                  =  2.338011e-04
+o3                  =  1.800007e+00
+o4                  =  1.380386e-06
+o0                  =  -8.978703e-06
+o1                  =  1.183277e-06
+o2                  =  1.800005e+00
+o3                  =  1.800007e+00
+o4                  =  1.613071e-06
+o0                  =  1.800107e+00
+o1                  =  -3.419604e-06
+o2                  =  1.799745e+00
+o3                  =  1.800008e+00
+o4                  =  1.354828e-06
+o0                  =  -9.395857e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.618203e-06
+o0                  =  1.800107e+00
+o1                  =  1.800088e+00
+o2                  =  1.799505e+00
+o3                  =  1.799747e+00
+o4                  =  3.193032e-05
+o0                  =  -9.111386e-06
+o1                  =  1.217353e-06
+o2                  =  1.504095e-06
+o3                  =  1.032436e-06
+o4                  =  1.800011e+00
+o0                  =  1.800109e+00
+o1                  =  -3.543938e-06
+o2                  =  -3.660604e-05
+o3                  =  8.718200e-05
+o4                  =  1.800009e+00
+o0                  =  -9.241338e-06
+o1                  =  1.800007e+00
+o2                  =  1.352309e-06
+o3                  =  7.607596e-07
+o4                  =  1.800010e+00
+o0                  =  1.800109e+00
+o1                  =  1.800090e+00
+o2                  =  2.326124e-04
+o3                  =  7.603599e-07
+o4                  =  1.800009e+00
+o0                  =  -8.966273e-06
+o1                  =  1.179922e-06
+o2                  =  1.800005e+00
+o3                  =  7.626966e-07
+o4                  =  1.800010e+00
+o0                  =  1.800111e+00
+o1                  =  -3.543244e-06
+o2                  =  1.799732e+00
+o3                  =  8.068962e-07
+o4                  =  1.800009e+00
+o0                  =  -9.377190e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  6.975411e-07
+o4                  =  1.800010e+00
+o0                  =  1.800107e+00
+o1                  =  1.800088e+00
+o2                  =  1.799615e+00
+o3                  =  1.418826e-04
+o4                  =  1.800009e+00
+o0                  =  -9.097260e-06
+o1                  =  1.214013e-06
+o2                  =  1.454515e-06
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800006e+00
+o1                  =  -3.533148e-06
+o2                  =  -5.606828e-05
+o3                  =  1.800006e+00
+o4                  =  1.800296e+00
+o0                  =  1.800093e+00
+o1                  =  1.799872e+00
+o2                  =  -5.168400e-06
+o3                  =  1.800005e+00
+o4                  =  1.520129e-06
+o0                  =  -4.399334e-06
+o1                  =  3.440495e-06
+o2                  =  1.800003e+00
+o3                  =  1.800007e+00
+o4                  =  1.609258e-06
+o0                  =  1.800089e+00
+o1                  =  -3.792885e-05
+o2                  =  1.800038e+00
+o3                  =  1.800007e+00
+o4                  =  1.386532e-06
+o0                  =  -4.333344e-06
+o1                  =  1.799997e+00
+o2                  =  1.800615e+00
+o3                  =  1.800000e+00
+o4                  =  1.595917e-06
+o0                  =  1.800090e+00
+o1                  =  1.799806e+00
+o2                  =  1.799393e+00
+o3                  =  1.799433e+00
+o4                  =  1.324381e-04
+o0                  =  -4.331988e-06
+o1                  =  4.018076e-06
+o2                  =  1.575645e-06
+o3                  =  1.118847e-06
+o4                  =  1.800010e+00
+o0                  =  1.800091e+00
+o1                  =  -4.739756e-05
+o2                  =  6.529208e-06
+o3                  =  7.918837e-07
+o4                  =  1.800009e+00
+o0                  =  -4.255926e-06
+o1                  =  1.799959e+00
+o2                  =  -1.642614e-04
+o3                  =  4.236730e-06
+o4                  =  1.800010e+00
+o0                  =  1.800088e+00
+o1                  =  1.799879e+00
+o2                  =  2.057362e-06
+o3                  =  8.114144e-07
+o4                  =  1.800009e+00
+o0                  =  -4.394869e-06
+o1                  =  3.455620e-06
+o2                  =  1.800003e+00
+o3                  =  7.995974e-07
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  -3.814444e-05
+o2                  =  1.800038e+00
+o3                  =  7.324388e-07
+o4                  =  1.800009e+00
+o0                  =  -4.327091e-06
+o1                  =  1.800002e+00
+o2                  =  1.800689e+00
+o3                  =  7.887555e-07
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  1.799792e+00
+o2                  =  1.799458e+00
+o3                  =  3.537072e-05
+o4                  =  1.800009e+00
+o0                  =  -4.326615e-06
+o1                  =  4.150049e-06
+o2                  =  1.499287e-06
+o3                  =  1.800006e+00
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  -4.734625e-05
+o2                  =  6.529714e-06
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  8.067685e-07
+o1                  =  1.800088e+00
+o2                  =  -1.181200e-05
+o3                  =  1.800003e+00
+o4                  =  1.800317e+00
+o0                  =  -9.994337e-06
+o1                  =  1.226830e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.754994e-06
+o0                  =  1.800109e+00
+o1                  =  -5.028070e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.377036e-06
+o0                  =  -9.300361e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.609408e-06
+o0                  =  1.800108e+00
+o1                  =  1.800113e+00
+o2                  =  1.800116e+00
+o3                  =  1.799664e+00
+o4                  =  -3.028905e-05
+o0                  =  -8.940043e-06
+o1                  =  1.194438e-06
+o2                  =  1.155969e-06
+o3                  =  1.035112e-06
+o4                  =  1.800010e+00
+o0                  =  1.800107e+00
+o1                  =  -4.794437e-06
+o2                  =  1.135998e-06
+o3                  =  7.698533e-07
+o4                  =  1.800009e+00
+o0                  =  -9.433629e-06
+o1                  =  1.800007e+00
+o2                  =  1.099033e-06
+o3                  =  7.029166e-07
+o4                  =  1.800011e+00
+o0                  =  1.800106e+00
+o1                  =  1.800112e+00
+o2                  =  -6.349979e-06
+o3                  =  9.597005e-05
+o4                  =  1.800009e+00
+o0                  =  -9.068835e-06
+o1                  =  1.227775e-06
+o2                  =  1.800006e+00
+o3                  =  9.027686e-07
+o4                  =  1.800010e+00
+o0                  =  1.800109e+00
+o1                  =  -5.018946e-06
+o2                  =  1.800006e+00
+o3                  =  7.882459e-07
+o4                  =  1.800009e+00
+o0                  =  -9.284123e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  6.757907e-07
+o4                  =  1.800010e+00
+o0                  =  1.800108e+00
+o1                  =  1.800113e+00
+o2                  =  1.800121e+00
+o3                  =  1.631335e-04
+o4                  =  1.800009e+00
+o0                  =  -8.928049e-06
+o1                  =  1.191243e-06
+o2                  =  1.153894e-06
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800107e+00
+o1                  =  -4.787900e-06
+o2                  =  1.133644e-06
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  -9.420661e-06
+o1                  =  1.800007e+00
+o2                  =  1.097191e-06
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800005e+00
+o1                  =  1.800112e+00
+o2                  =  -6.402859e-06
+o3                  =  1.799997e+00
+o4                  =  1.800246e+00
+o0                  =  1.800096e+00
+o1                  =  -3.485379e-05
+o2                  =  1.800038e+00
+o3                  =  1.800007e+00
+o4                  =  1.559959e-06
+o0                  =  -4.266203e-06
+o1                  =  1.799857e+00
+o2                  =  1.800012e+00
+o3                  =  1.800014e+00
+o4                  =  1.604937e-06
+o0                  =  1.800088e+00
+o1                  =  1.799810e+00
+o2                  =  1.799449e+00
+o3                  =  1.799436e+00
+o4                  =  1.276723e-04
+o0                  =  -4.385760e-06
+o1                  =  2.856937e-05
+o2                  =  1.127403e-05
+o3                  =  2.002837e-06
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  -5.531652e-05
+o2                  =  6.350902e-06
+o3                  =  7.788133e-07
+o4                  =  1.800009e+00
+o0                  =  -4.333311e-06
+o1                  =  1.799849e+00
+o2                  =  2.079675e-06
+o3                  =  7.436625e-07
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  1.799922e+00
+o2                  =  -3.240937e-06
+o3                  =  6.119570e-07
+o4                  =  1.800009e+00
+o0                  =  -4.314392e-06
+o1                  =  4.963577e-05
+o2                  =  1.799960e+00
+o3                  =  8.433050e-07
+o4                  =  1.800010e+00
+o0                  =  1.800091e+00
+o1                  =  -4.803715e-05
+o2                  =  1.800036e+00
+o3                  =  9.491485e-07
+o4                  =  1.800009e+00
+o0                  =  -4.260358e-06
+o1                  =  1.799859e+00
+o2                  =  1.800012e+00
+o3                  =  7.325525e-07
+o4                  =  1.800010e+00
+o0                  =  1.800088e+00
+o1                  =  1.799795e+00
+o2                  =  1.799448e+00
+o3                  =  3.689600e-05
+o4                  =  1.800009e+00
+o0                  =  -4.379995e-06
+o1                  =  2.828226e-05
+o2                  =  1.064693e-05
+o3                  =  1.800005e+00
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  -5.523900e-05
+o2                  =  6.353226e-06
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  -4.326794e-06
+o1                  =  1.799849e+00
+o2                  =  2.076049e-06
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  1.799922e+00
+o2                  =  -8.387102e-08
+o3                  =  1.800006e+00
+o4                  =  1.800008e+00
+o0                  =  8.065589e-07
+o1                  =  -4.098504e-06
+o2                  =  1.800005e+00
+o3                  =  1.800000e+00
+o4                  =  1.800251e+00
+o0                  =  -1.040112e-05
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800017e+00
+o4                  =  1.790223e-06
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  1.799469e+00
+o3                  =  1.799799e+00
+o4                  =  3.196728e-05
+o0                  =  -8.879082e-06
+o1                  =  1.161597e-06
+o2                  =  1.501628e-06
+o3                  =  9.658243e-07
+o4                  =  1.800010e+00
+o0                  =  1.800109e+00
+o1                  =  -3.567161e-06
+o2                  =  6.654912e-06
+o3                  =  8.144249e-07
+o4                  =  1.800009e+00
+o0                  =  -9.289188e-06
+o1                  =  1.800007e+00
+o2                  =  1.284489e-06
+o3                  =  6.750069e-07
+o4                  =  1.800010e+00
+o0                  =  1.800110e+00
+o1                  =  1.800090e+00
+o2                  =  2.264466e-04
+o3                  =  7.788835e-07
+o4                  =  1.800009e+00
+o0                  =  -9.007096e-06
+o1                  =  1.194608e-06
+o2                  =  1.800006e+00
+o3                  =  7.703750e-07
+o4                  =  1.800010e+00
+o0                  =  1.800108e+00
+o1                  =  -3.446779e-06
+o2                  =  1.799919e+00
+o3                  =  -3.985537e-05
+o4                  =  1.800009e+00
+o0                  =  -9.418834e-06
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  9.685968e-07
+o4                  =  1.800010e+00
+o0                  =  1.800108e+00
+o1                  =  1.800089e+00
+o2                  =  1.799609e+00
+o3                  =  1.385275e-04
+o4                  =  1.800009e+00
+o0                  =  -9.138104e-06
+o1                  =  1.227321e-06
+o2                  =  1.464167e-06
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800109e+00
+o1                  =  -3.559776e-06
+o2                  =  4.938948e-06
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  -9.278066e-06
+o1                  =  1.800007e+00
+o2                  =  1.284592e-06
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800109e+00
+o1                  =  1.800090e+00
+o2                  =  2.309546e-04
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  -8.994354e-06
+o1                  =  1.191387e-06
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800005e+00
+o1                  =  -3.434020e-06
+o2                  =  1.799914e+00
+o3                  =  1.799716e+00
+o4                  =  1.799953e+00
+o0                  =  1.800095e+00
+o1                  =  1.799795e+00
+o2                  =  1.799392e+00
+o3                  =  1.799433e+00
+o4                  =  1.391959e-04
+o0                  =  -4.351796e-06
+o1                  =  4.038110e-06
+o2                  =  1.596646e-06
+o3                  =  1.125310e-06
+o4                  =  1.800010e+00
+o0                  =  1.800091e+00
+o1                  =  -4.701717e-05
+o2                  =  6.547508e-06
+o3                  =  7.998471e-07
+o4                  =  1.800009e+00
+o0                  =  -4.282344e-06
+o1                  =  1.799986e+00
+o2                  =  -1.405275e-04
+o3                  =  8.308873e-07
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  1.799926e+00
+o2                  =  3.810027e-06
+o3                  =  6.074703e-07
+o4                  =  1.800009e+00
+o0                  =  -4.412776e-06
+o1                  =  3.460527e-06
+o2                  =  1.800004e+00
+o3                  =  7.904279e-07
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  -5.123042e-05
+o2                  =  1.800036e+00
+o3                  =  7.416888e-07
+o4                  =  1.800009e+00
+o0                  =  -4.208136e-06
+o1                  =  1.799978e+00
+o2                  =  1.800468e+00
+o3                  =  -1.249436e-04
+o4                  =  1.800010e+00
+o0                  =  1.800090e+00
+o1                  =  1.799790e+00
+o2                  =  1.799458e+00
+o3                  =  3.616086e-05
+o4                  =  1.800009e+00
+o0                  =  -4.347054e-06
+o1                  =  4.172692e-06
+o2                  =  1.506751e-06
+o3                  =  1.800006e+00
+o4                  =  1.800010e+00
+o0                  =  1.800091e+00
+o1                  =  -4.688706e-05
+o2                  =  6.547783e-06
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  -4.275813e-06
+o1                  =  1.799986e+00
+o2                  =  -1.587006e-04
+o3                  =  1.800008e+00
+o4                  =  1.800010e+00
+o0                  =  1.800088e+00
+o1                  =  1.799927e+00
+o2                  =  5.225692e-06
+o3                  =  1.800006e+00
+o4                  =  1.800009e+00
+o0                  =  -4.406536e-06
+o1                  =  3.453807e-06
+o2                  =  1.800004e+00
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+o0                  =  1.800089e+00
+o1                  =  -5.135431e-05
+o2                  =  1.800036e+00
+o3                  =  1.800007e+00
+o4                  =  1.800009e+00
+o0                  =  8.099228e-07
+o1                  =  1.800007e+00
+o2                  =  1.800006e+00
+o3                  =  1.800007e+00
+o4                  =  1.800010e+00
+ERRORS 0
+DEGRADED 0
+Note: Simulation executed from .control section 
+rc 0

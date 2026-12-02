@@ -1,0 +1,1 @@
+simd_adder8_reg (orig): LUT 12, FF 28, CARRY4 0, WNS at 1 ns = -1.477 ns, T_min = 2.477 ns, Fmax = 403.7 MHz

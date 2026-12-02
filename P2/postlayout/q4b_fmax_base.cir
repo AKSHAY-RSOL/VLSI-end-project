@@ -1,0 +1,113 @@
+** Part II Q4b (postlayout): maximum clock of the registered baseline 8-bit CLA (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include ../../lib/cla4.inc
+.include ../../lib/simd.inc
+.include simd8l_ext.inc
+.include cla8bl_ext.inc
+.include cgate_ext.inc
+.include ../../P1/postlayout/tspc_ext.inc
+.include ../../P1/postlayout/tspcf_ext.inc
+.include ../../P1/postlayout/c2msff_ext.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+.param T=2n
+.param N=28
+Vclk clk gnd pulse(0 1.8 {T-25p} 50p 50p {T/2-50p} {T})
+Vda0 da0 gnd pwl(0 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {6*T+T/2-25p} 0 {6*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {22*T+T/2-25p} 0 {22*T+T/2+25p} 1.8 {25*T+T/2-25p} 1.8 {25*T+T/2+25p} 0 {26*T+T/2-25p} 0 {26*T+T/2+25p} 1.8 {27*T+T/2-25p} 1.8 {27*T+T/2+25p} 0)
+Xfa0 da0 clk a0 an0 TSPCF_PL
+Vda1 da1 gnd pwl(0 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {9*T+T/2-25p} 0 {9*T+T/2+25p} 1.8 {16*T+T/2-25p} 1.8 {16*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0)
+Xfa1 da1 clk a1 an1 TSPCF_PL
+Vda2 da2 gnd pwl(0 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {6*T+T/2-25p} 0 {6*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {23*T+T/2-25p} 1.8 {23*T+T/2+25p} 0 {24*T+T/2-25p} 0 {24*T+T/2+25p} 1.8 {27*T+T/2-25p} 1.8 {27*T+T/2+25p} 0)
+Xfa2 da2 clk a2 an2 TSPCF_PL
+Vda3 da3 gnd pwl(0 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {19*T+T/2-25p} 1.8 {19*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {26*T+T/2-25p} 0 {26*T+T/2+25p} 1.8 {27*T+T/2-25p} 1.8 {27*T+T/2+25p} 0)
+Xfa3 da3 clk a3 an3 TSPCF_PL
+Vda4 da4 gnd pwl(0 1.8 {4*T+T/2-25p} 1.8 {4*T+T/2+25p} 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {7*T+T/2-25p} 1.8 {7*T+T/2+25p} 0 {8*T+T/2-25p} 0 {8*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {21*T+T/2-25p} 1.8 {21*T+T/2+25p} 0 {22*T+T/2-25p} 0 {22*T+T/2+25p} 1.8 {23*T+T/2-25p} 1.8 {23*T+T/2+25p} 0 {24*T+T/2-25p} 0 {24*T+T/2+25p} 1.8 {27*T+T/2-25p} 1.8 {27*T+T/2+25p} 0)
+Xfa4 da4 clk a4 an4 TSPCF_PL
+Vda5 da5 gnd pwl(0 1.8 {4*T+T/2-25p} 1.8 {4*T+T/2+25p} 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {19*T+T/2-25p} 1.8 {19*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {23*T+T/2-25p} 1.8 {23*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Xfa5 da5 clk a5 an5 TSPCF_PL
+Vda6 da6 gnd pwl(0 1.8 {4*T+T/2-25p} 1.8 {4*T+T/2+25p} 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {7*T+T/2-25p} 1.8 {7*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {21*T+T/2-25p} 1.8 {21*T+T/2+25p} 0 {23*T+T/2-25p} 0 {23*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Xfa6 da6 clk a6 an6 TSPCF_PL
+Vda7 da7 gnd pwl(0 1.8 {4*T+T/2-25p} 1.8 {4*T+T/2+25p} 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {19*T+T/2-25p} 1.8 {19*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {21*T+T/2-25p} 1.8 {21*T+T/2+25p} 0 {23*T+T/2-25p} 0 {23*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8 {27*T+T/2-25p} 1.8 {27*T+T/2+25p} 0)
+Xfa7 da7 clk a7 an7 TSPCF_PL
+Vdb0 db0 gnd pwl(0 0 {4*T+T/2-25p} 0 {4*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {8*T+T/2-25p} 0 {8*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {15*T+T/2-25p} 1.8 {15*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {19*T+T/2-25p} 1.8 {19*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {23*T+T/2-25p} 0 {23*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0)
+Xfb0 db0 clk b0 bn0 TSPCF_PL
+Vdb1 db1 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {21*T+T/2-25p} 1.8 {21*T+T/2+25p} 0 {22*T+T/2-25p} 0 {22*T+T/2+25p} 1.8 {23*T+T/2-25p} 1.8 {23*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Xfb1 db1 clk b1 bn1 TSPCF_PL
+Vdb2 db2 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {8*T+T/2-25p} 0 {8*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {24*T+T/2-25p} 0 {24*T+T/2+25p} 1.8 {25*T+T/2-25p} 1.8 {25*T+T/2+25p} 0 {26*T+T/2-25p} 0 {26*T+T/2+25p} 1.8)
+Xfb2 db2 clk b2 bn2 TSPCF_PL
+Vdb3 db3 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {13*T+T/2-25p} 0 {13*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {23*T+T/2-25p} 0 {23*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8)
+Xfb3 db3 clk b3 bn3 TSPCF_PL
+Vdb4 db4 gnd pwl(0 0 {6*T+T/2-25p} 0 {6*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {16*T+T/2-25p} 1.8 {16*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {19*T+T/2-25p} 1.8 {19*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {26*T+T/2-25p} 0 {26*T+T/2+25p} 1.8)
+Xfb4 db4 clk b4 bn4 TSPCF_PL
+Vdb5 db5 gnd pwl(0 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {19*T+T/2-25p} 0 {19*T+T/2+25p} 1.8 {21*T+T/2-25p} 1.8 {21*T+T/2+25p} 0 {22*T+T/2-25p} 0 {22*T+T/2+25p} 1.8 {23*T+T/2-25p} 1.8 {23*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Xfb5 db5 clk b5 bn5 TSPCF_PL
+Vdb6 db6 gnd pwl(0 0 {6*T+T/2-25p} 0 {6*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {23*T+T/2-25p} 1.8 {23*T+T/2+25p} 0 {24*T+T/2-25p} 0 {24*T+T/2+25p} 1.8 {27*T+T/2-25p} 1.8 {27*T+T/2+25p} 0)
+Xfb6 db6 clk b6 bn6 TSPCF_PL
+Vdb7 db7 gnd pwl(0 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {16*T+T/2-25p} 1.8 {16*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Xfb7 db7 clk b7 bn7 TSPCF_PL
+Vdcin dcin gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {2*T+T/2-25p} 1.8 {2*T+T/2+25p} 0 {3*T+T/2-25p} 0 {3*T+T/2+25p} 1.8 {4*T+T/2-25p} 1.8 {4*T+T/2+25p} 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {19*T+T/2-25p} 0 {19*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {24*T+T/2-25p} 0 {24*T+T/2+25p} 1.8 {25*T+T/2-25p} 1.8 {25*T+T/2+25p} 0)
+Xfcin dcin clk cin TSPC_PL
+Xadd a0 a1 a2 a3 a4 a5 a6 a7 an0 an1 an2 an3 an4 an5 an6 an7 b0 b1 b2 b3 b4 b5 b6 b7 bn0 bn1 bn2 bn3 bn4 bn5 bn6 bn7 cin s0 s1 s2 s3 s4 s5 s6 s7 coutlo cout CLA8BL_PL
+Xqs0 s0 clk qs0 C2MSFF_PL
+Xqs1 s1 clk qs1 C2MSFF_PL
+Xqs2 s2 clk qs2 C2MSFF_PL
+Xqs3 s3 clk qs3 C2MSFF_PL
+Xqs4 s4 clk qs4 C2MSFF_PL
+Xqs5 s5 clk qs5 C2MSFF_PL
+Xqs6 s6 clk qs6 C2MSFF_PL
+Xqs7 s7 clk qs7 C2MSFF_PL
+Xqcout cout clk qcout C2MSFF_PL
+Xqcoutlo coutlo clk qcoutlo C2MSFF_PL
+.tran 2p {(N+3)*T}
+.control
+set noinit
+setplot const
+let Tpass = 2.0e-9
+let Tfail = 0.3e-9
+while Tpass - Tfail gt 5e-12
+  let Tv = (Tpass + Tfail)/2
+  alterparam T=$&Tv
+  reset
+  run
+  meas tran Tc trig v(clk) val=0.9 rise=1 targ v(clk) val=0.9 rise=2
+compose expv values 255 768 255 768 528 768 175 768 170 172 69 1023 125 645 896 383 755 61 728 576 249 775 689 740 92 287 761 286
+let nerr = 0
+let k = 0
+while k lt 28
+  let ts = (k+3)*Tc - 0.05*Tc
+  let got = 0
+  let w = 1
+  foreach o s0 s1 s2 s3 s4 s5 s6 s7 cout coutlo
+    meas tran vo find v(q$o) at=$&ts
+    let got = got + w*(vo gt 0.9)
+    let w = 2*w
+  end
+  let ex = expv[k]
+  if got ne ex
+    let nerr = nerr + 1
+  end
+  let k = k + 1
+end
+  set ne = "$&nerr"
+  setplot const
+  echo "T = $&Tv s, errors = $ne"
+  if $ne eq 0
+    let Tpass = Tv
+  else
+    let Tfail = Tv
+  end
+  destroy all
+end
+let fmax = 1/Tpass
+echo "T_min = $&Tpass s, fails at $&Tfail s, f_max = $&fmax Hz"
+alterparam T=$&Tpass
+reset
+run
+set curplottitle="Akshay-2025112021-P2-Q4b-postlayout-base-at-Tmin"
+plot v(clk)+8 v(cin)+6 v(cout)+4 v(qs7)+2 v(qcout)
+.endc
+.end

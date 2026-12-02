@@ -1,0 +1,32 @@
+
+Subcircuit summary:
+Circuit 1: CARRYBLK                        |Circuit 2: CARRYBLK                        
+-------------------------------------------|-------------------------------------------
+pfet (43)                                  |pfet (43)                                  
+nfet (43)                                  |nfet (43)                                  
+Number of devices: 86                      |Number of devices: 86                      
+Number of nets: 52                         |Number of nets: 52                         
+---------------------------------------------------------------------------------------
+Netlists match with 28 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: CARRYBLK                        |Circuit 2: CARRYBLK                        
+-------------------------------------------|-------------------------------------------
+c1                                         |c1                                         
+gb1                                        |gb1                                        
+gb2                                        |gb2                                        
+pb3                                        |pb3                                        
+c4                                         |c4                                         
+pb1                                        |pb1                                        
+c0                                         |c0                                         
+pb0                                        |pb0                                        
+pb2                                        |pb2                                        
+gb3                                        |gb3                                        
+gb0                                        |gb0                                        
+c2b                                        |c2b                                        
+c3b                                        |c3b                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CARRYBLK and CARRYBLK are equivalent.
+Circuits match uniquely.

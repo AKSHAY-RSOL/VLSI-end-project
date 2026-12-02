@@ -1,0 +1,23 @@
+
+Subcircuit summary:
+Circuit 1: TSPCF                           |Circuit 2: TSPCF                           
+-------------------------------------------|-------------------------------------------
+nfet (8)                                   |nfet (8)                                   
+pfet (7)                                   |pfet (7)                                   
+Number of devices: 15                      |Number of devices: 15                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: TSPCF                           |Circuit 2: TSPCF                           
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+d                                          |d                                          
+q                                          |q                                          
+qn                                         |qn                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes TSPCF and TSPCF are equivalent.
+Circuits match uniquely.

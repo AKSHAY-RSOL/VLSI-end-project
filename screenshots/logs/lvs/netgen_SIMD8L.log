@@ -1,0 +1,34 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file lay_SIMD8L.spice
+Reading netlist file schem_SIMD8L.spice
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file lvs_SIMD8L.out
+Logging to file "lvs_SIMD8L.out" enabled
+Contents of circuit 1:  Circuit: 'SIMD8L'
+Circuit SIMD8L contains 386 device instances.
+  Class: pfet                  instances: 188
+  Class: nfet                  instances: 198
+Circuit contains 205 nets.
+Contents of circuit 2:  Circuit: 'SIMD8L'
+Circuit SIMD8L contains 386 device instances.
+  Class: pfet                  instances: 188
+  Class: nfet                  instances: 198
+Circuit contains 205 nets.
+
+Circuit 1 contains 386 devices, Circuit 2 contains 386 devices.
+Circuit 1 contains 205 nets,    Circuit 2 contains 205 nets.
+
+Circuits match with 59 symmetries.
+Netlists match with 59 symmetries.
+Circuits match correctly.
+Result: Circuits match uniquely.
+Logging to file "lvs_SIMD8L.out" disabled
+LVS Done.

@@ -1,0 +1,35 @@
+
+Subcircuit summary:
+Circuit 1: SUMBLK                          |Circuit 2: SUMBLK                          
+-------------------------------------------|-------------------------------------------
+pfet (12)                                  |pfet (12)                                  
+nfet (12)                                  |nfet (12)                                  
+Number of devices: 24                      |Number of devices: 24                      
+Number of nets: 26                         |Number of nets: 26                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: SUMBLK                          |Circuit 2: SUMBLK                          
+-------------------------------------------|-------------------------------------------
+c2b                                        |c2b                                        
+c3b                                        |c3b                                        
+c1                                         |c1                                         
+c0                                         |c0                                         
+s2                                         |s2                                         
+s3                                         |s3                                         
+s1                                         |s1                                         
+s0                                         |s0                                         
+p2                                         |p2                                         
+p3                                         |p3                                         
+pb1                                        |pb1                                        
+pb0                                        |pb0                                        
+pb2                                        |pb2                                        
+pb3                                        |pb3                                        
+p1                                         |p1                                         
+p0                                         |p0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes SUMBLK and SUMBLK are equivalent.
+Circuits match uniquely.

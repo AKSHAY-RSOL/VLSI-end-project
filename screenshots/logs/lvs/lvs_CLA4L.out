@@ -1,0 +1,41 @@
+
+Subcircuit summary:
+Circuit 1: CLA4L                           |Circuit 2: CLA4L                           
+-------------------------------------------|-------------------------------------------
+pfet (92)                                  |pfet (92)                                  
+nfet (96)                                  |nfet (96)                                  
+Number of devices: 188                     |Number of devices: 188                     
+Number of nets: 101                        |Number of nets: 101                        
+---------------------------------------------------------------------------------------
+Netlists match with 28 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: CLA4L                           |Circuit 2: CLA4L                           
+-------------------------------------------|-------------------------------------------
+b3                                         |b3                                         
+b2                                         |b2                                         
+b0                                         |b0                                         
+b1                                         |b1                                         
+an3                                        |an3                                        
+an1                                        |an1                                        
+an0                                        |an0                                        
+an2                                        |an2                                        
+c0                                         |c0                                         
+bn3                                        |bn3                                        
+bn2                                        |bn2                                        
+bn0                                        |bn0                                        
+bn1                                        |bn1                                        
+a3                                         |a3                                         
+a2                                         |a2                                         
+a0                                         |a0                                         
+a1                                         |a1                                         
+c4                                         |c4                                         
+s0                                         |s0                                         
+s1                                         |s1                                         
+s2                                         |s2                                         
+s3                                         |s3                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CLA4L and CLA4L are equivalent.
+Circuits match uniquely.

@@ -1,0 +1,62 @@
+
+Subcircuit summary:
+Circuit 1: CLA8BL                          |Circuit 2: CLA8BL                          
+-------------------------------------------|-------------------------------------------
+pfet (184)                                 |pfet (184)                                 
+nfet (192)                                 |nfet (192)                                 
+Number of devices: 376                     |Number of devices: 376                     
+Number of nets: 199                        |Number of nets: 199                        
+---------------------------------------------------------------------------------------
+Netlists match with 56 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: CLA8BL                          |Circuit 2: CLA8BL                          
+-------------------------------------------|-------------------------------------------
+coutlo                                     |coutlo                                     
+b3                                         |b3                                         
+b7                                         |b7                                         
+b6                                         |b6                                         
+b2                                         |b2                                         
+b0                                         |b0                                         
+b4                                         |b4                                         
+b1                                         |b1                                         
+b5                                         |b5                                         
+an3                                        |an3                                        
+an7                                        |an7                                        
+an1                                        |an1                                        
+an5                                        |an5                                        
+an0                                        |an0                                        
+an4                                        |an4                                        
+an6                                        |an6                                        
+an2                                        |an2                                        
+cin                                        |cin                                        
+s0                                         |s0                                         
+bn3                                        |bn3                                        
+bn7                                        |bn7                                        
+bn6                                        |bn6                                        
+bn2                                        |bn2                                        
+bn0                                        |bn0                                        
+bn4                                        |bn4                                        
+bn1                                        |bn1                                        
+bn5                                        |bn5                                        
+a3                                         |a3                                         
+a7                                         |a7                                         
+a6                                         |a6                                         
+a2                                         |a2                                         
+a0                                         |a0                                         
+a4                                         |a4                                         
+a1                                         |a1                                         
+a5                                         |a5                                         
+cout                                       |cout                                       
+s4                                         |s4                                         
+s1                                         |s1                                         
+s5                                         |s5                                         
+s6                                         |s6                                         
+s2                                         |s2                                         
+s7                                         |s7                                         
+s3                                         |s3                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CLA8BL and CLA8BL are equivalent.
+Circuits match uniquely.

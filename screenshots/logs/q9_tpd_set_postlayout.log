@@ -1,0 +1,65 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part i q9 (post-layout): longest settling time of the 4-bit cla in the 8149-transition set (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 155138
+g_in_c0             =  2.677404e-07
+g_in_a0             =  2.677351e-07
+g_in_an0            =  2.677086e-07
+g_in_a1             =  2.677174e-07
+g_in_an1            =  2.676993e-07
+g_in_b1             =  2.676956e-07
+g_in_bn1            =  2.677063e-07
+g_in_b2             =  2.676977e-07
+g_in_bn2            =  2.677063e-07
+g_in_a3             =  2.677115e-07
+g_in_an3            =  2.676993e-07
+g_in_b3             =  2.676957e-07
+g_in_bn3            =  2.677061e-07
+g_s2_last           =  2.682196e-07
+g_s3_last           =  2.681790e-07
+g_c4_last           =  2.681658e-07
+t_in_b0             =  2.868971e-07
+t_in_bn0            =  2.869059e-07
+t_in_a1             =  2.869204e-07
+t_in_an1            =  2.869031e-07
+t_in_a2             =  2.869131e-07
+t_in_an2            =  2.868993e-07
+t_in_b2             =  2.868959e-07
+t_in_bn2            =  2.869069e-07
+t_in_a3             =  2.869115e-07
+t_in_an3            =  2.868993e-07
+t_in_b3             =  2.868957e-07
+t_in_bn3            =  2.869061e-07
+t_s0_last           =  2.871025e-07
+t_s2_last           =  2.874153e-07
+t_s3_last           =  2.873975e-07
+t_c4_last           =  2.873704e-07
+g_s2 = 5.240000e-10
+g_s3 = 4.834000e-10
+g_c4 = 4.702000e-10
+tpd_g = 5.240000e-10
+t_s0 = 2.068000e-10
+t_s2 = 5.196000e-10
+t_s3 = 5.018000e-10
+t_c4 = 4.747000e-10
+tpd_t = 5.196000e-10
+tpd_g = 5.24E-10 s, tpd_t = 5.196E-10 s
+
+ngspice-45.2 done

@@ -1,0 +1,109 @@
+magic
+tech scmos
+timestamp 1794548795
+<< checkpaint >>
+rect -75 129 236 132
+rect -83 -36 236 129
+rect -83 -67 234 -36
+<< nwell >>
+rect -8 31 169 65
+<< metal1 >>
+rect -2 58 167 62
+rect -11 0 167 4
+<< m2contact >>
+rect -7 57 -2 62
+rect -16 0 -11 5
+<< metal2 >>
+rect -16 5 -11 62
+rect -7 0 -2 57
+rect 10 28 15 46
+rect 23 28 28 36
+rect 52 28 55 46
+rect 39 18 44 27
+rect 60 19 63 55
+rect 68 28 71 46
+rect 79 28 82 46
+rect 87 19 90 55
+rect 95 28 98 46
+rect 105 28 110 36
+rect 114 28 119 33
+rect 123 28 128 36
+rect 150 28 155 46
+<< m3contact >>
+rect 59 55 64 60
+rect 86 55 91 60
+rect 10 46 15 51
+rect 51 46 56 51
+rect 23 36 28 41
+rect 39 27 44 32
+rect 78 46 83 51
+rect 150 46 155 51
+rect 105 36 110 41
+rect 114 33 119 38
+rect 123 36 128 41
+<< metal3 >>
+rect 11 58 14 59
+rect 11 55 39 58
+rect 11 51 14 55
+rect 79 58 82 59
+rect 64 55 82 58
+rect 106 58 109 59
+rect 124 58 127 59
+rect 91 55 127 58
+rect 60 54 63 55
+rect 79 51 82 55
+rect 87 54 90 55
+rect 40 40 43 41
+rect 52 40 55 46
+rect 106 41 109 55
+rect 124 41 127 55
+rect 40 37 78 40
+rect 40 32 43 37
+rect 52 36 55 37
+<< m234contact >>
+rect 67 46 72 51
+rect 94 46 99 51
+<< metal4 >>
+rect 67 51 72 54
+rect 95 41 98 46
+<< m345contact >>
+rect 39 54 44 59
+rect 78 36 83 41
+<< m5contact >>
+rect 67 54 72 59
+rect 94 36 99 41
+<< metal5 >>
+rect 44 55 67 58
+rect 83 37 94 40
+use INVF1  f_f1
+timestamp 1794548795
+transform 1 0 103 0 1 0
+box 0 0 18 63
+use FORK2  f_f2
+timestamp 1794548795
+transform 1 0 121 0 1 0
+box 0 0 44 63
+use TS1  f_s1
+timestamp 1794548795
+transform 1 0 8 0 1 0
+box 0 0 41 63
+use TSN  f_s2
+timestamp 1794548795
+transform 1 0 49 0 1 0
+box 0 0 27 63
+use TSN  f_s3
+timestamp 1794548795
+transform 1 0 76 0 1 0
+box 0 0 27 63
+use TAP  tap0_0
+timestamp 1794548795
+transform 1 0 0 0 1 0
+box 0 0 8 65
+<< labels >>
+rlabel metal2 -16 0 -11 6 0 gnd
+rlabel metal2 -7 0 -2 6 0 vdd
+rlabel metal3 24 37 27 40 0 d
+rlabel metal3 40 28 43 31 0 clk
+rlabel metal3 115 34 118 37 0 q
+rlabel metal3 151 47 154 50 0 qn
+<< end >>

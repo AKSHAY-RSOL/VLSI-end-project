@@ -1,0 +1,20 @@
+magic
+tech scmos
+timestamp 1794548795
+<< checkpaint >>
+rect -67 -67 75 132
+<< nwell >>
+rect 0 53 8 65
+<< psubstratepcontact >>
+rect 2 0 6 4
+<< nsubstratencontact >>
+rect 2 58 6 62
+<< metal1 >>
+rect 0 58 2 62
+rect 6 58 8 62
+rect 0 0 2 4
+rect 6 0 8 4
+<< labels >>
+rlabel metal1 0 0 8 4 0 gnd
+rlabel metal1 0 58 8 62 0 vdd
+<< end >>

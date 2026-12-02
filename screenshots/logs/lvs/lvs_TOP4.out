@@ -1,0 +1,34 @@
+
+Subcircuit summary:
+Circuit 1: TOP4                            |Circuit 2: TOP4                            
+-------------------------------------------|-------------------------------------------
+pfet (198)                                 |pfet (198)                                 
+nfet (211)                                 |nfet (211)                                 
+Number of devices: 409                     |Number of devices: 409                     
+Number of nets: 228                        |Number of nets: 228                        
+---------------------------------------------------------------------------------------
+Netlists match with 28 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: TOP4                            |Circuit 2: TOP4                            
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+db2                                        |db2                                        
+db1                                        |db1                                        
+db3                                        |db3                                        
+db0                                        |db0                                        
+da1                                        |da1                                        
+da3                                        |da3                                        
+da0                                        |da0                                        
+da2                                        |da2                                        
+dc0                                        |dc0                                        
+qs3                                        |qs3                                        
+qs0                                        |qs0                                        
+qs2                                        |qs2                                        
+qs1                                        |qs1                                        
+qc4                                        |qc4                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes TOP4 and TOP4 are equivalent.
+Circuits match uniquely.

@@ -1,0 +1,34 @@
+** Part I Q5 (post-layout): TSPC flip-flops (plain and forked) functional check (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include tspc_ext.inc
+.include tspcf_ext.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV
+.ends BUF
+Vclk iclk gnd pulse(0 1.8 1n 50p 50p 0.95n 2n)
+Xbc iclk clk BUF
+Vd id gnd pwl(0 0  2.2n 0 2.25n 1.8  6.0n 1.8 6.05n 0  9.4n 0 9.45n 1.8  9.8n 1.8 9.85n 0  11.6n 0 11.65n 1.8  12.2n 1.8 12.25n 0  14n 0 14.05n 1.8)
+Xbd id d BUF
+Xff d clk q TSPC_PL
+XL q ql INV
+Xff2 d clk q2 qn2 TSPCF_PL
+XL2 q2 ql2 INV
+XL3 qn2 ql3 INV
+.tran 1p 17n
+.control
+set noinit
+run
+set curplottitle="Akshay-2025112021-P1-Q5-postlayout-TSPC-functionality"
+plot v(clk)+8 v(d)+6 v(q)+4 v(q2)+2 v(qn2)
+meas tran q_at_4n  find v(q) at=4.5n
+meas tran q_at_8n  find v(q) at=8.5n
+meas tran q_at_10n find v(q) at=10.5n
+meas tran q_at_14n find v(q) at=14.5n
+meas tran q_at_16n find v(q) at=16.5n
+meas tran qn2_at_4n find v(qn2) at=4.5n
+meas tran qn2_at_16n find v(qn2) at=16.5n
+.endc
+.end

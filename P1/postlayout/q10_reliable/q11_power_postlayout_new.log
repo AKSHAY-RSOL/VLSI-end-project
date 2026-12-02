@@ -1,0 +1,234 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part i q11 (post-layout): average power and pdp at the reliable clock (q10, 2 % guard band) (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+da0                                          0
+da1                                          0
+da2                                          0
+da3                                          0
+db0                                          0
+db1                                          0
+db2                                          0
+db3                                          0
+dc0                                          0
+xtop.fs3_ms/x                      5.02346e-09
+xtop.s3                                    1.8
+xtop.c0                                    1.8
+xtop.s0                                    1.8
+xtop.ip0/y                         5.66055e-09
+xtop.p10/b                                 1.8
+xtop.fs0_ms/x                      6.96707e-09
+xtop.fs0_kb/a                      9.55506e-09
+xtop.fs0_sl/x                              1.8
+xtop.fs0_kb/y                              1.8
+xtop.x1b1/o                        6.40006e-08
+xtop.p21/b                                 1.8
+xtop.fs3_kb/a                      9.55506e-09
+xtop.fs3_sl/x                              1.8
+xtop.fs3_kb/y                              1.8
+xtop.st1/i                                 1.8
+xtop.s1                                    1.8
+xtop.ip1/y                         5.66055e-09
+xtop.x1b2/o                        6.40058e-08
+xtop.p32/b                                 1.8
+xtop.fc0_iq/a                        0.0241222
+xtop.fc0_s2/o                              1.8
+xtop.fa2_f2/a                        0.0241223
+xtop.fa2_s2/o                              1.8
+xtop.fb1_f2/a                        0.0241223
+xtop.fb1_s2/o                              1.8
+xtop.x1b3/o                        7.99844e-08
+xtop.p32/a                                 1.8
+xtop.st2/i                         3.11468e-08
+xtop.s2                                    1.8
+xtop.ip2/y                         5.66055e-09
+xtop.ip0/a                                 1.8
+xtop.st3/i                         3.11571e-08
+xtop.ip3/y                         5.66056e-09
+xtop.ip1/a                                 1.8
+xtop.bn0                           5.66307e-09
+xtop.y10/o                                 1.8
+xtop.a0                                    1.8
+xtop.b0                                    1.8
+xtop.p30/b                         1.42469e-09
+xtop.g30/a                                 1.8
+xtop.ip2/a                                 1.8
+xtop.an0                              4.34e-08
+xtop.bn1                           8.88971e-09
+xtop.y11/o                                 1.8
+xtop.a1                                    1.8
+xtop.b1                                    1.8
+qc4                                        1.8
+xtop.fc4_sl/y                        0.0267376
+xtop.ip3/a                                 1.8
+xtop.bn2                           5.66308e-09
+xtop.y12/o                                 1.8
+xtop.a2                                    1.8
+xtop.b2                                    1.8
+xtop.an1                           4.34557e-08
+xtop.an2                           4.34609e-08
+xtop.bn3                           5.66307e-09
+xtop.y13/o                                 1.8
+xtop.a3                                    1.8
+xtop.b3                                    1.8
+xtop.fa2_s2/h                              1.8
+xtop.fb0_s2/h                              1.8
+qs1                                        1.8
+xtop.fs1_sl/y                         0.106921
+xtop.fs0_k2/a                              1.8
+xtop.an3                           5.94395e-08
+xtop.fa1_f2/a                        0.0241223
+xtop.fb3_s2/h                              1.8
+xtop.fc4_ms/x                      5.02345e-09
+xtop.c4                                    1.8
+xtop.fs3_k2/a                              1.8
+xtop.fb0_s2/o                              1.8
+xtop.fb2_f2/a                        0.0484234
+xtop.fs2_kb/y                              1.8
+xtop.fs2_kb/a                      1.10635e-08
+xtop.fc4_kb/a                      9.55506e-09
+xtop.fc4_sl/x                              1.8
+xtop.fc4_kb/y                              1.8
+xtop.fb3_s2/o                              1.8
+xtop.p32/y                          1.4264e-09
+xtop.c4/c                          1.09914e-08
+xtop.g32/y                                 1.8
+xtop.fs1_ms/x                      5.02346e-09
+xtop.fs2_sl/x                              1.8
+xtop.fs2_sl/y                        0.0183292
+xtop.c4/a                          5.66395e-09
+xtop.lc4/y                         5.66049e-09
+xtop.g32/a                         6.42084e-09
+xtop.g32/c                         7.88494e-09
+xtop.g21/a                         7.88262e-09
+xtop.g21/y                                 1.8
+xtop.fs1_kb/a                      9.55506e-09
+xtop.fs1_sl/x                              1.8
+xtop.fs1_kb/y                              1.8
+xtop.fb0_f2/a                        0.0241223
+xtop.fa1_s2/o                              1.8
+xtop.c4/b                                  1.8
+xtop.fb3_f2/a                        0.0241223
+xtop.p21/y                         1.42641e-09
+xtop.ign0/y                        7.88263e-09
+xtop.fc4_k2/a                              1.8
+xtop.fa0_s2/h                              1.8
+xtop.fa3_s2/h                              1.8
+xtop.fa0_s2/o                              1.8
+xtop.fb1_s2/h                              1.8
+xtop.fs1_k2/a                              1.8
+qs2                                        1.8
+xtop.fa3_s2/o                              1.8
+xtop.fs0_sl/y                        0.0183927
+xtop.fa0_f2/a                        0.0241223
+xtop.fs2_ms/x                      5.02346e-09
+xtop.fs3_sl/y                        0.0183932
+xtop.x1b0/o                        6.25196e-08
+xtop.fb2_s2/o                              1.8
+xtop.fa3_f2/a                        0.0484235
+xtop.ls0/y                         7.87998e-09
+xtop.ls1/y                         7.87998e-09
+xtop.ls2/y                         7.87999e-09
+xtop.ls3/y                         7.87999e-09
+xtop.fa1_s2/h                              1.8
+qs0                                        1.8
+xtop.fb2_s2/h                              1.8
+xtop.fs2_k2/a                              1.8
+qs3                                        1.8
+xtop.fc0_s2/h                              1.8
+vdc0#branch                                  0
+vdb3#branch                                  0
+vdb2#branch                                  0
+vdb1#branch                                  0
+vdb0#branch                                  0
+vda3#branch                                  0
+vda2#branch                                  0
+vda1#branch                                  0
+vda0#branch                                  0
+vclk#branch                                  0
+vdd#branch                        -4.89215e-09
+
+ Reference value :  7.45600e-11 Reference value :  2.70560e-10 Reference value :  4.64560e-10 Reference value :  6.62560e-10 Reference value :  8.32000e-10 Reference value :  9.93600e-10 Reference value :  1.13760e-09 Reference value :  1.29240e-09 Reference value :  1.47640e-09 Reference value :  1.64920e-09 Reference value :  1.81120e-09 Reference value :  1.95720e-09 Reference value :  2.12000e-09 Reference value :  2.30800e-09 Reference value :  2.47680e-09 Reference value :  2.62680e-09 Reference value :  2.78280e-09 Reference value :  2.94160e-09 Reference value :  3.13960e-09 Reference value :  3.29640e-09 Reference value :  3.44440e-09 Reference value :  3.59440e-09 Reference value :  3.75720e-09 Reference value :  3.94120e-09 Reference value :  4.10200e-09 Reference value :  4.24600e-09 Reference value :  4.39200e-09 Reference value :  4.55280e-09 Reference value :  4.74080e-09 Reference value :  4.90160e-09 Reference value :  5.04560e-09 Reference value :  5.20160e-09 Reference value :  5.36840e-09 Reference value :  5.56240e-09 Reference value :  5.71720e-09 Reference value :  5.86520e-09 Reference value :  6.00920e-09 Reference value :  6.16200e-09 Reference value :  6.34600e-09 Reference value :  6.51680e-09 Reference value :  6.67680e-09 Reference value :  6.82280e-09 Reference value :  6.98960e-09 Reference value :  7.18360e-09 Reference value :  7.35240e-09 Reference value :  7.50440e-09 Reference value :  7.64520e-09 Reference value :  7.81720e-09 Reference value :  8.01320e-09 Reference value :  8.17000e-09 Reference value :  8.33200e-09 Reference value :  8.49080e-09 Reference value :  8.67480e-09 Reference value :  8.85760e-09 Reference value :  9.01560e-09 Reference value :  9.17160e-09 Reference value :  9.33440e-09 Reference value :  9.52040e-09 Reference value :  9.69520e-09 Reference value :  9.84920e-09 Reference value :  9.99920e-09 Reference value :  1.01600e-08 Reference value :  1.03560e-08 Reference value :  1.05268e-08 Reference value :  1.06848e-08 Reference value :  1.08408e-08 Reference value :  1.09976e-08 Reference value :  1.11816e-08 Reference value :  1.13484e-08 Reference value :  1.15084e-08 Reference value :  1.16562e-08 Reference value :  1.18172e-08 Reference value :  1.20012e-08 Reference value :  1.21600e-08 Reference value :  1.23100e-08 Reference value :  1.24632e-08 Reference value :  1.26308e-08 Reference value :  1.28168e-08 Reference value :  1.29776e-08 Reference value :  1.31376e-08 Reference value :  1.32964e-08 Reference value :  1.34664e-08 Reference value :  1.36504e-08 Reference value :  1.38012e-08 Reference value :  1.39512e-08 Reference value :  1.41100e-08 Reference value :  1.42800e-08 Reference value :  1.44680e-08 Reference value :  1.46188e-08 Reference value :  1.47688e-08 Reference value :  1.49276e-08 Reference value :  1.51016e-08 Reference value :  1.52864e-08 Reference value :  1.54484e-08 Reference value :  1.55984e-08 Reference value :  1.57472e-08 Reference value :  1.59332e-08 Reference value :  1.61160e-08 Reference value :  1.62720e-08 Reference value :  1.64200e-08 Reference value :  1.65848e-08 Reference value :  1.67768e-08 Reference value :  1.69536e-08 Reference value :  1.71176e-08 Reference value :  1.72896e-08 Reference value :  1.74464e-08 Reference value :  1.76344e-08 Reference value :  1.78052e-08 Reference value :  1.79752e-08 Reference value :  1.81400e-08 Reference value :  1.83180e-08 Reference value :  1.85038e-08 Reference value :  1.86568e-08 Reference value :  1.88028e-08 Reference value :  1.89566e-08 Reference value :  1.91236e-08 Reference value :  1.93096e-08 Reference value :  1.94564e-08 Reference value :  1.95984e-08 Reference value :  1.97492e-08 Reference value :  1.99192e-08 Reference value :  2.01072e-08 Reference value :  2.02560e-08 Reference value :  2.03980e-08 Reference value :  2.05508e-08 Reference value :  2.07128e-08 Reference value :  2.09048e-08 Reference value :  2.10656e-08 Reference value :  2.12176e-08 Reference value :  2.13804e-08 Reference value :  2.15764e-08 Reference value :  2.17652e-08 Reference value :  2.19212e-08 Reference value :  2.20772e-08 Reference value :  2.22340e-08 Reference value :  2.24160e-08 Reference value :  2.25868e-08 Reference value :  2.27428e-08 Reference value :  2.28988e-08 Reference value :  2.30596e-08 Reference value :  2.32536e-08 Reference value :  2.34144e-08 Reference value :  2.35624e-08 Reference value :  2.37104e-08 Reference value :  2.38772e-08 Reference value :  2.40652e-08 Reference value :  2.42280e-08 Reference value :  2.43780e-08 Reference value :  2.45300e-08 Reference value :  2.46968e-08 Reference value :  2.48888e-08
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+No. of Data Rows : 12835
+q_vdd               =  -4.77733e-11 from=  2.41680e-09 to=  2.49736e-08
+======== power at f = 1.24131E+09 Hz (post-layout) ========
+i_avg = 2.117910e-03
+p_avg = 3.812239e-03
+tpdmax = 5.240000e-10
+pdp = 1.997613e-12
+Note: Simulation executed from .control section 

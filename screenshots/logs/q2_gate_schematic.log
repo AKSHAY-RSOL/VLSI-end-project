@@ -1,0 +1,33 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part ii q2 (schematic): the carry-gating cell, truth table and delays (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 6056
+rise_c4             =  1.345688e-10 targ=  1.253487e-09 trig=  1.118918e-09
+fall_c4             =  1.215926e-10 targ=  2.743828e-09 trig=  2.622235e-09
+on_simd             =  2.032638e-10 targ=  9.313310e-09 trig=  9.110046e-09
+off_simd            =  2.030474e-10 targ=  1.081090e-08 trig=  1.060785e-08
+v_00                =  9.215283e-09
+v_10                =  1.799999e+00
+v_01                =  9.622531e-09
+v_11                =  2.473024e-07
+c4 simd -> cin_hi: 0 0 -> 9.21528E-09 V, 1 0 -> 1.8 V, 0 1 -> 9.62253E-09 V, 1 1 -> 2.47302E-07 V
+c4 -> cin_hi rise 1.34569E-10 s, fall 1.21593E-10 s; simd -> cin_hi rise 2.03264E-10 s, fall 2.03047E-10 s
+
+ngspice-45.2 done

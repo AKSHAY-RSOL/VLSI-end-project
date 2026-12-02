@@ -1,0 +1,141 @@
+magic
+tech scmos
+timestamp 1794548796
+<< checkpaint >>
+rect -75 129 213 132
+rect -83 -36 213 129
+rect -83 -67 211 -36
+<< nwell >>
+rect -8 31 146 65
+<< metal1 >>
+rect -2 58 144 62
+rect -11 0 144 4
+<< m2contact >>
+rect -7 57 -2 62
+rect -16 0 -11 5
+<< metal2 >>
+rect -16 5 -11 62
+rect -7 0 -2 57
+rect 10 28 15 36
+rect 19 28 24 46
+rect 28 28 33 36
+rect 37 28 42 46
+rect 46 28 51 36
+rect 55 28 60 36
+rect 64 28 69 46
+rect 73 28 78 36
+rect 82 28 87 36
+rect 91 28 96 46
+rect 100 28 105 36
+rect 109 28 114 37
+rect 118 28 123 36
+rect 127 28 132 46
+<< m3contact >>
+rect 19 46 24 51
+rect 10 36 15 41
+rect 28 36 33 41
+rect 46 36 51 41
+rect 55 36 60 41
+rect 91 46 96 51
+rect 73 36 78 41
+rect 127 46 132 51
+rect 109 37 114 42
+rect 118 36 123 41
+<< metal3 >>
+rect 56 58 59 59
+rect 33 55 59 58
+rect 24 46 28 49
+rect 20 45 23 46
+rect 29 41 32 45
+rect 56 41 59 55
+rect 69 55 82 58
+rect 64 51 69 54
+rect 83 41 86 54
+rect 96 46 100 49
+rect 92 45 95 46
+rect 110 49 113 50
+rect 105 46 127 49
+rect 110 42 113 46
+rect 128 45 131 46
+rect 15 37 19 40
+rect 87 37 100 40
+rect 47 31 50 36
+rect 47 28 64 31
+rect 47 27 50 28
+rect 74 31 77 36
+rect 69 28 77 31
+rect 74 27 77 28
+rect 119 31 122 36
+rect 105 28 122 31
+rect 119 27 122 28
+<< m234contact >>
+rect 37 46 42 51
+rect 64 46 69 51
+rect 82 36 87 41
+rect 100 36 105 41
+<< m4contact >>
+rect 28 54 33 59
+rect 28 45 33 50
+rect 82 54 87 59
+rect 64 27 69 32
+rect 100 27 105 32
+<< metal4 >>
+rect 29 50 32 54
+rect 37 51 42 54
+rect 64 51 69 54
+rect 83 41 86 54
+rect 65 32 68 36
+rect 101 32 104 36
+<< m345contact >>
+rect 64 54 69 59
+rect 100 45 105 50
+rect 19 36 24 41
+<< m5contact >>
+rect 37 54 42 59
+rect 64 36 69 41
+<< metal5 >>
+rect 42 55 64 58
+rect 90 50 98 52
+rect 90 45 100 50
+rect 90 44 98 45
+rect 9 41 17 43
+rect 54 41 62 43
+rect 9 36 19 41
+rect 54 36 64 41
+rect 9 35 17 36
+rect 54 35 62 36
+use INV2  gi_1
+timestamp 1794548795
+transform 1 0 116 0 1 0
+box 0 0 26 63
+use INV  gi_2
+timestamp 1794548795
+transform 1 0 80 0 1 0
+box 0 0 18 63
+use NAND2  gn_1
+timestamp 1794548795
+transform 1 0 26 0 1 0
+box 0 0 27 63
+use NAND2  gn_2
+timestamp 1794548795
+transform 1 0 53 0 1 0
+box 0 0 27 63
+use NPD  gpd
+timestamp 1794548795
+transform 1 0 98 0 1 0
+box 0 0 18 33
+use INV  gsb
+timestamp 1794548795
+transform 1 0 8 0 1 0
+box 0 0 18 63
+use TAP  tap0_0
+timestamp 1794548795
+transform 1 0 0 0 1 0
+box 0 0 8 65
+<< labels >>
+rlabel metal2 -16 0 -11 6 0 gnd
+rlabel metal2 -7 0 -2 6 0 vdd
+rlabel metal5 55 36 61 42 0 c4
+rlabel metal5 10 36 16 42 0 simd
+rlabel metal5 91 45 97 51 0 cinhi
+<< end >>

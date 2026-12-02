@@ -1,0 +1,50 @@
+** Logic-family comparison 3: pseudo-nMOS NOR2 (always-on and switchable pull-up) vs static CMOS NOR2 (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include families.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Va a gnd dc 0 pulse(0 1.8 0.5n 50p 50p 0.95n 2n)
+Vb b gnd 0
+Ven en gnd 0
+Ven2 en2 gnd 1.8
+Vs1 vdd vs1 0
+Vs2 vdd vs2 0
+.subckt PNOR2S a b y en
+Mn1 y a gnd gnd CMOSN W={WN} L={LMIN}
+Mn2 y b gnd gnd CMOSN W={WN} L={LMIN}
+.ends PNOR2S
+Mpu1 yp en vs1 vdd CMOSP W={4*LAMBDA} L={LMIN}
+Xpn a b yp en PNOR2S
+Mpu2 yo en2 vs2 vdd CMOSP W={4*LAMBDA} L={LMIN}
+Xpo a b yo en2 PNOR2S
+Xst a b ys NOR2
+XL1 yp l1 INV
+XL3 ys l3 INV
+.dc Va 0 1.8 0.005
+.control
+set noinit
+run
+meas dc vol_pseudo FIND v(yp) AT=1.79
+meas dc vol_static FIND v(ys) AT=1.79
+meas dc istatic_pseudo FIND i(Vs1) AT=1.79
+meas dc istatic_off FIND i(Vs2) AT=1.79
+let pstatic_pseudo = 1.8*istatic_pseudo
+print vol_pseudo vol_static istatic_pseudo pstatic_pseudo istatic_off
+set curplottitle="Akshay-2025112021-P1-compare3-NOR2-transfer-pseudo-nMOS-vs-static"
+plot v(yp) v(ys) xlabel 'Va (V)' ylabel 'output (V)'
+set curplottitle="Akshay-2025112021-P1-compare3-pseudo-nMOS-supply-current"
+plot i(Vs1)*1e6 ylabel 'uA'
+tran 1p 2.5n
+meas tran tphl_pseudo trig v(a) val=0.9 rise=1 targ v(yp) val=0.9 fall=1
+meas tran tplh_pseudo trig v(a) val=0.9 fall=1 targ v(yp) val=0.9 rise=1
+meas tran tphl_static trig v(a) val=0.9 rise=1 targ v(ys) val=0.9 fall=1
+meas tran tplh_static trig v(a) val=0.9 fall=1 targ v(ys) val=0.9 rise=1
+print tphl_pseudo tplh_pseudo tphl_static tplh_static
+set curplottitle="Akshay-2025112021-P1-compare3-NOR2-transient-pseudo-nMOS-vs-static"
+plot v(a)+2 v(yp) v(ys)
+.endc
+.end

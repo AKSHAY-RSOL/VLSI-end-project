@@ -1,0 +1,121 @@
+score cand_Fppl use28
+.include ../../../TSMC_180nm.txt
+.include ../registered/lib_vp.inc
+.include ../registered/cand.inc
+.options temp=27 
+.global gnd vdd vdd_reg vdd_rail vdd_pg vdd_carry vdd_sum vdd_load vdd_oreg vdd_misc
+Vdd vdd gnd 1.8
+V_reg vdd_reg gnd 1.8
+V_rail vdd_rail gnd 1.8
+V_pg vdd_pg gnd 1.8
+V_carry vdd_carry gnd 1.8
+V_sum vdd_sum gnd 1.8
+V_load vdd_load gnd 1.8
+V_oreg vdd_oreg gnd 1.8
+V_misc vdd_misc gnd 1.8
+.param T=8.056191554630e-10
+.param TR=5.000000e-11
+Vclk clk gnd pulse(0 1.8 {T-TR/2} {TR} {TR} {T/2-TR} {T})
+Vda0 da0 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {25*T+T/2-25p} 1.8 {25*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vda1 da1 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {13*T+T/2-25p} 0 {13*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0)
+Vda2 da2 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {15*T+T/2-25p} 1.8 {15*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vda3 da3 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {9*T+T/2-25p} 0 {9*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {12*T+T/2-25p} 0 {12*T+T/2+25p} 1.8 {13*T+T/2-25p} 1.8 {13*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0)
+Vdb0 db0 gnd pwl(0 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {11*T+T/2-25p} 1.8 {11*T+T/2+25p} 0 {13*T+T/2-25p} 0 {13*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vdb1 db1 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {12*T+T/2-25p} 0 {12*T+T/2+25p} 1.8 {13*T+T/2-25p} 1.8 {13*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {23*T+T/2-25p} 0 {23*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vdb2 db2 gnd pwl(0 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {12*T+T/2-25p} 0 {12*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {15*T+T/2-25p} 0 {15*T+T/2+25p} 1.8 {16*T+T/2-25p} 1.8 {16*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {26*T+T/2-25p} 0 {26*T+T/2+25p} 1.8)
+Vdb3 db3 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {9*T+T/2-25p} 0 {9*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8)
+Vdc0 dc0 gnd pwl(0 0 {2*T+T/2-25p} 0 {2*T+T/2+25p} 1.8 {3*T+T/2-25p} 1.8 {3*T+T/2+25p} 0 {4*T+T/2-25p} 0 {4*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {13*T+T/2-25p} 1.8 {13*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {15*T+T/2-25p} 1.8 {15*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {19*T+T/2-25p} 0 {19*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0)
+Xtop da0 da1 da2 da3 db0 db1 db2 db3 dc0 clk qs0 qs1 qs2 qs3 qc4 s0 s1 s2 s3 c4 TOP4X
+
+.tran 2p 2.497419e-08
+.control
+set noinit
+set num_threads=1
+run
+let t1 = 2.416857e-09
+let t2 = 2.497419e-08
+meas tran q_reg INTEG i(V_reg) FROM=$&t1 TO=$&t2
+let e_reg = -1.8*q_reg/28
+echo "E reg $&e_reg"
+meas tran q_rail INTEG i(V_rail) FROM=$&t1 TO=$&t2
+let e_rail = -1.8*q_rail/28
+echo "E rail $&e_rail"
+meas tran q_pg INTEG i(V_pg) FROM=$&t1 TO=$&t2
+let e_pg = -1.8*q_pg/28
+echo "E pg $&e_pg"
+meas tran q_carry INTEG i(V_carry) FROM=$&t1 TO=$&t2
+let e_carry = -1.8*q_carry/28
+echo "E carry $&e_carry"
+meas tran q_sum INTEG i(V_sum) FROM=$&t1 TO=$&t2
+let e_sum = -1.8*q_sum/28
+echo "E sum $&e_sum"
+meas tran q_load INTEG i(V_load) FROM=$&t1 TO=$&t2
+let e_load = -1.8*q_load/28
+echo "E load $&e_load"
+meas tran q_oreg INTEG i(V_oreg) FROM=$&t1 TO=$&t2
+let e_oreg = -1.8*q_oreg/28
+echo "E oreg $&e_oreg"
+meas tran q_misc INTEG i(V_misc) FROM=$&t1 TO=$&t2
+let e_misc = -1.8*q_misc/28
+echo "E misc $&e_misc"
+let ip = (-i(Vclk) + abs(i(Vclk)))/2
+meas tran qclk INTEG ip FROM=$&t1 TO=$&t2
+let eclk = 1.8*qclk/28
+echo "E clk_source $&eclk"
+let edata = 0
+let ip = (-i(Vda0) + abs(i(Vda0)))/2
+meas tran qd_da0 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_da0/28
+let ip = (-i(Vda1) + abs(i(Vda1)))/2
+meas tran qd_da1 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_da1/28
+let ip = (-i(Vda2) + abs(i(Vda2)))/2
+meas tran qd_da2 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_da2/28
+let ip = (-i(Vda3) + abs(i(Vda3)))/2
+meas tran qd_da3 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_da3/28
+let ip = (-i(Vdb0) + abs(i(Vdb0)))/2
+meas tran qd_db0 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_db0/28
+let ip = (-i(Vdb1) + abs(i(Vdb1)))/2
+meas tran qd_db1 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_db1/28
+let ip = (-i(Vdb2) + abs(i(Vdb2)))/2
+meas tran qd_db2 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_db2/28
+let ip = (-i(Vdb3) + abs(i(Vdb3)))/2
+meas tran qd_db3 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_db3/28
+let ip = (-i(Vdc0) + abs(i(Vdc0)))/2
+meas tran qd_dc0 INTEG ip FROM=$&t1 TO=$&t2
+let edata = edata + 1.8*qd_dc0/28
+echo "E data_source $&edata"
+compose expv values 0 15 16 15 16 16 15 31 0 16 8 8 16 8 16 15 16 16 15 16 5 31 10 12 10 18 12 20
+let nerr = 0
+let ndeg = 0
+let k = 0
+while k lt 28
+  let ts = (k+3)*8.056192e-10 - 0.05*8.056192e-10
+  meas tran o0 find v(qs0) at=$&ts
+  meas tran o1 find v(qs1) at=$&ts
+  meas tran o2 find v(qs2) at=$&ts
+  meas tran o3 find v(qs3) at=$&ts
+  meas tran o4 find v(qc4) at=$&ts
+  let got = (o0 gt 0.9) + 2*(o1 gt 0.9) + 4*(o2 gt 0.9) + 8*(o3 gt 0.9) + 16*(o4 gt 0.9)
+  let ex = expv[k]
+  if got ne ex
+    let nerr = nerr + 1
+    echo "FAIL $&k $&got $&ex"
+  end
+  let dg = 0
+  let dg = dg + (o0 gt 0.18)*(o0 lt 1.62) + (o1 gt 0.18)*(o1 lt 1.62) + (o2 gt 0.18)*(o2 lt 1.62)
+  let dg = dg + (o3 gt 0.18)*(o3 lt 1.62) + (o4 gt 0.18)*(o4 lt 1.62)
+  let ndeg = ndeg + dg
+  let k = k + 1
+end
+echo "ERRORS $&nerr"
+echo "DEGRADED $&ndeg"
+
+.endc
+.end

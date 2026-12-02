@@ -1,0 +1,25 @@
+VCD info: dumpfile tb_cla4.vcd opened for output.
+    10 ns  a=0000 b=0000 cin=0 | cout=0 sum=0000 (= 0)
+    20 ns  a=1111 b=0000 cin=0 | cout=0 sum=1111 (=15)
+    30 ns  a=1111 b=0000 cin=1 | cout=1 sum=0000 (=16)
+    40 ns  a=1111 b=0000 cin=0 | cout=0 sum=1111 (=15)
+    50 ns  a=0101 b=1010 cin=1 | cout=1 sum=0000 (=16)
+    60 ns  a=1111 b=1111 cin=1 | cout=1 sum=1111 (=31)
+    70 ns  a=1000 b=1000 cin=0 | cout=1 sum=0000 (=16)
+    80 ns  a=0111 b=0001 cin=0 | cout=0 sum=1000 (= 8)
+    90 ns  a=1001 b=0110 cin=1 | cout=1 sum=0000 (=16)
+   100 ns  a=0011 b=0101 cin=0 | cout=0 sum=1000 (= 8)
+   110 ns  a=1010 b=0101 cin=0 | cout=0 sum=1111 (=15)
+   120 ns  a=0110 b=0011 cin=1 | cout=0 sum=1010 (=10)
+directed vectors: 0 errors
+exhaustive: 512 vectors checked, 0 errors in total
+  5270 ns  registered output = 16  (vector 0: a=1111 b=0000 cin=1)
+  5280 ns  registered output = 15  (vector 1: a=1111 b=0000 cin=0)
+  5290 ns  registered output = 31  (vector 2: a=1111 b=1111 cin=1)
+  5300 ns  registered output =  8  (vector 3: a=0111 b=0001 cin=0)
+  5310 ns  registered output = 16  (vector 4: a=1001 b=0110 cin=1)
+  5320 ns  registered output =  0  (vector 5: a=0000 b=0000 cin=0)
+  5330 ns  registered output = 16  (vector 6: a=1010 b=0101 cin=1)
+  5340 ns  registered output =  8  (vector 7: a=0011 b=0101 cin=0)
+TOTAL ERRORS = 0
+tb_cla4.v:86: $finish called at 5350000 (1ps)

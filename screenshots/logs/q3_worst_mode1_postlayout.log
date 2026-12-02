@@ -1,0 +1,111 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds0_s1              =  1.680401e-10 targ=  2.765319e-09 trig=  2.597279e-09
+ds0_s2              =  5.098233e-10 targ=  3.107102e-09 trig=  2.597279e-09
+run  1: s0 simd 5.09823E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds1_s5              =  1.682315e-10 targ=  2.765487e-09 trig=  2.597255e-09
+ds1_s6              =  4.981445e-10 targ=  3.095400e-09 trig=  2.597255e-09
+run  2: s1 simd 4.98144E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds2_s1              =  1.680735e-10 targ=  2.765352e-09 trig=  2.597279e-09
+ds2_s2              =  5.098242e-10 targ=  3.107103e-09 trig=  2.597279e-09
+run  3: s2 simd 5.09824E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds3_s5              =  1.682638e-10 targ=  2.765519e-09 trig=  2.597255e-09
+ds3_s6              =  4.981455e-10 targ=  3.095401e-09 trig=  2.597255e-09
+run  4: s3 simd 4.98146E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds4_s1              =  3.169091e-10 targ=  2.929144e-09 trig=  2.612235e-09
+ds4_s3              =  4.926252e-10 targ=  3.104860e-09 trig=  2.612235e-09
+ds4_coutlo          =  4.770321e-10 targ=  3.089267e-09 trig=  2.612235e-09
+run  5: s4 simd 4.92625E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds5_s5              =  3.169865e-10 targ=  2.929126e-09 trig=  2.612139e-09
+ds5_s7              =  4.915673e-10 targ=  3.103707e-09 trig=  2.612139e-09
+ds5_cout            =  4.470648e-10 targ=  3.059204e-09 trig=  2.612139e-09
+run  6: s5 simd 4.91567E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, dual 4-bit mode (simd_mode = 1), simd adder (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds6_s0              =  8.482016e-11 targ=  2.729031e-09 trig=  2.644211e-09
+ds6_s1              =  2.555346e-10 targ=  2.899746e-09 trig=  2.644211e-09
+ds6_s2              =  1.316873e-10 targ=  2.775898e-09 trig=  2.644211e-09
+ds6_s3              =  2.940831e-10 targ=  2.938294e-09 trig=  2.644211e-09
+ds6_coutlo          =  1.745004e-10 targ=  2.818712e-09 trig=  2.644211e-09
+run  7: s6 simd 2.94083E-10 s
+s0 simd 5.09823E-10 s  low half: b1 flip: A=0101 B=0101 -> 0111, c0=0
+s1 simd 4.98144E-10 s  high half: b1 flip: A=0101 B=0101 -> 0111
+s2 simd 5.09824E-10 s  low half: b1 flip: A=1001 B=0001 -> 0011, c0=0
+s3 simd 4.98146E-10 s  high half: b1 flip: A=1001 B=0001 -> 0011
+s4 simd 4.92625E-10 s  low half: multi-bit: A,B=0010 -> 1111, c0=1
+s5 simd 4.91567E-10 s  high half: multi-bit: A,B=0010 -> 1111
+s6 simd 2.94083E-10 s  low half: c0 0 -> 1 with A=1111, B=0000
+worst-case delay, simd (dual 4-bit mode): 5.09824E-10 s
+
+ngspice-45.2 done

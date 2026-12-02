@@ -1,0 +1,35 @@
+** Part I Q11 (post-layout): static (leakage) power, clock held low and inputs constant (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include ../../lib/cla4.inc
+.include ../../lib/top4.inc
+Vdd vdd gnd 1.8
+.include top4_ext.inc
+.param T=0.7899n
+.param N=28
+Vclk clk gnd 0
+Vda0 da0 gnd 0
+Vda1 da1 gnd 0
+Vda2 da2 gnd 0
+Vda3 da3 gnd 0
+Vdb0 db0 gnd 0
+Vdb1 db1 gnd 0
+Vdb2 db2 gnd 0
+Vdb3 db3 gnd 0
+Vdc0 dc0 gnd 0
+Xtop da0 da1 da2 da3 db0 db1 db2 db3 dc0 clk qs0 qs1 qs2 qs3 qc4 TOP4_PL
+.tran 2p {(N+3)*T}
+.control
+set noinit
+run
+let t1 = 3*0.7899n
+let t2 = (28+3)*0.7899n
+meas tran q_vdd INTEG i(Vdd) FROM=$&t1 TO=$&t2
+let i_static = -q_vdd/(t2 - t1)
+let p_static = 1.8*i_static
+let f_clk = 1/0.7899n
+print i_static p_static
+set curplottitle="Akshay-2025112021-P1-Q11-post-layout-static-supply-current"
+plot -i(Vdd)*1e9 ylabel 'I_VDD (nA)'
+.endc
+.end

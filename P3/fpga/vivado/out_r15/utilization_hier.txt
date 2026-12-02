@@ -1,0 +1,43 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Nov 28 15:11:31 2026
+| Host         : akshay-Latitude-5420 running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_utilization -hierarchical -hierarchical_min_primitive_count 0 -file /home/akshay/vivado_r15_probe/P3/fpga/vivado/out/utilization_hier.txt
+| Design       : fpga_top
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------+----------------+------------+------------+---------+------+-----+--------+--------+------------+
+|   Instance   |     Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------+----------------+------------+------------+---------+------+-----+--------+--------+------------+
+| fpga_top     |          (top) |        447 |        447 |       0 |    0 | 375 |      0 |      0 |          0 |
+|   (fpga_top) |          (top) |         83 |         83 |       0 |    0 | 117 |      0 |      0 |          0 |
+|   u4         |        cla4__3 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u8         | simd_adder8__1 |          9 |          9 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   ula        |       la_probe |         73 |         73 |       0 |    0 |  74 |      0 |      0 |          0 |
+|     (ula)    |       la_probe |         63 |         63 |       0 |    0 |  74 |      0 |      0 |          0 |
+|     up4      |        cla4__4 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          0 |
+|     up8      | simd_adder8__2 |          8 |          8 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   urom       |        msg_rom |         92 |         92 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   urx        |        uart_rx |         43 |         43 |       0 |    0 |  40 |      0 |      0 |          0 |
+|   ust        |    hw_selftest |         99 |         99 |       0 |    0 | 115 |      0 |      0 |          0 |
+|     (ust)    |    hw_selftest |         86 |         86 |       0 |    0 | 115 |      0 |      0 |          0 |
+|     t4       |           cla4 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          0 |
+|     t8       |    simd_adder8 |          9 |          9 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   utx        |        uart_tx |         46 |         46 |       0 |    0 |  29 |      0 |      0 |          0 |
++--------------+----------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

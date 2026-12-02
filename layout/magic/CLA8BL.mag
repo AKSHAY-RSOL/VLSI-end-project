@@ -1,0 +1,112 @@
+magic
+tech scmos
+timestamp 1794548796
+<< checkpaint >>
+rect -83 -67 462 816
+<< metal2 >>
+rect -16 0 -11 749
+rect -7 0 -2 749
+<< metal5 >>
+rect 115 735 123 743
+rect 34 726 42 734
+rect 124 717 132 725
+rect 97 708 105 716
+rect 133 672 141 680
+rect 237 672 245 680
+rect 115 528 123 536
+rect 34 510 42 518
+rect 354 510 362 518
+rect 291 501 299 509
+rect 124 447 132 455
+rect 151 429 159 437
+rect 245 429 253 437
+rect 36 420 44 428
+rect 88 420 96 428
+rect 212 420 220 428
+rect 34 402 42 410
+rect 245 402 253 410
+rect 265 402 273 410
+rect 25 384 33 392
+rect 203 384 211 392
+rect 115 359 123 367
+rect 34 350 42 358
+rect 124 341 132 349
+rect 97 332 105 340
+rect 133 296 141 304
+rect 115 152 123 160
+rect 34 134 42 142
+rect 354 134 362 142
+rect 291 125 299 133
+rect 124 71 132 79
+rect 151 53 159 61
+rect 245 53 253 61
+rect 36 44 44 52
+rect 88 44 96 52
+rect 212 44 220 52
+rect 34 26 42 34
+rect 245 26 253 34
+rect 265 26 273 34
+rect 344 17 352 25
+rect 25 8 33 16
+rect 203 8 211 16
+<< m6contact >>
+rect 344 393 352 401
+rect 237 296 245 304
+<< metal6 >>
+rect 238 394 344 399
+rect 238 304 243 394
+use CLA4L  CLA0
+timestamp 1794548796
+transform 1 0 0 0 1 0
+box -16 0 395 373
+use CLA4L  CLA1
+timestamp 1794548796
+transform 1 0 0 0 1 376
+box -16 0 395 373
+<< labels >>
+rlabel metal6 239 298 243 302 0 coutlo
+rlabel metal5 345 18 351 24 0 cin
+rlabel metal5 266 27 272 33 0 a0
+rlabel metal5 246 54 252 60 0 an0
+rlabel metal5 246 27 252 33 0 b0
+rlabel metal5 204 9 210 15 0 bn0
+rlabel metal5 355 135 361 141 0 s0
+rlabel metal5 125 342 131 348 0 a1
+rlabel metal5 116 360 122 366 0 an1
+rlabel metal5 98 333 104 339 0 b1
+rlabel metal5 35 351 41 357 0 bn1
+rlabel metal5 134 297 140 303 0 s1
+rlabel metal5 152 54 158 60 0 a2
+rlabel metal5 213 45 219 51 0 an2
+rlabel metal5 116 153 122 159 0 b2
+rlabel metal5 125 72 131 78 0 bn2
+rlabel metal5 292 126 298 132 0 s2
+rlabel metal5 89 45 95 51 0 a3
+rlabel metal5 37 45 43 51 0 an3
+rlabel metal5 26 9 32 15 0 b3
+rlabel metal5 35 27 41 33 0 bn3
+rlabel metal5 35 135 41 141 0 s3
+rlabel metal5 238 673 244 679 0 cout
+rlabel metal5 266 403 272 409 0 a4
+rlabel metal5 246 430 252 436 0 an4
+rlabel metal5 246 403 252 409 0 b4
+rlabel metal5 204 385 210 391 0 bn4
+rlabel metal5 355 511 361 517 0 s4
+rlabel metal5 125 718 131 724 0 a5
+rlabel metal5 116 736 122 742 0 an5
+rlabel metal5 98 709 104 715 0 b5
+rlabel metal5 35 727 41 733 0 bn5
+rlabel metal5 134 673 140 679 0 s5
+rlabel metal5 152 430 158 436 0 a6
+rlabel metal5 213 421 219 427 0 an6
+rlabel metal5 116 529 122 535 0 b6
+rlabel metal5 125 448 131 454 0 bn6
+rlabel metal5 292 502 298 508 0 s6
+rlabel metal5 89 421 95 427 0 a7
+rlabel metal5 37 421 43 427 0 an7
+rlabel metal5 26 385 32 391 0 b7
+rlabel metal5 35 403 41 409 0 bn7
+rlabel metal5 35 511 41 517 0 s7
+rlabel metal2 -16 6 -11 12 0 gnd
+rlabel metal2 -7 6 -2 12 0 vdd
+<< end >>

@@ -1,0 +1,68 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part i q9 (post-layout): critical path delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 5020
+tphl_s0             =  8.484268e-11 targ=  1.254043e-09 trig=  1.169201e-09
+tphl_s1             =  2.561409e-10 targ=  1.425341e-09 trig=  1.169201e-09
+tphl_s2             =  1.317060e-10 targ=  1.300907e-09 trig=  1.169201e-09
+tphl_s3             =  2.946944e-10 targ=  1.463895e-09 trig=  1.169201e-09
+tplh_c4             =  1.414834e-10 targ=  1.310684e-09 trig=  1.169201e-09
+tplh_s0             =  9.738908e-11 targ=  3.266770e-09 trig=  3.169381e-09
+tplh_s1             =  2.516324e-10 targ=  3.421013e-09 trig=  3.169381e-09
+tplh_s2             =  1.384441e-10 targ=  3.307825e-09 trig=  3.169381e-09
+tplh_s3             =  2.843276e-10 targ=  3.453708e-09 trig=  3.169381e-09
+tphl_c4             =  1.356504e-10 targ=  3.305031e-09 trig=  3.169381e-09
+tpd_c0rise = 2.946944e-10
+tpd_c0fall = 2.843276e-10
+tpd_max = 2.946944e-10
+Reset re-loads circuit ** part i q9 (post-layout): critical path delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Circuit: ** part i q9 (post-layout): critical path delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 5020
+w_s1_rise           =  3.135832e-10 targ=  1.450077e-09 trig=  1.136494e-09
+w_s3_rise           =  4.901738e-10 targ=  1.626668e-09 trig=  1.136494e-09
+w_c4_rise           =  4.426375e-10 targ=  1.579132e-09 trig=  1.136494e-09
+w_s1_fall           =  2.383961e-10 targ=  3.372225e-09 trig=  3.133828e-09
+w_s3_fall           =  3.609604e-10 targ=  3.494789e-09 trig=  3.133828e-09
+w_c4_fall           =  3.183341e-10 targ=  3.452163e-09 trig=  3.133828e-09
+tpd_multi = 4.901738e-10
+Reset re-loads circuit ** part i q9 (post-layout): critical path delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Circuit: ** part i q9 (post-layout): critical path delay of the 4-bit cla (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 5020
+z_s1_fall           =  1.679809e-10 targ=  1.290239e-09 trig=  1.122258e-09
+z_s2_rise           =  5.105292e-10 targ=  1.632787e-09 trig=  1.122258e-09
+z_s1_rise           =  1.913776e-10 targ=  3.318692e-09 trig=  3.127315e-09
+z_s2_fall           =  4.019067e-10 targ=  3.529221e-09 trig=  3.127315e-09
+tpd_b1flip = 5.105292e-10
+problem vector 2.94694E-10 s, multi-bit 4.90174E-10 s, b1 flip 5.10529E-10 s
+tpd_max_overall = 5.105290e-10
+
+ngspice-45.2 done

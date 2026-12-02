@@ -1,0 +1,6 @@
+# xschem settings for this project: open any sheet with   xschem --rcfile xschemrc TOP4.sch   (from this folder)
+set XSCHEM_LIBRARY_PATH {}
+append XSCHEM_LIBRARY_PATH :[file dirname [file normalize [info script]]]
+append XSCHEM_LIBRARY_PATH :${XSCHEM_SHAREDIR}/xschem_library/devices
+set dark_colorscheme 0
+set netlist_dir [file dirname [file normalize [info script]]]/netlist

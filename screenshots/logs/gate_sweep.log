@@ -1,0 +1,15 @@
+option                          problem vector Cin0->S7   R path   F path  max(R-40,F+62)   energy
+direct wire (baseline)             602.5 /  548.6 ps    984.3    915.2        977.2 ps  3.499 pJ
+NAND2 S=1 + INV S=1                693.1 /  668.2 ps   1074.8   1037.7       1099.7 ps  3.577 pJ
+NAND2 S=2 + INV S=2                624.0 /  608.2 ps   1008.2    976.0       1038.0 ps  3.666 pJ
+NAND2 S=2 + INV S=3                605.9 /  595.3 ps    986.8    961.4       1023.4 ps  3.703 pJ
+NAND2 S=2 + INV S=4                604.3 /  595.6 ps    988.0    965.7       1027.7 ps  3.747 pJ
+NAND2 S=2 + INV S=5                601.4 /  595.5 ps    985.1    965.6       1027.6 ps  3.789 pJ
+NAND2 S=2 + INV S=3 + pd 1WN       610.6 /  578.3 ps    991.3    944.7       1006.7 ps  3.712 pJ
+NAND2 S=2 + INV S=3 + pd 2WN       605.2 /  559.1 ps    979.7    913.5        975.5 ps  3.729 pJ
+NAND2 S=2 + INV S=3 + pd 3WN       620.5 /  566.6 ps   1001.3    932.8        994.8 ps  3.742 pJ
+NAND2 S=2 + INV S=4 + pd 2WN       608.6 /  574.7 ps    992.8    942.9       1004.9 ps  3.773 pJ
+INV S=2 + NOR2 S=2                 639.5 /  620.0 ps   1023.9    987.5       1049.5 ps  3.687 pJ
+INV S=2 + NOR2 S=4                 619.5 /  606.2 ps   1003.5    974.6       1036.6 ps  3.829 pJ
+TG + pull-down, W x1               702.9 /  608.2 ps   1081.9    974.4       1041.9 ps  3.598 pJ
+TG + pull-down, W x2               685.4 /  603.3 ps   1066.6    971.2       1033.2 ps  3.611 pJ

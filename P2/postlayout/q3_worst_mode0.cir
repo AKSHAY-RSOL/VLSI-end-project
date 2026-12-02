@@ -1,0 +1,595 @@
+** Part II Q3 (postlayout): worst-case propagation delay, 8-bit mode (SIMD_MODE = 0), SIMD adder and baseline (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include ../../lib/cla4.inc
+.include ../../lib/simd.inc
+.include simd8l_ext.inc
+.include cla8bl_ext.inc
+.include cgate_ext.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+.param l0_a0=1.8 l1_a0=1.8
+.param l0_an0=0 l1_an0=0
+.param l0_a1=1.8 l1_a1=1.8
+.param l0_an1=0 l1_an1=0
+.param l0_a2=1.8 l1_a2=1.8
+.param l0_an2=0 l1_an2=0
+.param l0_a3=1.8 l1_a3=1.8
+.param l0_an3=0 l1_an3=0
+.param l0_a4=1.8 l1_a4=1.8
+.param l0_an4=0 l1_an4=0
+.param l0_a5=1.8 l1_a5=1.8
+.param l0_an5=0 l1_an5=0
+.param l0_a6=1.8 l1_a6=1.8
+.param l0_an6=0 l1_an6=0
+.param l0_a7=1.8 l1_a7=1.8
+.param l0_an7=0 l1_an7=0
+.param l0_b0=0 l1_b0=0
+.param l0_bn0=1.8 l1_bn0=1.8
+.param l0_b1=0 l1_b1=0
+.param l0_bn1=1.8 l1_bn1=1.8
+.param l0_b2=0 l1_b2=0
+.param l0_bn2=1.8 l1_bn2=1.8
+.param l0_b3=0 l1_b3=0
+.param l0_bn3=1.8 l1_bn3=1.8
+.param l0_b4=0 l1_b4=0
+.param l0_bn4=1.8 l1_bn4=1.8
+.param l0_b5=0 l1_b5=0
+.param l0_bn5=1.8 l1_bn5=1.8
+.param l0_b6=0 l1_b6=0
+.param l0_bn6=1.8 l1_bn6=1.8
+.param l0_b7=0 l1_b7=0
+.param l0_bn7=1.8 l1_bn7=1.8
+.param l0_cin=0 l1_cin=1.8
+Va0 ia0 gnd pwl(0 {l0_a0} 2.475000e-09 {l0_a0} 2.525000e-09 {l1_a0})
+Xa0 ia0 a0 BUF
+Van0 ian0 gnd pwl(0 {l0_an0} 2.475000e-09 {l0_an0} 2.525000e-09 {l1_an0})
+Xan0 ian0 an0 BUF
+Va1 ia1 gnd pwl(0 {l0_a1} 2.475000e-09 {l0_a1} 2.525000e-09 {l1_a1})
+Xa1 ia1 a1 BUF
+Van1 ian1 gnd pwl(0 {l0_an1} 2.475000e-09 {l0_an1} 2.525000e-09 {l1_an1})
+Xan1 ian1 an1 BUF
+Va2 ia2 gnd pwl(0 {l0_a2} 2.475000e-09 {l0_a2} 2.525000e-09 {l1_a2})
+Xa2 ia2 a2 BUF
+Van2 ian2 gnd pwl(0 {l0_an2} 2.475000e-09 {l0_an2} 2.525000e-09 {l1_an2})
+Xan2 ian2 an2 BUF
+Va3 ia3 gnd pwl(0 {l0_a3} 2.475000e-09 {l0_a3} 2.525000e-09 {l1_a3})
+Xa3 ia3 a3 BUF
+Van3 ian3 gnd pwl(0 {l0_an3} 2.475000e-09 {l0_an3} 2.525000e-09 {l1_an3})
+Xan3 ian3 an3 BUF
+Va4 ia4 gnd pwl(0 {l0_a4} 2.475000e-09 {l0_a4} 2.525000e-09 {l1_a4})
+Xa4 ia4 a4 BUF
+Van4 ian4 gnd pwl(0 {l0_an4} 2.475000e-09 {l0_an4} 2.525000e-09 {l1_an4})
+Xan4 ian4 an4 BUF
+Va5 ia5 gnd pwl(0 {l0_a5} 2.475000e-09 {l0_a5} 2.525000e-09 {l1_a5})
+Xa5 ia5 a5 BUF
+Van5 ian5 gnd pwl(0 {l0_an5} 2.475000e-09 {l0_an5} 2.525000e-09 {l1_an5})
+Xan5 ian5 an5 BUF
+Va6 ia6 gnd pwl(0 {l0_a6} 2.475000e-09 {l0_a6} 2.525000e-09 {l1_a6})
+Xa6 ia6 a6 BUF
+Van6 ian6 gnd pwl(0 {l0_an6} 2.475000e-09 {l0_an6} 2.525000e-09 {l1_an6})
+Xan6 ian6 an6 BUF
+Va7 ia7 gnd pwl(0 {l0_a7} 2.475000e-09 {l0_a7} 2.525000e-09 {l1_a7})
+Xa7 ia7 a7 BUF
+Van7 ian7 gnd pwl(0 {l0_an7} 2.475000e-09 {l0_an7} 2.525000e-09 {l1_an7})
+Xan7 ian7 an7 BUF
+Vb0 ib0 gnd pwl(0 {l0_b0} 2.475000e-09 {l0_b0} 2.525000e-09 {l1_b0})
+Xb0 ib0 b0 BUF
+Vbn0 ibn0 gnd pwl(0 {l0_bn0} 2.475000e-09 {l0_bn0} 2.525000e-09 {l1_bn0})
+Xbn0 ibn0 bn0 BUF
+Vb1 ib1 gnd pwl(0 {l0_b1} 2.475000e-09 {l0_b1} 2.525000e-09 {l1_b1})
+Xb1 ib1 b1 BUF
+Vbn1 ibn1 gnd pwl(0 {l0_bn1} 2.475000e-09 {l0_bn1} 2.525000e-09 {l1_bn1})
+Xbn1 ibn1 bn1 BUF
+Vb2 ib2 gnd pwl(0 {l0_b2} 2.475000e-09 {l0_b2} 2.525000e-09 {l1_b2})
+Xb2 ib2 b2 BUF
+Vbn2 ibn2 gnd pwl(0 {l0_bn2} 2.475000e-09 {l0_bn2} 2.525000e-09 {l1_bn2})
+Xbn2 ibn2 bn2 BUF
+Vb3 ib3 gnd pwl(0 {l0_b3} 2.475000e-09 {l0_b3} 2.525000e-09 {l1_b3})
+Xb3 ib3 b3 BUF
+Vbn3 ibn3 gnd pwl(0 {l0_bn3} 2.475000e-09 {l0_bn3} 2.525000e-09 {l1_bn3})
+Xbn3 ibn3 bn3 BUF
+Vb4 ib4 gnd pwl(0 {l0_b4} 2.475000e-09 {l0_b4} 2.525000e-09 {l1_b4})
+Xb4 ib4 b4 BUF
+Vbn4 ibn4 gnd pwl(0 {l0_bn4} 2.475000e-09 {l0_bn4} 2.525000e-09 {l1_bn4})
+Xbn4 ibn4 bn4 BUF
+Vb5 ib5 gnd pwl(0 {l0_b5} 2.475000e-09 {l0_b5} 2.525000e-09 {l1_b5})
+Xb5 ib5 b5 BUF
+Vbn5 ibn5 gnd pwl(0 {l0_bn5} 2.475000e-09 {l0_bn5} 2.525000e-09 {l1_bn5})
+Xbn5 ibn5 bn5 BUF
+Vb6 ib6 gnd pwl(0 {l0_b6} 2.475000e-09 {l0_b6} 2.525000e-09 {l1_b6})
+Xb6 ib6 b6 BUF
+Vbn6 ibn6 gnd pwl(0 {l0_bn6} 2.475000e-09 {l0_bn6} 2.525000e-09 {l1_bn6})
+Xbn6 ibn6 bn6 BUF
+Vb7 ib7 gnd pwl(0 {l0_b7} 2.475000e-09 {l0_b7} 2.525000e-09 {l1_b7})
+Xb7 ib7 b7 BUF
+Vbn7 ibn7 gnd pwl(0 {l0_bn7} 2.475000e-09 {l0_bn7} 2.525000e-09 {l1_bn7})
+Xbn7 ibn7 bn7 BUF
+Vcin icin gnd pwl(0 {l0_cin} 2.475000e-09 {l0_cin} 2.525000e-09 {l1_cin})
+Xcin icin cin BUF
+.param kind=0
+.if (kind == 0)
+X1dut a0 a1 a2 a3 a4 a5 a6 a7 an0 an1 an2 an3 an4 an5 an6 an7 b0 b1 b2 b3 b4 b5 b6 b7 bn0 bn1 bn2 bn3 bn4 bn5 bn6 bn7 cin simd s0 s1 s2 s3 s4 s5 s6 s7 coutlo cout SIMD8L_PL
+Vsimd simd gnd 0
+.else
+X1dut a0 a1 a2 a3 a4 a5 a6 a7 an0 an1 an2 an3 an4 an5 an6 an7 b0 b1 b2 b3 b4 b5 b6 b7 bn0 bn1 bn2 bn3 bn4 bn5 bn6 bn7 cin s0 s1 s2 s3 s4 s5 s6 s7 coutlo cout CLA8BL_PL
+.endif
+.tran 5p 3.7500e-09
+.control
+set noinit
+run
+set plot_s0_ = $curplot
+meas tran ds0_s0 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s0) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s1 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s1) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s2 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s2) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s3 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s4 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s5 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s6 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_s7 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds0_cout trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(cout) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds0_coutlo trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let ws0_ = max(ds0_s0, max(ds0_s1, max(ds0_s2, max(ds0_s3, max(ds0_s4, max(ds0_s5, max(ds0_s6, max(ds0_s7, max(ds0_cout,ds0_coutlo)))))))))
+set ws0_ = "$&ws0_"
+echo "run  1: s0 simd $ws0_ s"
+alterparam kind=1
+reset
+run
+set plot_b0_ = $curplot
+meas tran db0_s0 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s0) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s1 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s1) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s2 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s2) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s3 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s4 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s5 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s6 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_s7 trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran db0_cout trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(cout) val=0.9 rise=LAST td=1.0500e-09
+meas tran db0_coutlo trig v(cin) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let wb0_ = max(db0_s0, max(db0_s1, max(db0_s2, max(db0_s3, max(db0_s4, max(db0_s5, max(db0_s6, max(db0_s7, max(db0_cout,db0_coutlo)))))))))
+set wb0_ = "$&wb0_"
+echo "run  2: b0 base $wb0_ s"
+alterparam l0_cin=1.8
+alterparam l1_cin=0
+alterparam kind=0
+reset
+run
+set plot_s1_ = $curplot
+meas tran ds1_s0 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s1 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s2 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s3 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s4 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s5 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s6 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_s7 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds1_cout trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(cout) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds1_coutlo trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let ws1_ = max(ds1_s0, max(ds1_s1, max(ds1_s2, max(ds1_s3, max(ds1_s4, max(ds1_s5, max(ds1_s6, max(ds1_s7, max(ds1_cout,ds1_coutlo)))))))))
+set ws1_ = "$&ws1_"
+echo "run  3: s1 simd $ws1_ s"
+alterparam kind=1
+reset
+run
+set plot_b1_ = $curplot
+meas tran db1_s0 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s1 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s2 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s3 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s4 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s5 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s6 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_s7 trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran db1_cout trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(cout) val=0.9 fall=LAST td=1.0500e-09
+meas tran db1_coutlo trig v(cin) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let wb1_ = max(db1_s0, max(db1_s1, max(db1_s2, max(db1_s3, max(db1_s4, max(db1_s5, max(db1_s6, max(db1_s7, max(db1_cout,db1_coutlo)))))))))
+set wb1_ = "$&wb1_"
+echo "run  4: b1 base $wb1_ s"
+alterparam l0_a0=0
+alterparam l1_a0=0
+alterparam l0_an0=1.8
+alterparam l1_an0=1.8
+alterparam l0_a3=0
+alterparam l1_a3=0
+alterparam l0_an3=1.8
+alterparam l1_an3=1.8
+alterparam l0_a5=0
+alterparam l1_a5=0
+alterparam l0_an5=1.8
+alterparam l1_an5=1.8
+alterparam l0_a6=0
+alterparam l1_a6=0
+alterparam l0_an6=1.8
+alterparam l1_an6=1.8
+alterparam l0_a7=0
+alterparam l1_a7=0
+alterparam l0_an7=1.8
+alterparam l1_an7=1.8
+alterparam l0_b0=1.8
+alterparam l1_b0=1.8
+alterparam l0_bn0=0
+alterparam l1_bn0=0
+alterparam l0_b1=1.8
+alterparam l1_b1=1.8
+alterparam l0_bn1=0
+alterparam l1_bn1=0
+alterparam l0_b2=1.8
+alterparam l1_b2=1.8
+alterparam l0_bn2=0
+alterparam l1_bn2=0
+alterparam l1_b3=1.8
+alterparam l1_bn3=0
+alterparam l0_b5=1.8
+alterparam l1_b5=1.8
+alterparam l0_bn5=0
+alterparam l1_bn5=0
+alterparam l0_b6=1.8
+alterparam l1_b6=1.8
+alterparam l0_bn6=0
+alterparam l1_bn6=0
+alterparam l0_cin=0
+alterparam kind=0
+reset
+run
+set plot_s2_ = $curplot
+meas tran ds2_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds2_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds2_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds2_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds2_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds2_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let ws2_ = max(ds2_s3, max(ds2_s4, max(ds2_s5, max(ds2_s6, max(ds2_s7,ds2_coutlo)))))
+set ws2_ = "$&ws2_"
+echo "run  5: s2 simd $ws2_ s"
+alterparam kind=1
+reset
+run
+set plot_b2_ = $curplot
+meas tran db2_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran db2_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran db2_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran db2_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran db2_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran db2_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let wb2_ = max(db2_s3, max(db2_s4, max(db2_s5, max(db2_s6, max(db2_s7,db2_coutlo)))))
+set wb2_ = "$&wb2_"
+echo "run  6: b2 base $wb2_ s"
+alterparam l0_a5=1.8
+alterparam l1_a5=1.8
+alterparam l0_an5=0
+alterparam l1_an5=0
+alterparam l0_b5=0
+alterparam l1_b5=0
+alterparam l0_bn5=1.8
+alterparam l1_bn5=1.8
+alterparam kind=0
+reset
+run
+set plot_s3_ = $curplot
+meas tran ds3_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds3_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds3_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds3_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds3_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds3_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let ws3_ = max(ds3_s3, max(ds3_s4, max(ds3_s5, max(ds3_s6, max(ds3_s7,ds3_coutlo)))))
+set ws3_ = "$&ws3_"
+echo "run  7: s3 simd $ws3_ s"
+alterparam kind=1
+reset
+run
+set plot_b3_ = $curplot
+meas tran db3_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran db3_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran db3_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran db3_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran db3_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran db3_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let wb3_ = max(db3_s3, max(db3_s4, max(db3_s5, max(db3_s6, max(db3_s7,db3_coutlo)))))
+set wb3_ = "$&wb3_"
+echo "run  8: b3 base $wb3_ s"
+alterparam l0_a0=1.8
+alterparam l1_a0=1.8
+alterparam l0_an0=0
+alterparam l1_an0=0
+alterparam l0_a5=0
+alterparam l1_a5=0
+alterparam l0_an5=1.8
+alterparam l1_an5=1.8
+alterparam l0_b0=0
+alterparam l1_b0=0
+alterparam l0_bn0=1.8
+alterparam l1_bn0=1.8
+alterparam l0_b5=1.8
+alterparam l1_b5=1.8
+alterparam l0_bn5=0
+alterparam l1_bn5=0
+alterparam kind=0
+reset
+run
+set plot_s4_ = $curplot
+meas tran ds4_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds4_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds4_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds4_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds4_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds4_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let ws4_ = max(ds4_s3, max(ds4_s4, max(ds4_s5, max(ds4_s6, max(ds4_s7,ds4_coutlo)))))
+set ws4_ = "$&ws4_"
+echo "run  9: s4 simd $ws4_ s"
+alterparam kind=1
+reset
+run
+set plot_b4_ = $curplot
+meas tran db4_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran db4_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran db4_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran db4_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran db4_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran db4_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let wb4_ = max(db4_s3, max(db4_s4, max(db4_s5, max(db4_s6, max(db4_s7,db4_coutlo)))))
+set wb4_ = "$&wb4_"
+echo "run 10: b4 base $wb4_ s"
+alterparam l0_a5=1.8
+alterparam l1_a5=1.8
+alterparam l0_an5=0
+alterparam l1_an5=0
+alterparam l0_b5=0
+alterparam l1_b5=0
+alterparam l0_bn5=1.8
+alterparam l1_bn5=1.8
+alterparam kind=0
+reset
+run
+set plot_s5_ = $curplot
+meas tran ds5_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds5_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds5_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds5_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds5_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds5_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let ws5_ = max(ds5_s3, max(ds5_s4, max(ds5_s5, max(ds5_s6, max(ds5_s7,ds5_coutlo)))))
+set ws5_ = "$&ws5_"
+echo "run 11: s5 simd $ws5_ s"
+alterparam kind=1
+reset
+run
+set plot_b5_ = $curplot
+meas tran db5_s3 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s3) val=0.9 fall=LAST td=1.0500e-09
+meas tran db5_s4 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s4) val=0.9 fall=LAST td=1.0500e-09
+meas tran db5_s5 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s5) val=0.9 fall=LAST td=1.0500e-09
+meas tran db5_s6 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s6) val=0.9 fall=LAST td=1.0500e-09
+meas tran db5_s7 trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(s7) val=0.9 rise=LAST td=1.0500e-09
+meas tran db5_coutlo trig v(b3) val=0.9 rise=1 td=1.0500e-09 targ v(coutlo) val=0.9 rise=LAST td=1.0500e-09
+let wb5_ = max(db5_s3, max(db5_s4, max(db5_s5, max(db5_s6, max(db5_s7,db5_coutlo)))))
+set wb5_ = "$&wb5_"
+echo "run 12: b5 base $wb5_ s"
+alterparam l0_a0=0
+alterparam l1_a0=0
+alterparam l0_an0=1.8
+alterparam l1_an0=1.8
+alterparam l0_a2=0
+alterparam l1_a2=0
+alterparam l0_an2=1.8
+alterparam l1_an2=1.8
+alterparam l0_a4=0
+alterparam l1_a4=0
+alterparam l0_an4=1.8
+alterparam l1_an4=1.8
+alterparam l0_a7=1.8
+alterparam l1_a7=1.8
+alterparam l0_an7=0
+alterparam l1_an7=0
+alterparam l0_b0=1.8
+alterparam l0_bn0=0
+alterparam l0_b1=0
+alterparam l1_b1=0
+alterparam l0_bn1=1.8
+alterparam l1_bn1=1.8
+alterparam l0_b3=1.8
+alterparam l0_bn3=0
+alterparam l0_b4=1.8
+alterparam l1_b4=1.8
+alterparam l0_bn4=0
+alterparam l1_bn4=0
+alterparam l0_b7=1.8
+alterparam l1_b7=1.8
+alterparam l0_bn7=0
+alterparam l1_bn7=0
+alterparam l0_cin=1.8
+alterparam l1_cin=1.8
+alterparam kind=0
+reset
+run
+set plot_s6_ = $curplot
+meas tran ds6_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds6_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds6_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let ws6_ = max(ds6_s0, max(ds6_s1, max(ds6_s2, max(ds6_s3, max(ds6_s4, max(ds6_s5, max(ds6_s6, max(ds6_s7,ds6_coutlo))))))))
+set ws6_ = "$&ws6_"
+echo "run 13: s6 simd $ws6_ s"
+alterparam kind=1
+reset
+run
+set plot_b6_ = $curplot
+meas tran db6_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran db6_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran db6_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let wb6_ = max(db6_s0, max(db6_s1, max(db6_s2, max(db6_s3, max(db6_s4, max(db6_s5, max(db6_s6, max(db6_s7,db6_coutlo))))))))
+set wb6_ = "$&wb6_"
+echo "run 14: b6 base $wb6_ s"
+alterparam l0_a6=1.8
+alterparam l1_a6=1.8
+alterparam l0_an6=0
+alterparam l1_an6=0
+alterparam l0_b6=0
+alterparam l1_b6=0
+alterparam l0_bn6=1.8
+alterparam l1_bn6=1.8
+alterparam kind=0
+reset
+run
+set plot_s7_ = $curplot
+meas tran ds7_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds7_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds7_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let ws7_ = max(ds7_s0, max(ds7_s1, max(ds7_s2, max(ds7_s3, max(ds7_s4, max(ds7_s5, max(ds7_s6, max(ds7_s7,ds7_coutlo))))))))
+set ws7_ = "$&ws7_"
+echo "run 15: s7 simd $ws7_ s"
+alterparam kind=1
+reset
+run
+set plot_b7_ = $curplot
+meas tran db7_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran db7_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran db7_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let wb7_ = max(db7_s0, max(db7_s1, max(db7_s2, max(db7_s3, max(db7_s4, max(db7_s5, max(db7_s6, max(db7_s7,db7_coutlo))))))))
+set wb7_ = "$&wb7_"
+echo "run 16: b7 base $wb7_ s"
+alterparam l0_a2=1.8
+alterparam l1_a2=1.8
+alterparam l0_an2=0
+alterparam l1_an2=0
+alterparam l0_a6=0
+alterparam l1_a6=0
+alterparam l0_an6=1.8
+alterparam l1_an6=1.8
+alterparam l0_b2=0
+alterparam l1_b2=0
+alterparam l0_bn2=1.8
+alterparam l1_bn2=1.8
+alterparam l0_b6=1.8
+alterparam l1_b6=1.8
+alterparam l0_bn6=0
+alterparam l1_bn6=0
+alterparam kind=0
+reset
+run
+set plot_s8_ = $curplot
+meas tran ds8_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds8_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds8_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let ws8_ = max(ds8_s0, max(ds8_s1, max(ds8_s2, max(ds8_s3, max(ds8_s4, max(ds8_s5, max(ds8_s6, max(ds8_s7,ds8_coutlo))))))))
+set ws8_ = "$&ws8_"
+echo "run 17: s8 simd $ws8_ s"
+alterparam kind=1
+reset
+run
+set plot_b8_ = $curplot
+meas tran db8_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran db8_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran db8_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let wb8_ = max(db8_s0, max(db8_s1, max(db8_s2, max(db8_s3, max(db8_s4, max(db8_s5, max(db8_s6, max(db8_s7,db8_coutlo))))))))
+set wb8_ = "$&wb8_"
+echo "run 18: b8 base $wb8_ s"
+alterparam l0_a6=1.8
+alterparam l1_a6=1.8
+alterparam l0_an6=0
+alterparam l1_an6=0
+alterparam l0_b6=0
+alterparam l1_b6=0
+alterparam l0_bn6=1.8
+alterparam l1_bn6=1.8
+alterparam kind=0
+reset
+run
+set plot_s9_ = $curplot
+meas tran ds9_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran ds9_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran ds9_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let ws9_ = max(ds9_s0, max(ds9_s1, max(ds9_s2, max(ds9_s3, max(ds9_s4, max(ds9_s5, max(ds9_s6, max(ds9_s7,ds9_coutlo))))))))
+set ws9_ = "$&ws9_"
+echo "run 19: s9 simd $ws9_ s"
+alterparam kind=1
+reset
+run
+set plot_b9_ = $curplot
+meas tran db9_s0 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s0) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s1 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s1) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s2 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s2) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s3 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s3) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s4 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s4) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s5 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s5) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s6 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s6) val=0.9 rise=LAST td=1.0500e-09
+meas tran db9_s7 trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(s7) val=0.9 fall=LAST td=1.0500e-09
+meas tran db9_coutlo trig v(b0) val=0.9 fall=1 td=1.0500e-09 targ v(coutlo) val=0.9 fall=LAST td=1.0500e-09
+let wb9_ = max(db9_s0, max(db9_s1, max(db9_s2, max(db9_s3, max(db9_s4, max(db9_s5, max(db9_s6, max(db9_s7,db9_coutlo))))))))
+set wb9_ = "$&wb9_"
+echo "run 20: b9 base $wb9_ s"
+let worst_simd = max($ws0_, max($ws1_, max($ws2_, max($ws3_, max($ws4_, max($ws5_, max($ws6_, max($ws7_, max($ws8_,$ws9_)))))))))
+let worst_base = max($wb0_, max($wb1_, max($wb2_, max($wb3_, max($wb4_, max($wb5_, max($wb6_, max($wb7_, max($wb8_,$wb9_)))))))))
+echo "s0 simd $ws0_ s  problem's vector: A = FF, B = 00, Cin0 0 -> 1"
+echo "b0 base $wb0_ s  problem's vector: A = FF, B = 00, Cin0 0 -> 1"
+echo "s1 simd $ws1_ s  problem's vector: A = FF, B = 00, Cin0 1 -> 0"
+echo "b1 base $wb1_ s  problem's vector: A = FF, B = 00, Cin0 1 -> 0"
+echo "s2 simd $ws2_ s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110"
+echo "b2 base $wb2_ s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110"
+echo "s3 simd $ws3_ s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100"
+echo "b3 base $wb3_ s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100"
+echo "s4 simd $ws4_ s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110"
+echo "b4 base $wb4_ s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110"
+echo "s5 simd $ws5_ s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100"
+echo "b5 base $wb5_ s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100"
+echo "s6 simd $ws6_ s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101"
+echo "b6 base $wb6_ s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101"
+echo "s7 simd $ws7_ s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001"
+echo "b7 base $wb7_ s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001"
+echo "s8 simd $ws8_ s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101"
+echo "b8 base $wb8_ s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101"
+echo "s9 simd $ws9_ s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001"
+echo "b9 base $wb9_ s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001"
+echo "worst-case delay, simd (8-bit mode): $&worst_simd s"
+echo "worst-case delay, base (8-bit mode): $&worst_base s"
+let pen = worst_simd - worst_base
+let penp = 100*pen/worst_base
+echo "delay penalty: $&pen s = $&penp %"
+setplot $plot_s0_
+set curplottitle="Akshay-2025112021-P2-Q3-postlayout-mode0-candidates"
+plot v(cin)+6 v(s7)+4 v(cout)+2 v(coutlo)
+.endc
+.end

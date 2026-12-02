@@ -1,0 +1,79 @@
+** Part I Q3: 4-bit CLA adder (schematic level), exhaustive functional check of all 512 input combinations
+.include ../TSMC_180nm.txt
+.include ../lib/cells.inc
+.include ../lib/cla4.inc
+.param T=2n
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Va0 ia0 gnd pulse(0 1.8 {1*T}   50p 50p {1*T-50p}   {2*T})
+Va1 ia1 gnd pulse(0 1.8 {2*T}   50p 50p {2*T-50p}   {4*T})
+Va2 ia2 gnd pulse(0 1.8 {4*T}   50p 50p {4*T-50p}   {8*T})
+Va3 ia3 gnd pulse(0 1.8 {8*T}   50p 50p {8*T-50p}   {16*T})
+Vb0 ib0 gnd pulse(0 1.8 {16*T}  50p 50p {16*T-50p}  {32*T})
+Vb1 ib1 gnd pulse(0 1.8 {32*T}  50p 50p {32*T-50p}  {64*T})
+Vb2 ib2 gnd pulse(0 1.8 {64*T}  50p 50p {64*T-50p}  {128*T})
+Vb3 ib3 gnd pulse(0 1.8 {128*T} 50p 50p {128*T-50p} {256*T})
+Vc0 ic0 gnd pulse(0 1.8 {256*T} 50p 50p {256*T-50p} {512*T})
+Xba0 ia0 a0 BUF
+Xba1 ia1 a1 BUF
+Xba2 ia2 a2 BUF
+Xba3 ia3 a3 BUF
+Xbb0 ib0 b0 BUF
+Xbb1 ib1 b1 BUF
+Xbb2 ib2 b2 BUF
+Xbb3 ib3 b3 BUF
+Xbc0 ic0 c0 BUF
+Va0n ia0n gnd pulse(1.8 0 {1*T} 50p 50p {1*T-50p} {2*T})
+Xba0n ia0n an0 BUF
+Va1n ia1n gnd pulse(1.8 0 {2*T} 50p 50p {2*T-50p} {4*T})
+Xba1n ia1n an1 BUF
+Va2n ia2n gnd pulse(1.8 0 {4*T} 50p 50p {4*T-50p} {8*T})
+Xba2n ia2n an2 BUF
+Va3n ia3n gnd pulse(1.8 0 {8*T} 50p 50p {8*T-50p} {16*T})
+Xba3n ia3n an3 BUF
+Vb0n ib0n gnd pulse(1.8 0 {16*T} 50p 50p {16*T-50p} {32*T})
+Xbb0n ib0n bn0 BUF
+Vb1n ib1n gnd pulse(1.8 0 {32*T} 50p 50p {32*T-50p} {64*T})
+Xbb1n ib1n bn1 BUF
+Vb2n ib2n gnd pulse(1.8 0 {64*T} 50p 50p {64*T-50p} {128*T})
+Xbb2n ib2n bn2 BUF
+Vb3n ib3n gnd pulse(1.8 0 {128*T} 50p 50p {128*T-50p} {256*T})
+Xbb3n ib3n bn3 BUF
+Xadd a0 a1 a2 a3 an0 an1 an2 an3 b0 b1 b2 b3 bn0 bn1 bn2 bn3 c0 s0 s1 s2 s3 c4 CLA4
+XL0 s0 l0 INV
+XL1 s1 l1 INV
+XL2 s2 l2 INV
+XL3 s3 l3 INV
+XL4 c4 l4 INV
+.tran 10p 1024n
+.control
+set noinit
+run
+linearize v(a0) v(a1) v(a2) v(a3) v(b0) v(b1) v(b2) v(b3) v(c0) v(s0) v(s1) v(s2) v(s3) v(c4)
+let dt = 10p
+let k = 0
+let nerr = 0
+while k < 512
+  let idx = floor((k+0.95)*2n/dt)
+  let A = (v(a0)[idx] gt 0.9) + 2*(v(a1)[idx] gt 0.9) + 4*(v(a2)[idx] gt 0.9) + 8*(v(a3)[idx] gt 0.9)
+  let B = (v(b0)[idx] gt 0.9) + 2*(v(b1)[idx] gt 0.9) + 4*(v(b2)[idx] gt 0.9) + 8*(v(b3)[idx] gt 0.9)
+  let C = (v(c0)[idx] gt 0.9)
+  let S = (v(s0)[idx] gt 0.9) + 2*(v(s1)[idx] gt 0.9) + 4*(v(s2)[idx] gt 0.9) + 8*(v(s3)[idx] gt 0.9) + 16*(v(c4)[idx] gt 0.9)
+  if S ne A+B+C
+    let nerr = nerr + 1
+    echo "MISMATCH vector $&k : A=$&A B=$&B c0=$&C  got $&S"
+  end
+  let k = k + 1
+end
+let npass = 512 - nerr
+echo "$&npass of 512 vectors correct, $&nerr errors"
+setplot tran1
+set curplottitle="Akshay-2025112021-P1-Q3-CLA4-inputs-first-32-vectors"
+plot v(a0)+8 v(a1)+6 v(a2)+4 v(a3)+2 v(b0) xlimit 0 64n
+set curplottitle="Akshay-2025112021-P1-Q3-CLA4-outputs-first-32-vectors"
+plot v(s0)+8 v(s1)+6 v(s2)+4 v(s3)+2 v(c4) xlimit 0 64n
+.endc
+.end

@@ -1,0 +1,34 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file lay_CARRYBLK.spice
+Reading netlist file schem_CARRYBLK.spice
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file lvs_CARRYBLK.out
+Logging to file "lvs_CARRYBLK.out" enabled
+Contents of circuit 1:  Circuit: 'CARRYBLK'
+Circuit CARRYBLK contains 86 device instances.
+  Class: pfet                  instances:  43
+  Class: nfet                  instances:  43
+Circuit contains 52 nets.
+Contents of circuit 2:  Circuit: 'CARRYBLK'
+Circuit CARRYBLK contains 86 device instances.
+  Class: pfet                  instances:  43
+  Class: nfet                  instances:  43
+Circuit contains 52 nets.
+
+Circuit 1 contains 86 devices, Circuit 2 contains 86 devices.
+Circuit 1 contains 52 nets,    Circuit 2 contains 52 nets.
+
+Circuits match with 28 symmetries.
+Netlists match with 28 symmetries.
+Circuits match correctly.
+Result: Circuits match uniquely.
+Logging to file "lvs_CARRYBLK.out" disabled
+LVS Done.

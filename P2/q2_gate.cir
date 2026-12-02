@@ -1,0 +1,41 @@
+** Part II Q2 (schematic): the carry-gating cell, truth table and delays (Akshay Gupta Burela, 2025112021)
+.include ../TSMC_180nm.txt
+.include ../lib/cells.inc
+.include ../lib/cla4.inc
+.include ../lib/simd.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Vone one gnd 1.8
+Vzer zer gnd 0
+Vc4 ic4 gnd pwl(0 0 1n 0 1.05n 1.8 2.5n 1.8 2.55n 0 5n 0 5.05n 1.8 6.5n 1.8 6.55n 0 8n 0 8.05n 1.8)
+Vsm ism gnd pwl(0 0 4n 0 4.05n 1.8 9n 1.8 9.05n 0 10.5n 0 10.55n 1.8)
+Xbc4 ic4 c4 BUF
+Xbsm ism simd BUF
+Xg c4 simd cinhi CGATE
+Xh one one one one zer zer zer zer zer zer zer zer one one one one cinhi hs0 hs1 hs2 hs3 hc4 CLA4
+XL0 hs0 l0 INV
+XL1 hs1 l1 INV
+XL2 hs2 l2 INV
+XL3 hs3 l3 INV
+XL4 hc4 l4 INV
+.tran 2p 12n
+.control
+set noinit
+run
+meas tran rise_c4 trig v(c4) val=0.9 rise=1 td=0.5n targ v(cinhi) val=0.9 rise=1 td=0.5n
+meas tran fall_c4 trig v(c4) val=0.9 fall=1 td=2n targ v(cinhi) val=0.9 fall=1 td=2n
+meas tran on_simd trig v(simd) val=0.9 fall=1 td=8.5n targ v(cinhi) val=0.9 rise=1 td=8.5n
+meas tran off_simd trig v(simd) val=0.9 rise=1 td=10n targ v(cinhi) val=0.9 fall=1 td=10n
+meas tran v_00 find v(cinhi) at=0.9n
+meas tran v_10 find v(cinhi) at=2.4n
+meas tran v_01 find v(cinhi) at=4.9n
+meas tran v_11 find v(cinhi) at=6.4n
+echo "c4 simd -> cin_hi: 0 0 -> $&v_00 V, 1 0 -> $&v_10 V, 0 1 -> $&v_01 V, 1 1 -> $&v_11 V"
+echo "c4 -> cin_hi rise $&rise_c4 s, fall $&fall_c4 s; simd -> cin_hi rise $&on_simd s, fall $&off_simd s"
+set curplottitle="Akshay-2025112021-P2-Q2-schematic-carry-gating-cell"
+plot v(simd)+6 v(c4)+4 v(cinhi)+2 v(hs3)
+.endc
+.end

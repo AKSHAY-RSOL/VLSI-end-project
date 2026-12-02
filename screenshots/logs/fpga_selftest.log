@@ -1,0 +1,7 @@
+
+== FPGA hardware self-test, Akshay Gupta Burela 2025112021 ==
+Part I  4-bit CLA        : 512 vectors (every a, b, cin)          errors = 0x00000
+Part II SIMD 8-bit adder : 262144 vectors (every a, b, cin, mode) errors = 0x00000
+inputs and outputs registered on the 100 MHz board clock, checked against a + b + cin
+RESULT: PASS
+commands: T = self-test, 1 / 2 = Part I / II fast pattern, 3 / 4 = slow pattern, M = switches, ? = this help

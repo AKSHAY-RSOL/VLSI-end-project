@@ -1,0 +1,116 @@
+** Part II Q4a (schematic): delay penalty of the carry-gating cell, A = FF, B = 00, Cin0 toggling (Akshay Gupta Burela, 2025112021)
+.include ../TSMC_180nm.txt
+.include ../lib/cells.inc
+.include ../lib/cla4.inc
+.include ../lib/simd.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Va0 ia0 gnd pwl(0.000000e+00 1.8)
+Xa0 ia0 a0 BUF
+Van0 ian0 gnd pwl(0.000000e+00 0)
+Xan0 ian0 an0 BUF
+Va1 ia1 gnd pwl(0.000000e+00 1.8)
+Xa1 ia1 a1 BUF
+Van1 ian1 gnd pwl(0.000000e+00 0)
+Xan1 ian1 an1 BUF
+Va2 ia2 gnd pwl(0.000000e+00 1.8)
+Xa2 ia2 a2 BUF
+Van2 ian2 gnd pwl(0.000000e+00 0)
+Xan2 ian2 an2 BUF
+Va3 ia3 gnd pwl(0.000000e+00 1.8)
+Xa3 ia3 a3 BUF
+Van3 ian3 gnd pwl(0.000000e+00 0)
+Xan3 ian3 an3 BUF
+Va4 ia4 gnd pwl(0.000000e+00 1.8)
+Xa4 ia4 a4 BUF
+Van4 ian4 gnd pwl(0.000000e+00 0)
+Xan4 ian4 an4 BUF
+Va5 ia5 gnd pwl(0.000000e+00 1.8)
+Xa5 ia5 a5 BUF
+Van5 ian5 gnd pwl(0.000000e+00 0)
+Xan5 ian5 an5 BUF
+Va6 ia6 gnd pwl(0.000000e+00 1.8)
+Xa6 ia6 a6 BUF
+Van6 ian6 gnd pwl(0.000000e+00 0)
+Xan6 ian6 an6 BUF
+Va7 ia7 gnd pwl(0.000000e+00 1.8)
+Xa7 ia7 a7 BUF
+Van7 ian7 gnd pwl(0.000000e+00 0)
+Xan7 ian7 an7 BUF
+Vb0 ib0 gnd pwl(0.000000e+00 0)
+Xb0 ib0 b0 BUF
+Vbn0 ibn0 gnd pwl(0.000000e+00 1.8)
+Xbn0 ibn0 bn0 BUF
+Vb1 ib1 gnd pwl(0.000000e+00 0)
+Xb1 ib1 b1 BUF
+Vbn1 ibn1 gnd pwl(0.000000e+00 1.8)
+Xbn1 ibn1 bn1 BUF
+Vb2 ib2 gnd pwl(0.000000e+00 0)
+Xb2 ib2 b2 BUF
+Vbn2 ibn2 gnd pwl(0.000000e+00 1.8)
+Xbn2 ibn2 bn2 BUF
+Vb3 ib3 gnd pwl(0.000000e+00 0)
+Xb3 ib3 b3 BUF
+Vbn3 ibn3 gnd pwl(0.000000e+00 1.8)
+Xbn3 ibn3 bn3 BUF
+Vb4 ib4 gnd pwl(0.000000e+00 0)
+Xb4 ib4 b4 BUF
+Vbn4 ibn4 gnd pwl(0.000000e+00 1.8)
+Xbn4 ibn4 bn4 BUF
+Vb5 ib5 gnd pwl(0.000000e+00 0)
+Xb5 ib5 b5 BUF
+Vbn5 ibn5 gnd pwl(0.000000e+00 1.8)
+Xbn5 ibn5 bn5 BUF
+Vb6 ib6 gnd pwl(0.000000e+00 0)
+Xb6 ib6 b6 BUF
+Vbn6 ibn6 gnd pwl(0.000000e+00 1.8)
+Xbn6 ibn6 bn6 BUF
+Vb7 ib7 gnd pwl(0.000000e+00 0)
+Xb7 ib7 b7 BUF
+Vbn7 ibn7 gnd pwl(0.000000e+00 1.8)
+Xbn7 ibn7 bn7 BUF
+Vcin icin gnd pwl(0.000000e+00 0 1.975000e-09 0 2.025000e-09 1.8 3.975000e-09 1.8 4.025000e-09 0)
+Xcin icin cin BUF
+.param kind=0
+.if (kind == 0)
+X1dut a0 a1 a2 a3 a4 a5 a6 a7 an0 an1 an2 an3 an4 an5 an6 an7 b0 b1 b2 b3 b4 b5 b6 b7 bn0 bn1 bn2 bn3 bn4 bn5 bn6 bn7 cin simd s0 s1 s2 s3 s4 s5 s6 s7 coutlo cout SIMD8L
+Vsimd simd gnd 0
+.else
+X1dut a0 a1 a2 a3 a4 a5 a6 a7 an0 an1 an2 an3 an4 an5 an6 an7 b0 b1 b2 b3 b4 b5 b6 b7 bn0 bn1 bn2 bn3 bn4 bn5 bn6 bn7 cin s0 s1 s2 s3 s4 s5 s6 s7 coutlo cout CLA8BL
+.endif
+.tran 2p 6n
+.control
+set noinit
+run
+set plot_simd = $curplot
+meas tran simd_s7_r trig v(cin) val=0.9 rise=1 td=1.5n targ v(s7) val=0.9 fall=1 td=1.5n
+meas tran simd_s7_f trig v(cin) val=0.9 fall=1 td=3.5n targ v(s7) val=0.9 rise=1 td=3.5n
+meas tran simd_co_r trig v(cin) val=0.9 rise=1 td=1.5n targ v(cout) val=0.9 rise=1 td=1.5n
+set simd_s7_r = "$&simd_s7_r"
+set simd_s7_f = "$&simd_s7_f"
+let s_cin = v(cin)
+let s_coutlo = v(coutlo)
+let s_s7 = v(s7)
+alterparam kind=1
+reset
+run
+set plot_base = $curplot
+meas tran base_s7_r trig v(cin) val=0.9 rise=1 td=1.5n targ v(s7) val=0.9 fall=1 td=1.5n
+meas tran base_s7_f trig v(cin) val=0.9 fall=1 td=3.5n targ v(s7) val=0.9 rise=1 td=3.5n
+meas tran base_co_r trig v(cin) val=0.9 rise=1 td=1.5n targ v(cout) val=0.9 rise=1 td=1.5n
+let b_coutlo = v(coutlo)
+let b_s7 = v(s7)
+let tpd_simd = max($simd_s7_r, $simd_s7_f)
+let tpd_base = max(base_s7_r, base_s7_f)
+let dpen = tpd_simd - tpd_base
+let dpenp = 100*dpen/tpd_base
+echo "Cin0 -> S7 rise / fall: baseline $&base_s7_r / $&base_s7_f s, SIMD $simd_s7_r / $simd_s7_f s"
+echo "t_pd,baseline = $&tpd_base s, t_pd,SIMD = $&tpd_simd s, delay penalty = $&dpen s = $&dpenp %"
+setplot $plot_simd
+set curplottitle="Akshay-2025112021-P2-Q4a-schematic-Cin0-to-S7-baseline-vs-SIMD"
+plot s_cin+8 s_coutlo+6 s_s7+4 {$plot_base}.b_coutlo+2 {$plot_base}.b_s7
+.endc
+.end

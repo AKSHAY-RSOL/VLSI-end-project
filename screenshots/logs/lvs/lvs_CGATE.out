@@ -1,0 +1,22 @@
+
+Subcircuit summary:
+Circuit 1: CGATE                           |Circuit 2: CGATE                           
+-------------------------------------------|-------------------------------------------
+pfet (4)                                   |pfet (4)                                   
+nfet (6)                                   |nfet (6)                                   
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match with 3 symmetries.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: CGATE                           |Circuit 2: CGATE                           
+-------------------------------------------|-------------------------------------------
+c4                                         |c4                                         
+simd                                       |simd                                       
+cinhi                                      |cinhi                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CGATE and CGATE are equivalent.
+Circuits match uniquely.

@@ -1,0 +1,28 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part ii q4b (schematic): average power over 10 clock cycles, simd adder, 8-bit mode (simd_mode = 0) (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 7141
+q_vdd               =  -1.12471e-11 from=  1.28600e-09 to=  1.41460e-08
+p_avg = 1.574239e-03
+e_cycle = 2.024471e-12
+pdp = 1.581480e-12
+edp = 1.588755e-21
+
+ngspice-45.2 done

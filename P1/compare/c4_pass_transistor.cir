@@ -1,0 +1,41 @@
+** Logic-family comparison 4: single nMOS pass transistor (PTL) passing a 1, with and without a level restorer (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include families.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+Vin iin gnd pulse(0 1.8 1n 50p 50p 1.95n 4n)
+Xbi iin din BUF
+Vs1 vdd vs1 0
+Vs2 vdd vs2 0
+Vs3 vdd vs3 0
+Mpa1 x1 vdd din gnd CMOSN W={WN} L={LMIN} AS={5*LAMBDA*WN} AD={5*LAMBDA*WN} PS={10*LAMBDA+2*WN} PD={10*LAMBDA+2*WN}
+Mi1n y1 x1 gnd gnd CMOSN W={WN} L={LMIN}
+Mi1p y1 x1 vs1 vdd CMOSP W={WP} L={LMIN}
+Mpa2 x2 vdd din gnd CMOSN W={WN} L={LMIN} AS={5*LAMBDA*WN} AD={5*LAMBDA*WN} PS={10*LAMBDA+2*WN} PD={10*LAMBDA+2*WN}
+Mi2n y2 x2 gnd gnd CMOSN W={WN} L={LMIN}
+Mi2p y2 x2 vs2 vdd CMOSP W={WP} L={LMIN}
+Mrst x2 y2 vdd vdd CMOSP W={4*LAMBDA} L={LMIN}
+Mtn x3 vdd din gnd CMOSN W={WN} L={LMIN}
+Mtp x3 gnd din vdd CMOSP W={WP} L={LMIN}
+Mi3n y3 x3 gnd gnd CMOSN W={WN} L={LMIN}
+Mi3p y3 x3 vs3 vdd CMOSP W={WP} L={LMIN}
+.tran 1p 4n
+.control
+set noinit
+run
+meas tran vhigh_nmos_only FIND v(x1) AT=2.9n
+meas tran vhigh_restored FIND v(x2) AT=2.9n
+meas tran vhigh_tg FIND v(x3) AT=2.9n
+meas tran istat_nmos_only FIND i(Vs1) AT=2.9n
+meas tran istat_restored FIND i(Vs2) AT=2.9n
+print vhigh_nmos_only vhigh_restored vhigh_tg istat_nmos_only istat_restored
+set curplottitle="Akshay-2025112021-P1-compare4-pass-node-nMOS-only-restored-TG"
+plot v(din)+4 v(x1)+2 v(x2) v(x3)-2
+set curplottitle="Akshay-2025112021-P1-compare4-inverter-static-current-uA"
+plot i(Vs1)*1e6 i(Vs2)*1e6
+.endc
+.end

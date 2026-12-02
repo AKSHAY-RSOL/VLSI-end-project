@@ -1,0 +1,55 @@
+** Part I Q8 (post-layout): complete circuit of Fig. 1(i) (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include top4_ext.inc
+.include ../../lib/cla4.inc
+.include ../../lib/top4.inc
+Vdd vdd gnd 1.8
+.param T=2n
+Vclk clk gnd pulse(0 1.8 {T-25p} 50p 50p {T/2-50p} {T})
+Vda0 da0 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {25*T+T/2-25p} 1.8 {25*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vda1 da1 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {13*T+T/2-25p} 0 {13*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0)
+Vda2 da2 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {12*T+T/2-25p} 1.8 {12*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {15*T+T/2-25p} 1.8 {15*T+T/2+25p} 0 {16*T+T/2-25p} 0 {16*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vda3 da3 gnd pwl(0 0 {1*T+T/2-25p} 0 {1*T+T/2+25p} 1.8 {5*T+T/2-25p} 1.8 {5*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {9*T+T/2-25p} 0 {9*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {12*T+T/2-25p} 0 {12*T+T/2+25p} 1.8 {13*T+T/2-25p} 1.8 {13*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {17*T+T/2-25p} 1.8 {17*T+T/2+25p} 0 {18*T+T/2-25p} 0 {18*T+T/2+25p} 1.8 {20*T+T/2-25p} 1.8 {20*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0)
+Vdb0 db0 gnd pwl(0 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {10*T+T/2-25p} 0 {10*T+T/2+25p} 1.8 {11*T+T/2-25p} 1.8 {11*T+T/2+25p} 0 {13*T+T/2-25p} 0 {13*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vdb1 db1 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {12*T+T/2-25p} 0 {12*T+T/2+25p} 1.8 {13*T+T/2-25p} 1.8 {13*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {20*T+T/2-25p} 0 {20*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {23*T+T/2-25p} 0 {23*T+T/2+25p} 1.8 {24*T+T/2-25p} 1.8 {24*T+T/2+25p} 0 {27*T+T/2-25p} 0 {27*T+T/2+25p} 1.8)
+Vdb2 db2 gnd pwl(0 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {12*T+T/2-25p} 0 {12*T+T/2+25p} 1.8 {14*T+T/2-25p} 1.8 {14*T+T/2+25p} 0 {15*T+T/2-25p} 0 {15*T+T/2+25p} 1.8 {16*T+T/2-25p} 1.8 {16*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {26*T+T/2-25p} 0 {26*T+T/2+25p} 1.8)
+Vdb3 db3 gnd pwl(0 0 {5*T+T/2-25p} 0 {5*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {9*T+T/2-25p} 0 {9*T+T/2+25p} 1.8 {10*T+T/2-25p} 1.8 {10*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {21*T+T/2-25p} 0 {21*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8)
+Vdc0 dc0 gnd pwl(0 0 {2*T+T/2-25p} 0 {2*T+T/2+25p} 1.8 {3*T+T/2-25p} 1.8 {3*T+T/2+25p} 0 {4*T+T/2-25p} 0 {4*T+T/2+25p} 1.8 {6*T+T/2-25p} 1.8 {6*T+T/2+25p} 0 {7*T+T/2-25p} 0 {7*T+T/2+25p} 1.8 {8*T+T/2-25p} 1.8 {8*T+T/2+25p} 0 {11*T+T/2-25p} 0 {11*T+T/2+25p} 1.8 {13*T+T/2-25p} 1.8 {13*T+T/2+25p} 0 {14*T+T/2-25p} 0 {14*T+T/2+25p} 1.8 {15*T+T/2-25p} 1.8 {15*T+T/2+25p} 0 {17*T+T/2-25p} 0 {17*T+T/2+25p} 1.8 {18*T+T/2-25p} 1.8 {18*T+T/2+25p} 0 {19*T+T/2-25p} 0 {19*T+T/2+25p} 1.8 {22*T+T/2-25p} 1.8 {22*T+T/2+25p} 0 {25*T+T/2-25p} 0 {25*T+T/2+25p} 1.8 {26*T+T/2-25p} 1.8 {26*T+T/2+25p} 0)
+Xtop da0 da1 da2 da3 db0 db1 db2 db3 dc0 clk qs0 qs1 qs2 qs3 qc4 TOP4_PL
+.tran 2p {(N+3)*T}
+.param N=28
+.control
+set noinit
+run
+meas tran Tc trig v(clk) val=0.9 rise=1 targ v(clk) val=0.9 rise=2
+compose expv values 0 15 16 15 16 16 15 31 0 16 8 8 16 8 16 15 16 16 15 16 5 31 10 12 10 18 12 20
+let nerr = 0
+let k = 0
+while k lt 28
+  let ts = (k+3)*Tc - 0.05*Tc
+  meas tran o0 find v(qs0) at=$&ts
+  meas tran o1 find v(qs1) at=$&ts
+  meas tran o2 find v(qs2) at=$&ts
+  meas tran o3 find v(qs3) at=$&ts
+  meas tran o4 find v(qc4) at=$&ts
+  let got = (o0 gt 0.9) + 2*(o1 gt 0.9) + 4*(o2 gt 0.9) + 8*(o3 gt 0.9) + 16*(o4 gt 0.9)
+  let ex = expv[k]
+  echo "$&k $&ex $&got"
+  if got ne ex
+    let nerr = nerr + 1
+  end
+  let k = k + 1
+end
+let npass = 28 - nerr
+echo "T = $&Tc s: $&npass of 28 vectors correct"
+set curplottitle="Akshay-2025112021-P1-Q8-postlayout-full-circuit-clock-and-inputs"
+plot v(clk)+20 v(da0)+18 v(da1)+16 v(da2)+14 v(da3)+12 v(db0)+10 v(db1)+8 v(db2)+6 v(db3)+4 v(dc0)+2
+set curplottitle="Akshay-2025112021-P1-Q8-postlayout-full-circuit-adder-inputs-after-input-register"
+plot v(clk)+20 v(xtop.a0)+18 v(xtop.a1)+16 v(xtop.a2)+14 v(xtop.a3)+12 v(xtop.b0)+10 v(xtop.b1)+8 v(xtop.b2)+6 v(xtop.b3)+4 v(xtop.c0)+2
+set curplottitle="Akshay-2025112021-P1-Q8-postlayout-full-circuit-adder-outputs-and-output-register"
+plot v(clk)+20 v(xtop.s0)+18 v(xtop.s1)+16 v(xtop.s2)+14 v(xtop.s3)+12 v(xtop.c4)+10 v(qs0)+8 v(qs1)+6 v(qs2)+4 v(qs3)+2 v(qc4)
+set curplottitle="Akshay-2025112021-P1-Q8-postlayout-full-circuit-critical-cycle-zoom"
+plot v(clk) v(xtop.c0) v(xtop.s3) v(xtop.c4) v(qs3) v(qc4) xlimit 5.8n 8.2n
+.endc
+.end

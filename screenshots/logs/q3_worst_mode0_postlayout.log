@@ -1,0 +1,397 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds0_s0              =  8.482009e-11 targ=  2.729031e-09 trig=  2.644211e-09
+ds0_s1              =  2.555153e-10 targ=  2.899726e-09 trig=  2.644211e-09
+ds0_s2              =  1.316873e-10 targ=  2.775898e-09 trig=  2.644211e-09
+ds0_s3              =  2.940588e-10 targ=  2.938270e-09 trig=  2.644211e-09
+ds0_s4              =  4.228068e-10 targ=  3.067018e-09 trig=  2.644211e-09
+ds0_s5              =  5.943909e-10 targ=  3.238602e-09 trig=  2.644211e-09
+ds0_s6              =  4.603951e-10 targ=  3.104606e-09 trig=  2.644211e-09
+ds0_s7              =  6.329316e-10 targ=  3.277143e-09 trig=  2.644211e-09
+ds0_cout            =  4.797079e-10 targ=  3.123919e-09 trig=  2.644211e-09
+ds0_coutlo          =  1.782067e-10 targ=  2.822418e-09 trig=  2.644211e-09
+run  1: s0 simd 6.32932E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db0_s0              =  8.481578e-11 targ=  2.729022e-09 trig=  2.644206e-09
+db0_s1              =  2.550948e-10 targ=  2.899301e-09 trig=  2.644206e-09
+db0_s2              =  1.316917e-10 targ=  2.775898e-09 trig=  2.644206e-09
+db0_s3              =  2.936408e-10 targ=  2.937847e-09 trig=  2.644206e-09
+db0_s4              =  3.911241e-10 targ=  3.035330e-09 trig=  2.644206e-09
+db0_s5              =  5.729204e-10 targ=  3.217126e-09 trig=  2.644206e-09
+db0_s6              =  4.379555e-10 targ=  3.082161e-09 trig=  2.644206e-09
+db0_s7              =  6.114608e-10 targ=  3.255667e-09 trig=  2.644206e-09
+db0_cout            =  4.581686e-10 targ=  3.102374e-09 trig=  2.644206e-09
+db0_coutlo          =  2.851704e-10 targ=  2.929376e-09 trig=  2.644206e-09
+run  2: b0 base 6.11461E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds1_s0              =  9.739815e-11 targ=  2.741750e-09 trig=  2.644352e-09
+ds1_s1              =  2.508042e-10 targ=  2.895157e-09 trig=  2.644352e-09
+ds1_s2              =  1.406194e-10 targ=  2.784972e-09 trig=  2.644352e-09
+ds1_s3              =  2.856599e-10 targ=  2.930012e-09 trig=  2.644352e-09
+ds1_s4              =  4.005702e-10 targ=  3.044923e-09 trig=  2.644352e-09
+ds1_s5              =  5.541371e-10 targ=  3.198489e-09 trig=  2.644352e-09
+ds1_s6              =  4.345789e-10 targ=  3.078931e-09 trig=  2.644352e-09
+ds1_s7              =  5.890503e-10 targ=  3.233403e-09 trig=  2.644352e-09
+ds1_cout            =  4.384570e-10 targ=  3.082809e-09 trig=  2.644352e-09
+ds1_coutlo          =  1.650146e-10 targ=  2.809367e-09 trig=  2.644352e-09
+run  3: s1 simd 5.8905E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db1_s0              =  9.738821e-11 targ=  2.741737e-09 trig=  2.644349e-09
+db1_s1              =  2.502878e-10 targ=  2.894636e-09 trig=  2.644349e-09
+db1_s2              =  1.406203e-10 targ=  2.784969e-09 trig=  2.644349e-09
+db1_s3              =  2.851384e-10 targ=  2.929487e-09 trig=  2.644349e-09
+db1_s4              =  3.596474e-10 targ=  3.003996e-09 trig=  2.644349e-09
+db1_s5              =  5.188844e-10 targ=  3.163233e-09 trig=  2.644349e-09
+db1_s6              =  3.992724e-10 targ=  3.043621e-09 trig=  2.644349e-09
+db1_s7              =  5.537666e-10 targ=  3.198115e-09 trig=  2.644349e-09
+db1_cout            =  4.018638e-10 targ=  3.046212e-09 trig=  2.644349e-09
+db1_coutlo          =  2.375249e-10 targ=  2.881874e-09 trig=  2.644349e-09
+run  4: b1 base 5.53767E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds2_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+ds2_s4              =  7.529701e-10 targ=  3.350604e-09 trig=  2.597634e-09
+ds2_s5              =  9.221575e-10 targ=  3.519792e-09 trig=  2.597634e-09
+ds2_s6              =  7.905981e-10 targ=  3.388232e-09 trig=  2.597634e-09
+ds2_s7              =  1.003926e-09 targ=  3.601561e-09 trig=  2.597634e-09
+ds2_coutlo          =  5.070619e-10 targ=  3.104696e-09 trig=  2.597634e-09
+run  5: s2 simd 1.00393E-09 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db2_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+db2_s4              =  7.205092e-10 targ=  3.318144e-09 trig=  2.597634e-09
+db2_s5              =  8.991306e-10 targ=  3.496765e-09 trig=  2.597634e-09
+db2_s6              =  7.676314e-10 targ=  3.365266e-09 trig=  2.597634e-09
+db2_s7              =  9.809248e-10 targ=  3.578559e-09 trig=  2.597634e-09
+db2_coutlo          =  6.126928e-10 targ=  3.210327e-09 trig=  2.597634e-09
+run  6: b2 base 9.80925E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds3_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+ds3_s4              =  7.529701e-10 targ=  3.350604e-09 trig=  2.597634e-09
+ds3_s5              =  9.221576e-10 targ=  3.519792e-09 trig=  2.597634e-09
+ds3_s6              =  7.905981e-10 targ=  3.388232e-09 trig=  2.597634e-09
+ds3_s7              =  1.003926e-09 targ=  3.601561e-09 trig=  2.597634e-09
+ds3_coutlo          =  5.070619e-10 targ=  3.104696e-09 trig=  2.597634e-09
+run  7: s3 simd 1.00393E-09 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db3_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+db3_s4              =  7.205098e-10 targ=  3.318144e-09 trig=  2.597634e-09
+db3_s5              =  8.991310e-10 targ=  3.496765e-09 trig=  2.597634e-09
+db3_s6              =  7.676319e-10 targ=  3.365266e-09 trig=  2.597634e-09
+db3_s7              =  9.809251e-10 targ=  3.578559e-09 trig=  2.597634e-09
+db3_coutlo          =  6.126933e-10 targ=  3.210328e-09 trig=  2.597634e-09
+run  8: b3 base 9.80925E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds4_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+ds4_s4              =  7.529701e-10 targ=  3.350604e-09 trig=  2.597634e-09
+ds4_s5              =  9.221575e-10 targ=  3.519792e-09 trig=  2.597634e-09
+ds4_s6              =  7.905983e-10 targ=  3.388233e-09 trig=  2.597634e-09
+ds4_s7              =  1.003926e-09 targ=  3.601561e-09 trig=  2.597634e-09
+ds4_coutlo          =  5.070619e-10 targ=  3.104696e-09 trig=  2.597634e-09
+run  9: s4 simd 1.00393E-09 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db4_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+db4_s4              =  7.205093e-10 targ=  3.318144e-09 trig=  2.597634e-09
+db4_s5              =  8.991307e-10 targ=  3.496765e-09 trig=  2.597634e-09
+db4_s6              =  7.676316e-10 targ=  3.365266e-09 trig=  2.597634e-09
+db4_s7              =  9.809249e-10 targ=  3.578559e-09 trig=  2.597634e-09
+db4_coutlo          =  6.126929e-10 targ=  3.210327e-09 trig=  2.597634e-09
+run 10: b4 base 9.80925E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds5_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+ds5_s4              =  7.529701e-10 targ=  3.350604e-09 trig=  2.597634e-09
+ds5_s5              =  9.221576e-10 targ=  3.519792e-09 trig=  2.597634e-09
+ds5_s6              =  7.905982e-10 targ=  3.388233e-09 trig=  2.597634e-09
+ds5_s7              =  1.003926e-09 targ=  3.601561e-09 trig=  2.597634e-09
+ds5_coutlo          =  5.070619e-10 targ=  3.104696e-09 trig=  2.597634e-09
+run 11: s5 simd 1.00393E-09 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db5_s3              =  1.695637e-10 targ=  2.767198e-09 trig=  2.597634e-09
+db5_s4              =  7.205099e-10 targ=  3.318144e-09 trig=  2.597634e-09
+db5_s5              =  8.991312e-10 targ=  3.496766e-09 trig=  2.597634e-09
+db5_s6              =  7.676321e-10 targ=  3.365266e-09 trig=  2.597634e-09
+db5_s7              =  9.809252e-10 targ=  3.578560e-09 trig=  2.597634e-09
+db5_coutlo          =  6.126934e-10 targ=  3.210328e-09 trig=  2.597634e-09
+run 12: b5 base 9.80925E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds6_s0              =  1.974930e-10 targ=  2.799642e-09 trig=  2.602149e-09
+ds6_s1              =  3.312112e-10 targ=  2.933360e-09 trig=  2.602149e-09
+ds6_s2              =  4.310666e-10 targ=  3.033215e-09 trig=  2.602149e-09
+ds6_s3              =  3.664475e-10 targ=  2.968596e-09 trig=  2.602149e-09
+ds6_s4              =  7.306263e-10 targ=  3.332775e-09 trig=  2.602149e-09
+ds6_s5              =  8.813755e-10 targ=  3.483524e-09 trig=  2.602149e-09
+ds6_s6              =  7.646466e-10 targ=  3.366795e-09 trig=  2.602149e-09
+ds6_s7              =  9.515561e-10 targ=  3.553705e-09 trig=  2.602149e-09
+ds6_coutlo          =  4.923061e-10 targ=  3.094455e-09 trig=  2.602149e-09
+run 13: s6 simd 9.51556E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db6_s0              =  1.974940e-10 targ=  2.799643e-09 trig=  2.602149e-09
+db6_s1              =  3.312016e-10 targ=  2.933350e-09 trig=  2.602149e-09
+db6_s2              =  4.310369e-10 targ=  3.033186e-09 trig=  2.602149e-09
+db6_s3              =  3.664466e-10 targ=  2.968595e-09 trig=  2.602149e-09
+db6_s4              =  6.885928e-10 targ=  3.290741e-09 trig=  2.602149e-09
+db6_s5              =  8.438437e-10 targ=  3.445992e-09 trig=  2.602149e-09
+db6_s6              =  7.283565e-10 targ=  3.330505e-09 trig=  2.602149e-09
+db6_s7              =  9.140215e-10 targ=  3.516170e-09 trig=  2.602149e-09
+db6_coutlo          =  5.642004e-10 targ=  3.166349e-09 trig=  2.602149e-09
+run 14: b6 base 9.14021E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds7_s0              =  1.974930e-10 targ=  2.799642e-09 trig=  2.602149e-09
+ds7_s1              =  3.312112e-10 targ=  2.933360e-09 trig=  2.602149e-09
+ds7_s2              =  4.310666e-10 targ=  3.033215e-09 trig=  2.602149e-09
+ds7_s3              =  3.664475e-10 targ=  2.968596e-09 trig=  2.602149e-09
+ds7_s4              =  7.306263e-10 targ=  3.332775e-09 trig=  2.602149e-09
+ds7_s5              =  8.813755e-10 targ=  3.483524e-09 trig=  2.602149e-09
+ds7_s6              =  7.646475e-10 targ=  3.366796e-09 trig=  2.602149e-09
+ds7_s7              =  9.515561e-10 targ=  3.553705e-09 trig=  2.602149e-09
+ds7_coutlo          =  4.923061e-10 targ=  3.094455e-09 trig=  2.602149e-09
+run 15: s7 simd 9.51556E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db7_s0              =  1.974940e-10 targ=  2.799643e-09 trig=  2.602149e-09
+db7_s1              =  3.312016e-10 targ=  2.933350e-09 trig=  2.602149e-09
+db7_s2              =  4.310369e-10 targ=  3.033186e-09 trig=  2.602149e-09
+db7_s3              =  3.664466e-10 targ=  2.968595e-09 trig=  2.602149e-09
+db7_s4              =  6.885928e-10 targ=  3.290741e-09 trig=  2.602149e-09
+db7_s5              =  8.438437e-10 targ=  3.445992e-09 trig=  2.602149e-09
+db7_s6              =  7.283568e-10 targ=  3.330505e-09 trig=  2.602149e-09
+db7_s7              =  9.140215e-10 targ=  3.516170e-09 trig=  2.602149e-09
+db7_coutlo          =  5.642004e-10 targ=  3.166349e-09 trig=  2.602149e-09
+run 16: b7 base 9.14021E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds8_s0              =  1.974930e-10 targ=  2.799642e-09 trig=  2.602149e-09
+ds8_s1              =  3.312112e-10 targ=  2.933360e-09 trig=  2.602149e-09
+ds8_s2              =  4.310668e-10 targ=  3.033215e-09 trig=  2.602149e-09
+ds8_s3              =  3.664475e-10 targ=  2.968596e-09 trig=  2.602149e-09
+ds8_s4              =  7.306263e-10 targ=  3.332775e-09 trig=  2.602149e-09
+ds8_s5              =  8.813755e-10 targ=  3.483524e-09 trig=  2.602149e-09
+ds8_s6              =  7.646466e-10 targ=  3.366795e-09 trig=  2.602149e-09
+ds8_s7              =  9.515561e-10 targ=  3.553705e-09 trig=  2.602149e-09
+ds8_coutlo          =  4.923061e-10 targ=  3.094455e-09 trig=  2.602149e-09
+run 17: s8 simd 9.51556E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db8_s0              =  1.974940e-10 targ=  2.799643e-09 trig=  2.602149e-09
+db8_s1              =  3.312016e-10 targ=  2.933350e-09 trig=  2.602149e-09
+db8_s2              =  4.310371e-10 targ=  3.033186e-09 trig=  2.602149e-09
+db8_s3              =  3.664466e-10 targ=  2.968595e-09 trig=  2.602149e-09
+db8_s4              =  6.885928e-10 targ=  3.290741e-09 trig=  2.602149e-09
+db8_s5              =  8.438437e-10 targ=  3.445992e-09 trig=  2.602149e-09
+db8_s6              =  7.283565e-10 targ=  3.330505e-09 trig=  2.602149e-09
+db8_s7              =  9.140215e-10 targ=  3.516170e-09 trig=  2.602149e-09
+db8_coutlo          =  5.642004e-10 targ=  3.166349e-09 trig=  2.602149e-09
+run 18: b8 base 9.14021E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+ds9_s0              =  1.974930e-10 targ=  2.799642e-09 trig=  2.602149e-09
+ds9_s1              =  3.312112e-10 targ=  2.933360e-09 trig=  2.602149e-09
+ds9_s2              =  4.310668e-10 targ=  3.033215e-09 trig=  2.602149e-09
+ds9_s3              =  3.664475e-10 targ=  2.968596e-09 trig=  2.602149e-09
+ds9_s4              =  7.306263e-10 targ=  3.332775e-09 trig=  2.602149e-09
+ds9_s5              =  8.813755e-10 targ=  3.483524e-09 trig=  2.602149e-09
+ds9_s6              =  7.646475e-10 targ=  3.366796e-09 trig=  2.602149e-09
+ds9_s7              =  9.515561e-10 targ=  3.553705e-09 trig=  2.602149e-09
+ds9_coutlo          =  4.923061e-10 targ=  3.094455e-09 trig=  2.602149e-09
+run 19: s9 simd 9.51556E-10 s
+Reset re-loads circuit ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Circuit: ** part ii q3 (postlayout): worst-case propagation delay, 8-bit mode (simd_mode = 0), simd adder and baseline (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 764
+db9_s0              =  1.974940e-10 targ=  2.799643e-09 trig=  2.602149e-09
+db9_s1              =  3.312016e-10 targ=  2.933350e-09 trig=  2.602149e-09
+db9_s2              =  4.310371e-10 targ=  3.033186e-09 trig=  2.602149e-09
+db9_s3              =  3.664466e-10 targ=  2.968595e-09 trig=  2.602149e-09
+db9_s4              =  6.885928e-10 targ=  3.290741e-09 trig=  2.602149e-09
+db9_s5              =  8.438437e-10 targ=  3.445992e-09 trig=  2.602149e-09
+db9_s6              =  7.283568e-10 targ=  3.330505e-09 trig=  2.602149e-09
+db9_s7              =  9.140215e-10 targ=  3.516170e-09 trig=  2.602149e-09
+db9_coutlo          =  5.642004e-10 targ=  3.166349e-09 trig=  2.602149e-09
+run 20: b9 base 9.14021E-10 s
+s0 simd 6.32932E-10 s  problem's vector: A = FF, B = 00, Cin0 0 -> 1
+b0 base 6.11461E-10 s  problem's vector: A = FF, B = 00, Cin0 0 -> 1
+s1 simd 5.8905E-10 s  problem's vector: A = FF, B = 00, Cin0 1 -> 0
+b1 base 5.53767E-10 s  problem's vector: A = FF, B = 00, Cin0 1 -> 0
+s2 simd 1.00393E-09 s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110
+b2 base 9.80925E-10 s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110
+s3 simd 1.00393E-09 s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100
+b3 base 9.80925E-10 s  CLA0: A=0110 B=0111 c0=0 -> A=0110 B=1111 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100
+s4 simd 1.00393E-09 s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110
+b4 base 9.80925E-10 s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0001 B=0110
+s5 simd 1.00393E-09 s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100
+b5 base 9.80925E-10 s  CLA0: A=0111 B=0110 c0=0 -> A=0111 B=1110 c0=0 (flip b3, c4 rise); CLA1: A=0011 B=0100
+s6 simd 9.51556E-10 s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101
+b6 base 9.14021E-10 s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101
+s7 simd 9.51556E-10 s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001
+b7 base 9.14021E-10 s  CLA0: A=0010 B=1101 c0=1 -> A=0010 B=1100 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001
+s8 simd 9.51556E-10 s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101
+b8 base 9.14021E-10 s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1010 B=1101
+s9 simd 9.51556E-10 s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001
+b9 base 9.14021E-10 s  CLA0: A=0110 B=1001 c0=1 -> A=0110 B=1000 c0=1 (flip b0, c4 fall); CLA1: A=1110 B=1001
+worst-case delay, simd (8-bit mode): 1.00393E-09 s
+worst-case delay, base (8-bit mode): 9.80925E-10 s
+delay penalty: 2.3005E-11 s = 2.34524 %
+
+ngspice-45.2 done

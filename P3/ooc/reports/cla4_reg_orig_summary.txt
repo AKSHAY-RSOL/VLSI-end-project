@@ -1,0 +1,1 @@
+cla4_reg (orig): LUT 6, FF 14, CARRY4 0, WNS at 1 ns = -0.748 ns, T_min = 1.748 ns, Fmax = 572.1 MHz

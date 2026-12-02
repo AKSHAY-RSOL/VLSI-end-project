@@ -1,0 +1,219 @@
+** Part I Q5 (post-layout): TSPC flip-flop setup time, hold time and clock-to-Q delay (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include tspc_ext.inc
+.include tspcf_ext.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV
+.ends BUF
+.param TE=3n
+.param TS=1n
+.param TH=1n
+.param POL=1
+Vclk iclk gnd pulse(0 1.8 1n 50p 50p 0.95n 2n)
+Xbc iclk clk BUF
+Vd id gnd pwl(0 {1.8*(1-POL)}  {TE-TS-25p} {1.8*(1-POL)} {TE-TS+25p} {1.8*POL}  {TE+TH-25p} {1.8*POL} {TE+TH+25p} {1.8*(1-POL)})
+Xbd id d BUF
+Xff d clk q TSPC_PL
+XL q ql INV
+Xff2 d clk q2 qn2 TSPCF_PL
+XL2 q2 ql2 INV S=3
+XL3 qn2 ql3 INV S=3
+.tran 1p 4.6n
+.control
+set noinit
+setplot const
+let NMAX = 300
+let ts_r = vector(NMAX)
+let tc_r = vector(NMAX)
+let ts_f = vector(NMAX)
+let tc_f = vector(NMAX)
+let th_r = vector(NMAX)
+let hc_r = vector(NMAX)
+let th_f = vector(NMAX)
+let hc_f = vector(NMAX)
+let res = vector(8)
+let pol = 1
+while pol ge 0
+  alterparam POL=$&pol
+  alterparam TS=1n
+  alterparam TH=1n
+  reset
+  run
+  if pol eq 1
+    meas tran tc trig v(clk) val=0.9 rise=2 targ v(q) val=0.9 rise=1
+  else
+    meas tran tc trig v(clk) val=0.9 rise=2 targ v(q) val=0.9 fall=1
+  end
+  set tcs = "$&tc"
+  setplot const
+  let res[pol] = $tcs
+  destroy all
+  let pol = pol - 1
+end
+let pol = 1
+while pol ge 0
+  let n = 0
+  let ts = 300e-12
+  let stop = 0
+  while stop eq 0
+    alterparam POL=$&pol
+    alterparam TS=$&ts
+    alterparam TH=1n
+    reset
+    run
+    meas tran qend find v(q) at=4.4n
+    let ok = (qend gt 0.9) eq pol
+    let tc = 1
+    if ok
+      if pol eq 1
+        meas tran tcm trig v(clk) val=0.9 rise=2 targ v(q) val=0.9 rise=1
+      else
+        meas tran tcm trig v(clk) val=0.9 rise=2 targ v(q) val=0.9 fall=1
+      end
+      let tc = tcm
+    end
+    set tcs = "$&tc"
+    setplot const
+    if pol eq 1
+      let ts_r[n] = ts
+      let tc_r[n] = $tcs
+      if $tcs gt 1.1*res[1]
+        let stop = 1
+        let res[3] = ts
+      end
+    else
+      let ts_f[n] = ts
+      let tc_f[n] = $tcs
+      if $tcs gt 1.1*res[0]
+        let stop = 1
+        let res[2] = ts
+      end
+    end
+    destroy all
+    let n = n + 1
+    let ts = ts - 2e-12
+    if ts lt -60e-12
+      let stop = 1
+    end
+  end
+  if pol eq 1
+    let n_r = n
+  else
+    let n_f = n
+  end
+  let pol = pol - 1
+end
+let pol = 1
+while pol ge 0
+  let n = 0
+  let th = 300e-12
+  let stop = 0
+  while stop eq 0
+    alterparam POL=$&pol
+    alterparam TS=1n
+    alterparam TH=$&th
+    reset
+    run
+    meas tran qend find v(q) at=4.4n
+    let ok = (qend gt 0.9) eq pol
+    let tc = 1
+    if ok
+      if pol eq 1
+        meas tran tcm trig v(clk) val=0.9 rise=2 targ v(q) val=0.9 rise=1
+      else
+        meas tran tcm trig v(clk) val=0.9 rise=2 targ v(q) val=0.9 fall=1
+      end
+      let tc = tcm
+    end
+    set tcs = "$&tc"
+    setplot const
+    if pol eq 1
+      let th_r[n] = th
+      let hc_r[n] = $tcs
+      if $tcs gt 1.1*res[1]
+        let stop = 1
+        let res[5] = th
+      end
+    else
+      let th_f[n] = th
+      let hc_f[n] = $tcs
+      if $tcs gt 1.1*res[0]
+        let stop = 1
+        let res[4] = th
+      end
+    end
+    destroy all
+    let n = n + 1
+    let th = th - 2e-12
+    if th lt -60e-12
+      let stop = 1
+    end
+  end
+  if pol eq 1
+    let m_r = n
+  else
+    let m_f = n
+  end
+  let pol = pol - 1
+end
+alterparam POL=1
+alterparam TS=1n
+alterparam TH=1n
+reset
+run
+meas tran tf_q_r  trig v(clk) val=0.9 rise=2 targ v(q2)  val=0.9 rise=1
+meas tran tf_qn_f trig v(clk) val=0.9 rise=2 targ v(qn2) val=0.9 fall=1
+set f1 = "$&tf_q_r"
+set f2 = "$&tf_qn_f"
+destroy all
+alterparam POL=0
+reset
+run
+meas tran tf_q_f  trig v(clk) val=0.9 rise=2 targ v(q2)  val=0.9 fall=1
+meas tran tf_qn_r trig v(clk) val=0.9 rise=2 targ v(qn2) val=0.9 rise=1
+set f3 = "$&tf_q_f"
+set f4 = "$&tf_qn_r"
+destroy all
+echo "forked TSPC: D rising -> q2 rises after $f1 s, qn2 falls after $f2 s ;  D falling -> q2 falls after $f3 s, qn2 rises after $f4 s"
+setplot const
+let tcq_lh = res[1]
+let tcq_hl = res[0]
+let tcq = max(res[0], res[1])
+let tsetup_r = res[3]
+let tsetup_f = res[2]
+let tsetup = max(res[2], res[3])
+let thold_r = res[5]
+let thold_f = res[4]
+let thold = max(res[4], res[5])
+print tcq_lh tcq_hl tcq
+print tsetup_r tsetup_f tsetup
+print thold_r thold_f thold
+setplot new
+let nr = const.n_r - 1
+let nf = const.n_f - 1
+let mr = const.m_r - 1
+if const.hc_r[mr] gt 0.5
+  let mr = mr - 1
+end
+let mf = const.m_f - 1
+let su_ts_r = const.ts_r[0,nr]
+let su_tc_r = const.tc_r[0,nr]
+let su_ts_f = const.ts_f[0,nf]
+let su_tc_f = const.tc_f[0,nf]
+let ho_th_r = const.th_r[0,mr]
+let ho_tc_r = const.hc_r[0,mr]
+let ho_th_f = const.th_f[0,mf]
+let ho_tc_f = const.hc_f[0,mf]
+set curplottitle="Akshay-2025112021-P1-Q5-postlayout-TSPC-tclkQ-vs-setup-separation-D-rising"
+plot su_tc_r vs su_ts_r
+set curplottitle="Akshay-2025112021-P1-Q5-postlayout-TSPC-tclkQ-vs-setup-separation-D-falling"
+plot su_tc_f vs su_ts_f
+set curplottitle="Akshay-2025112021-P1-Q5-postlayout-TSPC-tclkQ-vs-hold-separation-Q-rising"
+plot ho_tc_r vs ho_th_r
+set curplottitle="Akshay-2025112021-P1-Q5-postlayout-TSPC-tclkQ-vs-hold-separation-Q-falling"
+plot ho_tc_f vs ho_th_f
+.endc
+.end

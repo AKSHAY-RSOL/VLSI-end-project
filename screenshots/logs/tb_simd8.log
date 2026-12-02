@@ -1,0 +1,17 @@
+VCD info: dumpfile tb_simd8.vcd opened for output.
+    10 ns  8-bit  a=ff b=00 cin=1 | cout=1 sum=00 (=256)
+    20 ns  8-bit  a=ff b=00 cin=0 | cout=0 sum=ff (=255)
+    30 ns  SIMD   a=ff b=00 cin=1 | hi: cout=0 sum=f (=15)  lo: cout_lo=1 sum=0 (=16)
+    40 ns  SIMD   a=ff b=00 cin=0 | hi: cout=0 sum=f (=15)  lo: cout_lo=0 sum=f (=15)
+    50 ns  8-bit  a=0f b=01 cin=0 | cout=0 sum=10 (= 16)
+    60 ns  SIMD   a=0f b=01 cin=0 | hi: cout=0 sum=0 (= 0)  lo: cout_lo=1 sum=0 (=16)
+    70 ns  8-bit  a=7a b=3c cin=1 | cout=0 sum=b7 (=183)
+    80 ns  SIMD   a=7a b=3c cin=1 | hi: cout=0 sum=a (=10)  lo: cout_lo=1 sum=7 (=23)
+    90 ns  8-bit  a=ff b=ff cin=1 | cout=1 sum=ff (=511)
+   100 ns  SIMD   a=ff b=ff cin=1 | hi: cout=1 sum=e (=30)  lo: cout_lo=1 sum=f (=31)
+   110 ns  8-bit  a=88 b=88 cin=0 | cout=1 sum=10 (=272)
+   120 ns  SIMD   a=88 b=88 cin=0 | hi: cout=1 sum=0 (=16)  lo: cout_lo=1 sum=0 (=16)
+directed vectors: 0 errors
+exhaustive: 262144 vectors checked, 0 errors in total
+TOTAL ERRORS = 0
+tb_simd8.v:83: $finish called at 2621560000 (1ps)

@@ -1,0 +1,47 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** logic-family comparison 1: propagate/generate cell in cpl with level restorers (akshay gupta burela, 2025112021)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 9056
+d1_p                =  7.920486e-11 targ=  1.235900e-09 trig=  1.156695e-09
+d1_pn               =  1.078404e-10 targ=  1.264536e-09 trig=  1.156695e-09
+d2_p                =  1.352367e-10 targ=  2.287176e-09 trig=  2.151940e-09
+d2_pn               =  1.493343e-10 targ=  2.301274e-09 trig=  2.151940e-09
+d2_gn               =  1.478503e-10 targ=  2.299790e-09 trig=  2.151940e-09
+d3_p                =  1.786732e-10 targ=  3.302908e-09 trig=  3.124234e-09
+d3_pn               =  1.365206e-10 targ=  3.260755e-09 trig=  3.124234e-09
+d3_gn               =  1.896403e-10 targ=  3.313875e-09 trig=  3.124234e-09
+d4_p                =  1.284029e-10 targ=  4.263989e-09 trig=  4.135586e-09
+d4_pn               =  1.336300e-10 targ=  4.269216e-09 trig=  4.135586e-09
+d5_p                =  1.161277e-10 targ=  5.268796e-09 trig=  5.152669e-09
+d5_pn               =  1.756820e-10 targ=  5.328351e-09 trig=  5.152669e-09
+d6_p                =  6.646391e-11 targ=  6.252207e-09 trig=  6.185743e-09
+d6_pn               =  8.359487e-11 targ=  6.269338e-09 trig=  6.185743e-09
+d6_gn               =  7.545385e-11 targ=  6.261197e-09 trig=  6.185743e-09
+d7_p                =  1.007337e-10 targ=  7.237400e-09 trig=  7.136666e-09
+d7_pn               =  1.679169e-10 targ=  7.304583e-09 trig=  7.136666e-09
+d7_gn               =  1.541918e-10 targ=  7.290858e-09 trig=  7.136666e-09
+d8_p                =  8.973667e-11 targ=  8.213860e-09 trig=  8.124124e-09
+d8_pn               =  1.550795e-10 targ=  8.279203e-09 trig=  8.124124e-09
+qsup                =  -3.33611e-12 from=  5.00000e-10 to=  9.00000e-09
+tp_xor = 1.786732e-10
+tp_and = 1.896403e-10
+e_per_transition = 7.506252e-13
+
+ngspice-45.2 done

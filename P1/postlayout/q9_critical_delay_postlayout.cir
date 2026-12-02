@@ -1,0 +1,186 @@
+** Part I Q9 (post-layout): critical path delay of the 4-bit CLA (Akshay Gupta Burela, 2025112021)
+.include ../../TSMC_180nm.txt
+.include ../../lib/cells.inc
+.include cla4l_ext.inc
+.include ../../lib/cla4.inc
+Vdd vdd gnd 1.8
+.subckt BUF a y
+X1 a ab INV
+X2 ab y INV S=2
+.ends BUF
+.param lo_a0=1.8 hi_a0=1.8
+.param lo_a1=1.8 hi_a1=1.8
+.param lo_a2=1.8 hi_a2=1.8
+.param lo_a3=1.8 hi_a3=1.8
+.param lo_an0=0 hi_an0=0
+.param lo_an1=0 hi_an1=0
+.param lo_an2=0 hi_an2=0
+.param lo_an3=0 hi_an3=0
+.param lo_b0=0 hi_b0=0
+.param lo_b1=0 hi_b1=0
+.param lo_b2=0 hi_b2=0
+.param lo_b3=0 hi_b3=0
+.param lo_bn0=1.8 hi_bn0=1.8
+.param lo_bn1=1.8 hi_bn1=1.8
+.param lo_bn2=1.8 hi_bn2=1.8
+.param lo_bn3=1.8 hi_bn3=1.8
+.param lo_c0=0 hi_c0=1.8
+Va0 ia0 gnd pulse({lo_a0} {hi_a0} 1n 50p 50p 1.95n 4n)
+Xa0 ia0 a0 BUF
+Va1 ia1 gnd pulse({lo_a1} {hi_a1} 1n 50p 50p 1.95n 4n)
+Xa1 ia1 a1 BUF
+Va2 ia2 gnd pulse({lo_a2} {hi_a2} 1n 50p 50p 1.95n 4n)
+Xa2 ia2 a2 BUF
+Va3 ia3 gnd pulse({lo_a3} {hi_a3} 1n 50p 50p 1.95n 4n)
+Xa3 ia3 a3 BUF
+Van0 ian0 gnd pulse({lo_an0} {hi_an0} 1n 50p 50p 1.95n 4n)
+Xan0 ian0 an0 BUF
+Van1 ian1 gnd pulse({lo_an1} {hi_an1} 1n 50p 50p 1.95n 4n)
+Xan1 ian1 an1 BUF
+Van2 ian2 gnd pulse({lo_an2} {hi_an2} 1n 50p 50p 1.95n 4n)
+Xan2 ian2 an2 BUF
+Van3 ian3 gnd pulse({lo_an3} {hi_an3} 1n 50p 50p 1.95n 4n)
+Xan3 ian3 an3 BUF
+Vb0 ib0 gnd pulse({lo_b0} {hi_b0} 1n 50p 50p 1.95n 4n)
+Xb0 ib0 b0 BUF
+Vb1 ib1 gnd pulse({lo_b1} {hi_b1} 1n 50p 50p 1.95n 4n)
+Xb1 ib1 b1 BUF
+Vb2 ib2 gnd pulse({lo_b2} {hi_b2} 1n 50p 50p 1.95n 4n)
+Xb2 ib2 b2 BUF
+Vb3 ib3 gnd pulse({lo_b3} {hi_b3} 1n 50p 50p 1.95n 4n)
+Xb3 ib3 b3 BUF
+Vbn0 ibn0 gnd pulse({lo_bn0} {hi_bn0} 1n 50p 50p 1.95n 4n)
+Xbn0 ibn0 bn0 BUF
+Vbn1 ibn1 gnd pulse({lo_bn1} {hi_bn1} 1n 50p 50p 1.95n 4n)
+Xbn1 ibn1 bn1 BUF
+Vbn2 ibn2 gnd pulse({lo_bn2} {hi_bn2} 1n 50p 50p 1.95n 4n)
+Xbn2 ibn2 bn2 BUF
+Vbn3 ibn3 gnd pulse({lo_bn3} {hi_bn3} 1n 50p 50p 1.95n 4n)
+Xbn3 ibn3 bn3 BUF
+Vc0 ic0 gnd pulse({lo_c0} {hi_c0} 1n 50p 50p 1.95n 4n)
+Xc0 ic0 c0 BUF
+Xadd a0 a1 a2 a3 an0 an1 an2 an3 b0 b1 b2 b3 bn0 bn1 bn2 bn3 c0 s0 s1 s2 s3 c4 CLA4L_PL
+.tran 1p 5n
+.control
+set noinit
+run
+set plot_k = $curplot
+meas tran tphl_s0 trig v(c0) val=0.9 rise=1 targ v(s0) val=0.9 fall=1
+meas tran tphl_s1 trig v(c0) val=0.9 rise=1 targ v(s1) val=0.9 fall=1
+meas tran tphl_s2 trig v(c0) val=0.9 rise=1 targ v(s2) val=0.9 fall=1
+meas tran tphl_s3 trig v(c0) val=0.9 rise=1 targ v(s3) val=0.9 fall=1
+meas tran tplh_c4 trig v(c0) val=0.9 rise=1 targ v(c4) val=0.9 rise=1
+meas tran tplh_s0 trig v(c0) val=0.9 fall=1 targ v(s0) val=0.9 rise=1
+meas tran tplh_s1 trig v(c0) val=0.9 fall=1 targ v(s1) val=0.9 rise=1
+meas tran tplh_s2 trig v(c0) val=0.9 fall=1 targ v(s2) val=0.9 rise=1
+meas tran tplh_s3 trig v(c0) val=0.9 fall=1 targ v(s3) val=0.9 rise=1
+meas tran tphl_c4 trig v(c0) val=0.9 fall=1 targ v(c4) val=0.9 fall=1
+let tpd_c0rise = max(max(max(tphl_s0, tphl_s1), max(tphl_s2, tphl_s3)), tplh_c4)
+let tpd_c0fall = max(max(max(tplh_s0, tplh_s1), max(tplh_s2, tplh_s3)), tphl_c4)
+let tpd_max = max(tpd_c0rise, tpd_c0fall)
+set tpd_max = "$&tpd_max"
+print tpd_c0rise tpd_c0fall tpd_max
+alterparam lo_a0=0
+alterparam hi_a0=1.8
+alterparam lo_a2=0
+alterparam hi_a2=1.8
+alterparam lo_a3=0
+alterparam hi_a3=1.8
+alterparam lo_an0=1.8
+alterparam hi_an0=0
+alterparam lo_an2=1.8
+alterparam hi_an2=0
+alterparam lo_an3=1.8
+alterparam hi_an3=0
+alterparam lo_b0=0
+alterparam hi_b0=1.8
+alterparam lo_b1=1.8
+alterparam hi_b1=1.8
+alterparam lo_b2=0
+alterparam hi_b2=1.8
+alterparam lo_b3=0
+alterparam hi_b3=1.8
+alterparam lo_bn0=1.8
+alterparam hi_bn0=0
+alterparam lo_bn1=0
+alterparam hi_bn1=0
+alterparam lo_bn2=1.8
+alterparam hi_bn2=0
+alterparam lo_bn3=1.8
+alterparam hi_bn3=0
+alterparam lo_c0=1.8
+alterparam hi_c0=1.8
+reset
+run
+set plot_w = $curplot
+meas tran w_s1_rise trig v(a3) val=0.9 rise=1 targ v(s1) val=0.9 rise=1
+meas tran w_s3_rise trig v(a3) val=0.9 rise=1 targ v(s3) val=0.9 rise=1
+meas tran w_c4_rise trig v(a3) val=0.9 rise=1 targ v(c4) val=0.9 rise=1
+meas tran w_s1_fall trig v(a3) val=0.9 fall=1 targ v(s1) val=0.9 fall=1
+meas tran w_s3_fall trig v(a3) val=0.9 fall=1 targ v(s3) val=0.9 fall=1
+meas tran w_c4_fall trig v(a3) val=0.9 fall=1 targ v(c4) val=0.9 fall=1
+let tpd_multi = max(max(max(w_s1_rise, w_s3_rise), w_c4_rise), max(max(w_s1_fall, w_s3_fall), w_c4_fall))
+set tpd_multi = "$&tpd_multi"
+print tpd_multi
+alterparam lo_a0=1.8
+alterparam hi_a0=1.8
+alterparam lo_a1=0
+alterparam hi_a1=0
+alterparam lo_a2=0
+alterparam hi_a2=0
+alterparam lo_a3=1.8
+alterparam hi_a3=1.8
+alterparam lo_an0=0
+alterparam hi_an0=0
+alterparam lo_an1=1.8
+alterparam hi_an1=1.8
+alterparam lo_an2=1.8
+alterparam hi_an2=1.8
+alterparam lo_an3=0
+alterparam hi_an3=0
+alterparam lo_b0=1.8
+alterparam hi_b0=1.8
+alterparam lo_b1=0
+alterparam hi_b1=1.8
+alterparam lo_b2=0
+alterparam hi_b2=0
+alterparam lo_b3=0
+alterparam hi_b3=0
+alterparam lo_bn0=0
+alterparam hi_bn0=0
+alterparam lo_bn1=1.8
+alterparam hi_bn1=0
+alterparam lo_bn2=1.8
+alterparam hi_bn2=1.8
+alterparam lo_bn3=1.8
+alterparam hi_bn3=1.8
+alterparam lo_c0=0
+alterparam hi_c0=0
+reset
+run
+set plot_z = $curplot
+meas tran z_s1_fall trig v(b1) val=0.9 rise=1 targ v(s1) val=0.9 fall=1
+meas tran z_s2_rise trig v(b1) val=0.9 rise=1 targ v(s2) val=0.9 rise=1
+meas tran z_s1_rise trig v(b1) val=0.9 fall=1 targ v(s1) val=0.9 rise=1
+meas tran z_s2_fall trig v(b1) val=0.9 fall=1 targ v(s2) val=0.9 fall=1
+let tpd_b1flip = max(max(z_s1_fall, z_s2_rise), max(z_s1_rise, z_s2_fall))
+set tpd_b1flip = "$&tpd_b1flip"
+print tpd_b1flip
+let tpd_max_overall = max($tpd_max, max($tpd_multi, $tpd_b1flip))
+echo "problem vector $tpd_max s, multi-bit $tpd_multi s, b1 flip $tpd_b1flip s"
+print tpd_max_overall
+setplot $plot_k
+set curplottitle="Akshay-2025112021-P1-Q9-postlayout-CLA4-critical-path-C0-to-S-C4"
+plot v(c0)+10 v(s0)+8 v(s1)+6 v(s2)+4 v(s3)+2 v(c4)
+set curplottitle="Akshay-2025112021-P1-Q9-postlayout-CLA4-critical-path-zoom-C0-rising"
+plot v(c0) v(s0) v(s1) v(s2) v(s3) v(c4) xlimit 0.9n 1.6n
+set curplottitle="Akshay-2025112021-P1-Q9-postlayout-CLA4-critical-path-zoom-C0-falling"
+plot v(c0) v(s0) v(s1) v(s2) v(s3) v(c4) xlimit 2.9n 3.6n
+setplot $plot_w
+set curplottitle="Akshay-2025112021-P1-Q9-postlayout-CLA4-slowest-multi-bit-transition"
+plot v(a3) v(s0)+2 v(s1)+4 v(s2)+6 v(s3)+8 v(c4)+10 xlimit 0.9n 1.8n
+setplot $plot_z
+set curplottitle="Akshay-2025112021-P1-Q9-postlayout-CLA4-slowest-single-bit-flip-b1"
+plot v(b1) v(s0)+2 v(s1)+4 v(s2)+6 v(s3)+8 v(c4)+10 xlimit 0.9n 1.8n
+.endc
+.end

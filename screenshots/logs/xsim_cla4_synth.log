@@ -1,0 +1,77 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/vivado_sim/cla4_synth/cla4_funcsim.v" into library work
+INFO: [VRFC 10-311] analyzing module cla4
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/vivado_sim/cla4_synth/cla4_reg.v" into library work
+INFO: [VRFC 10-311] analyzing module cla4_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/vivado_sim/cla4_synth/tb_cla4.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_cla4
+WARNING: [VRFC 10-3380] identifier 'rvec' is used before its declaration [/home/akshay/vivado_sim/cla4_synth/tb_cla4.v:75]
+WARNING: [VRFC 10-3380] identifier 'rexp' is used before its declaration [/home/akshay/vivado_sim/cla4_synth/tb_cla4.v:76]
+WARNING: [VRFC 10-3380] identifier 'rexp' is used before its declaration [/home/akshay/vivado_sim/cla4_synth/tb_cla4.v:80]
+WARNING: [VRFC 10-3380] identifier 'rexp' is used before its declaration [/home/akshay/vivado_sim/cla4_synth/tb_cla4.v:82]
+WARNING: [VRFC 10-3380] identifier 'rvec' is used before its declaration [/home/akshay/vivado_sim/cla4_synth/tb_cla4.v:85]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/akshay/tools/Xilinx/2026.1/data/verilog/src/glbl.v" into library work
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /home/akshay/tools/Xilinx/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab -debug typical -L unisims_ver glbl tb_cla4 -s cla4_synth_sim 
+Multi-threading is on. Using 6 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.glbl
+Compiling module unisims_ver.LUT5
+Compiling module unisims_ver.x_lut3_mux8
+Compiling module unisims_ver.LUT3
+Compiling module work.cla4
+Compiling module work.cla4_reg
+Compiling module work.tb_cla4
+Built simulation snapshot cla4_synth_sim
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Sun Nov  1 11:27:05 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/cla4_synth_sim/xsim_script.tcl
+# xsim {cla4_synth_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+---- 1) directed vectors ----
+    10 ns  a=0000 b=0000 cin=0 | cout=0 sum=0000 (= 0) | all zero
+    20 ns  a=1111 b=0000 cin=0 | cout=0 sum=1111 (=15) | P = 1111, G = 0000
+    30 ns  a=1111 b=0000 cin=1 | cout=1 sum=0000 (=16) | worst case: cin ripples to cout
+    40 ns  a=1111 b=0000 cin=0 | cout=0 sum=1111 (=15) | worst case, opposite direction
+    50 ns  a=0101 b=1010 cin=1 | cout=1 sum=0000 (=16) | P = 1111 again, carry chain
+    60 ns  a=1111 b=1111 cin=1 | cout=1 sum=1111 (=31) | all generate: 15+15+1 = 31
+    70 ns  a=1000 b=1000 cin=0 | cout=1 sum=0000 (=16) | only G3: cout = 1, sum = 0
+    80 ns  a=0111 b=0001 cin=0 | cout=0 sum=1000 (= 8) | g0 carry ripples to bit 3
+    90 ns  a=1001 b=0110 cin=1 | cout=1 sum=0000 (=16) | 9 + 6 + 1 = 16
+   100 ns  a=0011 b=0101 cin=0 | cout=0 sum=1000 (= 8) | 3 + 5 = 8
+   110 ns  a=1010 b=0101 cin=0 | cout=0 sum=1111 (=15) | 10 + 5 = 15
+   120 ns  a=0110 b=0011 cin=1 | cout=0 sum=1010 (=10) | 6 + 3 + 1 = 10
+directed vectors: 0 errors
+---- 2) exhaustive: all 512 combinations ----
+exhaustive: 512 vectors checked, 0 errors in total
+---- 3) registered version (input register -> CLA -> output register) ----
+  5270 ns  registered output = 16  (vector 0: a=1111 b=0000 cin=1 applied 2 cycles earlier)
+  5280 ns  registered output = 15  (vector 1: a=1111 b=0000 cin=0 applied 2 cycles earlier)
+  5290 ns  registered output = 31  (vector 2: a=1111 b=1111 cin=1 applied 2 cycles earlier)
+  5300 ns  registered output =  8  (vector 3: a=0111 b=0001 cin=0 applied 2 cycles earlier)
+  5310 ns  registered output = 16  (vector 4: a=1001 b=0110 cin=1 applied 2 cycles earlier)
+  5320 ns  registered output =  0  (vector 5: a=0000 b=0000 cin=0 applied 2 cycles earlier)
+  5330 ns  registered output = 16  (vector 6: a=1010 b=0101 cin=1 applied 2 cycles earlier)
+  5340 ns  registered output =  8  (vector 7: a=0011 b=0101 cin=0 applied 2 cycles earlier)
+TOTAL ERRORS = 0
+$finish called at time : 5350 ns : File "/home/akshay/vivado_sim/cla4_synth/tb_cla4.v" Line 89
+exit
+INFO: xsimkernel Simulation Memory Usage: 288456 KB (Peak: 345988 KB), Simulation CPU Usage: 2770 ms
+INFO: [Common 17-206] Exiting xsim at Sun Nov  1 11:27:11 2026...

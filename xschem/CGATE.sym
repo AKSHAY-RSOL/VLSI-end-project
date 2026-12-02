@@ -1,0 +1,22 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+P 4 5 -60 -40.0 60 -40.0 60 40.0 -60 40.0 -60 -40.0 {}
+L 4 -80 -10 -60 -10 {}
+T {c4} -55 -16 0 0 0.15 0.15 {}
+L 4 -80 10 -60 10 {}
+T {simd} -55 4 0 0 0.15 0.15 {}
+L 4 60 0 80 0 {}
+T {cinhi} 55 -6 0 1 0.15 0.15 {}
+T {@symname} 0 -62.0 0 0 0.25 0.25 {hcenter=true}
+T {@name} 0 44.0 0 0 0.2 0.2 {hcenter=true}
+T {c4 & !simd} 0 22.0 0 0 0.15 0.15 {hcenter=true}
+B 5 -82.5 -12.5 -77.5 -7.5 {name=c4 dir=in}
+B 5 -82.5 7.5 -77.5 12.5 {name=simd dir=in}
+B 5 77.5 -2.5 82.5 2.5 {name=cinhi dir=out}

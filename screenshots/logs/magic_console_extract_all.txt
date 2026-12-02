@@ -1,0 +1,327 @@
+
+Magic 8.3 revision 683 - Compiled on Wed Sep  9 08:27:22 PM IST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Input style lambda=0.09(p): scaleFactor=9, multiplier=1
+SCN6M_DEEP.09.tech27: line 13178: section drc:
+	OK types "space" in more than one plane.
+	Assuming same plane (active) as edge.
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+The following types are not handled by extraction and will be treated as non-electrical types:
+    n_field_implant p_field_implant nselect pselect glass filln filla fillb xp m1p m2p m3p m4p m5p m6p comment bb 
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Using technology "scmos", version 2001a
+Cell TSPC read from current working directory
+Cell TAP read from current working directory
+Cell TSN read from current working directory
+Cell TS1 read from current working directory
+Cell INV2 read from current working directory
+TSPC DRC
+Total DRC errors found: 0
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting TSN into TSN.ext:
+Processing TSN
+Extracting TS1 into TS1.ext:
+Processing TS1
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting TSPC into TSPC.ext:
+Processing TSPC
+exttospice finished.
+TSPC extracted to TSPC.spice
+Cell TSPCF read from current working directory
+Cell FORK2 read from current working directory
+Cell INVF1 read from current working directory
+TSPCF DRC
+Total DRC errors found: 0
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting TSN into TSN.ext:
+Processing TSN
+Extracting TS1 into TS1.ext:
+Processing TS1
+Extracting FORK2 into FORK2.ext:
+Processing FORK2
+Extracting INVF1 into INVF1.ext:
+Processing INVF1
+Extracting TSPCF into TSPCF.ext:
+Processing TSPCF
+exttospice finished.
+TSPCF extracted to TSPCF.spice
+Cell C2MSFF read from current working directory
+Cell CINVW_6_7 read from current working directory
+Cell IW_4_4 read from current working directory
+Cell CINVW_6_18 read from current working directory
+Cell IW_3_8 read from current working directory
+Cell IW_4_14 read from current working directory
+Cell IW_3_6 read from current working directory
+Cell IW_6_9 read from current working directory
+C2MSFF DRC
+Total DRC errors found: 0
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting CINVW_6_7 into CINVW_6_7.ext:
+Processing CINVW_6_7
+Extracting IW_4_4 into IW_4_4.ext:
+Processing IW_4_4
+Extracting CINVW_6_18 into CINVW_6_18.ext:
+Processing CINVW_6_18
+Extracting IW_3_8 into IW_3_8.ext:
+Processing IW_3_8
+Extracting IW_4_14 into IW_4_14.ext:
+Processing IW_4_14
+Extracting IW_3_6 into IW_3_6.ext:
+Processing IW_3_6
+Extracting IW_6_9 into IW_6_9.ext:
+Processing IW_6_9
+Extracting C2MSFF into C2MSFF.ext:
+Processing C2MSFF
+exttospice finished.
+C2MSFF extracted to C2MSFF.spice
+Cell PGBLK read from current working directory
+Cell TGP read from current working directory
+Cell INV read from current working directory
+Cell TGAND read from current working directory
+PGBLK DRC
+Total DRC errors found: 0
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting TGP into TGP.ext:
+Processing TGP
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting INV into INV.ext:
+Processing INV
+Extracting TGAND into TGAND.ext:
+Processing TGAND
+Extracting PGBLK into PGBLK.ext:
+Processing PGBLK
+exttospice finished.
+PGBLK extracted to PGBLK.spice
+Cell CARRYBLK read from current working directory
+Cell OAI21T read from current working directory
+Cell TAPS read from current working directory
+Cell AOI21T read from current working directory
+Cell NOR2T read from current working directory
+Cell NAND2 read from current working directory
+CARRYBLK DRC
+Total DRC errors found: 0
+Extracting TAPS into TAPS.ext:
+Processing TAPS
+Extracting OAI21T into OAI21T.ext:
+Processing OAI21T
+Extracting AOI21T into AOI21T.ext:
+Processing AOI21T
+Extracting NOR2T into NOR2T.ext:
+Processing NOR2T
+Extracting INV into INV.ext:
+Processing INV
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+Extracting CARRYBLK into CARRYBLK.ext:
+Processing CARRYBLK
+exttospice finished.
+CARRYBLK extracted to CARRYBLK.spice
+Cell SUMBLK read from current working directory
+Cell CINVAST read from current working directory
+Cell TGST read from current working directory
+SUMBLK DRC
+Total DRC errors found: 0
+Extracting CINVAST into CINVAST.ext:
+Processing CINVAST
+Extracting TAPS into TAPS.ext:
+Processing TAPS
+Extracting TGST into TGST.ext:
+Processing TGST
+Extracting SUMBLK into SUMBLK.ext:
+Processing SUMBLK
+exttospice finished.
+SUMBLK extracted to SUMBLK.spice
+Cell CLA4L read from current working directory
+CLA4L DRC
+Total DRC errors found: 0
+Extracting INV into INV.ext:
+Processing INV
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting TGP into TGP.ext:
+Processing TGP
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting TGAND into TGAND.ext:
+Processing TGAND
+Extracting CINVAST into CINVAST.ext:
+Processing CINVAST
+Extracting TGST into TGST.ext:
+Processing TGST
+Extracting TAPS into TAPS.ext:
+Processing TAPS
+Extracting OAI21T into OAI21T.ext:
+Processing OAI21T
+Extracting NOR2T into NOR2T.ext:
+Processing NOR2T
+Extracting AOI21T into AOI21T.ext:
+Processing AOI21T
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+Extracting CLA4L into CLA4L.ext:
+Processing CLA4L
+exttospice finished.
+CLA4L extracted to CLA4L.spice
+Cell TOP4 read from current working directory
+TOP4 DRC
+Total DRC errors found: 0
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting TSN into TSN.ext:
+Processing TSN
+Extracting IW_4_4 into IW_4_4.ext:
+Processing IW_4_4
+Extracting CINVW_6_7 into CINVW_6_7.ext:
+Processing CINVW_6_7
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting TS1 into TS1.ext:
+Processing TS1
+Extracting CINVW_6_18 into CINVW_6_18.ext:
+Processing CINVW_6_18
+Extracting IW_6_9 into IW_6_9.ext:
+Processing IW_6_9
+Extracting IW_4_14 into IW_4_14.ext:
+Processing IW_4_14
+Extracting IW_3_8 into IW_3_8.ext:
+Processing IW_3_8
+Extracting INV into INV.ext:
+Processing INV
+Extracting IW_3_6 into IW_3_6.ext:
+Processing IW_3_6
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+Extracting TGP into TGP.ext:
+Processing TGP
+Extracting INVF1 into INVF1.ext:
+Processing INVF1
+Extracting FORK2 into FORK2.ext:
+Processing FORK2
+Extracting TGAND into TGAND.ext:
+Processing TGAND
+Extracting AOI21T into AOI21T.ext:
+Processing AOI21T
+Extracting TAPS into TAPS.ext:
+Processing TAPS
+Extracting CINVAST into CINVAST.ext:
+Processing CINVAST
+Extracting TGST into TGST.ext:
+Processing TGST
+Extracting OAI21T into OAI21T.ext:
+Processing OAI21T
+Extracting NOR2T into NOR2T.ext:
+Processing NOR2T
+Extracting TOP4 into TOP4.ext:
+Processing TOP4
+exttospice finished.
+TOP4 extracted to TOP4.spice
+Cell CGATE read from current working directory
+Cell NPD read from current working directory
+CGATE DRC
+Total DRC errors found: 0
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting INV into INV.ext:
+Processing INV
+Extracting NPD into NPD.ext:
+Processing NPD
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting CGATE into CGATE.ext:
+Processing CGATE
+exttospice finished.
+CGATE extracted to CGATE.spice
+Cell SIMD8L read from current working directory
+SIMD8L DRC
+Total DRC errors found: 0
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting INV into INV.ext:
+Processing INV
+Extracting NPD into NPD.ext:
+Processing NPD
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting CGATE into CGATE.ext:
+Processing CGATE
+Extracting TGP into TGP.ext:
+Processing TGP
+Extracting TGAND into TGAND.ext:
+Processing TGAND
+Extracting CINVAST into CINVAST.ext:
+Processing CINVAST
+Extracting TGST into TGST.ext:
+Processing TGST
+Extracting TAPS into TAPS.ext:
+Processing TAPS
+Extracting OAI21T into OAI21T.ext:
+Processing OAI21T
+Extracting NOR2T into NOR2T.ext:
+Processing NOR2T
+Extracting AOI21T into AOI21T.ext:
+Processing AOI21T
+Extracting CLA4L into CLA4L.ext:
+Processing CLA4L
+Extracting SIMD8L into SIMD8L.ext:
+Processing SIMD8L
+exttospice finished.
+SIMD8L extracted to SIMD8L.spice
+Cell CLA8BL read from current working directory
+CLA8BL DRC
+Total DRC errors found: 0
+Extracting INV into INV.ext:
+Processing INV
+Extracting TAP into TAP.ext:
+Processing TAP
+Extracting TGP into TGP.ext:
+Processing TGP
+Extracting INV2 into INV2.ext:
+Processing INV2
+Extracting TGAND into TGAND.ext:
+Processing TGAND
+Extracting CINVAST into CINVAST.ext:
+Processing CINVAST
+Extracting TGST into TGST.ext:
+Processing TGST
+Extracting TAPS into TAPS.ext:
+Processing TAPS
+Extracting OAI21T into OAI21T.ext:
+Processing OAI21T
+Extracting NOR2T into NOR2T.ext:
+Processing NOR2T
+Extracting AOI21T into AOI21T.ext:
+Processing AOI21T
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+Extracting CLA4L into CLA4L.ext:
+Processing CLA4L
+Extracting CLA8BL into CLA8BL.ext:
+Processing CLA8BL
+exttospice finished.
+CLA8BL extracted to CLA8BL.spice
